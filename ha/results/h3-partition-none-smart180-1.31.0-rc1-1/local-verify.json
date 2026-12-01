@@ -1,0 +1,53 @@
+{
+  "run": "h3-partition-none-smart180-1.31.0-rc1-1-local",
+  "attempts": 38400,
+  "acked": 6116,
+  "failed": 32284,
+  "ambiguous": 0,
+  "lost_acked": 992,
+  "lost_acked_sample": [
+    "0/1282",
+    "2/1282",
+    "1/1282",
+    "3/1282",
+    "2/1283",
+    "1/1283",
+    "0/1283",
+    "3/1283",
+    "1/1284",
+    "2/1284",
+    "3/1284",
+    "0/1284",
+    "2/1285",
+    "3/1285",
+    "1/1285",
+    "0/1285",
+    "3/1286",
+    "0/1286",
+    "1/1286",
+    "2/1286"
+  ],
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {},
+  "ambiguous_present": 0,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "12:58:58.577",
+  "last_event": "13:06:58.534",
+  "outages": null,
+  "error_kinds": {
+    "25006 cannot execute INSERT in a read-only transaction": 6080,
+    "57P01 terminating connection due to administrator command": 4,
+    "57P03 the database system is not yet accepting connections": 96,
+    "57P03 the database system is shutting down": 4,
+    "57P03 the database system is starting up": 52,
+    "connection refused": 26048
+  },
+  "ok_latency_ms": {
+    "p100": 16,
+    "p50": 2,
+    "p95": 2,
+    "p99": 2
+  }
+}

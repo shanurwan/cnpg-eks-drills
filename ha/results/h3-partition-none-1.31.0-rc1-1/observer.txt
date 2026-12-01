@@ -1,0 +1,62 @@
+# epoch | current primary | target primary | phase | instance:node-az:ready:role ...
+1796128414 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128422 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128431 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128439 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128448 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128457 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128465 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128473 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128482 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128491 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128499 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128508 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128516 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128525 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796128533 | ha-1 | ha-2 | Failing over | ha-1:node:False:unhealthy ha-2:node:True:replica ha-3:node:True:replica 
+1796128542 | ha-1 | ha-2 | Failing over | ha-1:node:False:unhealthy ha-2:node:True:replica ha-3:node:True:replica 
+1796128550 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128559 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128567 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128576 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128584 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128593 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128601 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128610 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128618 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128627 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128636 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128644 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128653 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128661 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128670 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128678 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128687 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128696 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128704 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128712 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128721 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128730 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128738 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128746 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128755 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128764 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128772 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128781 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128789 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128798 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128807 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128816 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128824 | ha-2 | ha-2 | Failing over | ha-1:node:False:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128833 | ha-2 | ha-2 | Failing over | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128842 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128851 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128859 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128868 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128877 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128886 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128895 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128903 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128912 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128921 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796128930 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 

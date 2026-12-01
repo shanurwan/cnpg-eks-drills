@@ -1,0 +1,14 @@
+2026-12-01T12:45:09.127Z smartShutdownTimeout: 0
+2026-12-01T12:45:13.032Z replication:  (SYNC=none)
+2026-12-01T12:45:22.452Z start: primary ha-2 on the node to isolate; local writer on the same node -> ha-2 directly
+2026-12-01T12:45:26.170Z writer started in ackcheck: 8 workers, 50/s total, 11m 
+2026-12-01T12:45:29.763Z local writer started: 4 workers, 20/s
+2026-12-01T12:46:30.014Z fault: node isolation started for 300s (self-restoring script on the node)
+2026-12-01T12:51:52.734Z node: isolate 12:46:34.331327406 rules_in 12:46:34.347756814 restored 12:51:34.908209862 
+2026-12-01T12:51:52.864Z packets dropped by the partition rules: 5577
+2026-12-01T12:51:56.336Z healed: network restored, primary is now ha-1
+2026-12-01T12:56:41.994Z verify (ackcheck): {  "run": "h3-partition-none-1.31.0-rc1-2",  "attempts": 235864,  "acked": 235557,  "failed": 299,  "ambiguous": 8,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 0,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "12:45:26.820",  "last_event": "12:56:26.786",  "outages": [    {      "from": "12:46:34.323",   
+2026-12-01T12:56:49.831Z verify failed in ackcheck-local
+2026-12-01T12:56:59.224Z verify (ackcheck-local): {  "run": "h3-partition-none-1.31.0-rc1-2-local",  "attempts": 38400,  "acked": 5860,  "failed": 32540,  "ambiguous": 0,  "lost_acked": 744,  "lost_acked_sample": [    "0/1280",    "2/1280",    "1/1280",    "3/1280",    "2/1281",    "3/1281",    "1/1281",    "0/1281",    "3/1282",    "2/1282",    "1/1282",    "0/1282",    "2/1283",    "0/1283",    "1/1283",    "3/1283",    "3/1284",    "2/1284",  
+2026-12-01T12:57:25.419Z collected
+2026-12-01T12:57:25.565Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/ha/results/h3-partition-none-1.31.0-rc1-2

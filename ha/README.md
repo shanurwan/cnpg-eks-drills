@@ -32,7 +32,24 @@ false acknowledgements.
 
 What to do: synchronous replication with `dataDurability: required` for data that must not be
 lost. If a cluster has to stay asynchronous, `smartShutdownTimeout: 0` cuts the window by about
-6x. Clients must treat a commit error as "unknown", not "failed": in H5, 6 commits that returned
+6x.
+
+**CloudNativePG 1.31 shortens the window to about 10 s.** 1.31 changes the isolation check to use
+the primary `Lease`: a primary that cannot renew it requests a fast shutdown itself instead of
+waiting for the liveness probe, and `smartShutdownTimeout` no longer applies to that path
+([#11357](https://github.com/cloudnative-pg/cloudnative-pg/pull/11357)). The same drill on
+1.31.0-rc1 (PostgreSQL pinned to 18.7, versions in [`results/_versions-1.31.0-rc1.txt`](results/_versions-1.31.0-rc1.txt)):
+
+| Replication | `smartShutdownTimeout` | Acknowledged by the isolated primary | Lost | Outage through -rw |
+|---|---|---|---|---|
+| asynchronous | 0 (1.31 default) | 744 over 9.3 s ([run 2](results/h3-partition-none-1.31.0-rc1-2)); 864 over 10.7 s ([run 1](results/h3-partition-none-1.31.0-rc1-1), [PARTIAL](results/h3-partition-none-1.31.0-rc1-1/PARTIAL.txt)) | **744**; **864** | 71.1 s, 0 lost |
+| asynchronous | 180 (kept by clusters created before 1.31) | 992 over 12.4 s ([run](results/h3-partition-none-smart180-1.31.0-rc1-1)) | **992** | 80.1 s, 0 lost |
+| synchronous, `dataDurability: required` | 0 | 0 ([run](results/h3-partition-required-1.31.0-rc1-1)) | **0** | 73.1 s, 0 lost |
+
+The window is the lease timing, not the partition length, so asynchronous replication still loses
+about 10 s of acknowledged writes from clients that reach the isolated primary directly. The failover
+itself takes as long as on 1.30.2 (71–80 s against 73–78 s): the standby still waits for the lease
+to expire. Clients must treat a commit error as "unknown", not "failed": in H5, 6 commits that returned
 `canceling the wait for synchronous replication` were committed.
 
 ![outages](results/charts/outages.png)

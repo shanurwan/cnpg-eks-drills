@@ -1,0 +1,13 @@
+PARTIAL: only the local writer's result is valid.
+
+The ha cluster was recreated (to pin PostgreSQL 18.7; 1.31.0-rc1 defaults to 19) after the
+ackcheck pod had started. The pod still had the old app password, so the remote writer
+(through ha-rw) never connected: remote-verify.err, remote-run.log. No -rw outage figure.
+
+The local writer (on the isolated node, straight to the primary's pod IP) ran normally:
+local-verify.json: 5,980 acknowledged, 864 acknowledged and then lost.
+Acknowledgements after the partition rules went in (12:34:39.697): 860, the last at
+12:34:50.438, i.e. 10.7 s. The verify was collected by hand at 12:41 with the same command
+as ack_collect; the script's own collection at 12:41:43 gave the same result.
+
+Run 2 repeats this with the remote writer restarted.

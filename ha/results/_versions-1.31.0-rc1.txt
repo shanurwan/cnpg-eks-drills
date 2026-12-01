@@ -1,0 +1,5 @@
+date: 2026-12-01
+cloudnative-pg: 1.31.0-rc1 (ghcr.io/cloudnative-pg/cloudnative-pg:1.31.0-rc1)
+postgres: postgres (PostgreSQL) 18.7 (Debian 18.7-1.pgdg13+5) (pinned in ha/manifests/cluster.yaml)
+cluster defaults: smartShutdownTimeout=0 primaryLease=
+kubernetes: v1.35.9-eks-91f89a9

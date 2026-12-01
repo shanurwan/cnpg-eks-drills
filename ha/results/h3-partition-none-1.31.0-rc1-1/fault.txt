@@ -1,0 +1,15 @@
+isolate 12:34:39.679625817
+rules_in 12:34:39.696736589
+INPUT        0        0 DROP       all  --  eth+   *       0.0.0.0/0            0.0.0.0/0           
+INPUT        0        0 DROP       all  --  ens+   *       0.0.0.0/0            0.0.0.0/0           
+INPUT       36     6660 DROP       all  --  enp+   *       0.0.0.0/0            0.0.0.0/0           
+OUTPUT        0        0 DROP       all  --  *      eth+    0.0.0.0/0            0.0.0.0/0           
+OUTPUT        0        0 DROP       all  --  *      ens+    0.0.0.0/0            0.0.0.0/0           
+OUTPUT     3801   562707 DROP       all  --  *      enp+    0.0.0.0/0            0.0.0.0/0           
+FORWARD        0        0 DROP       all  --  *      eth+    0.0.0.0/0            0.0.0.0/0           
+FORWARD        0        0 DROP       all  --  eth+   *       0.0.0.0/0            0.0.0.0/0           
+FORWARD        0        0 DROP       all  --  *      ens+    0.0.0.0/0            0.0.0.0/0           
+FORWARD        0        0 DROP       all  --  ens+   *       0.0.0.0/0            0.0.0.0/0           
+FORWARD      198   132353 DROP       all  --  *      enp+    0.0.0.0/0            0.0.0.0/0           
+FORWARD      292    21432 DROP       all  --  enp+   *       0.0.0.0/0            0.0.0.0/0           
+restored 12:39:40.218754233

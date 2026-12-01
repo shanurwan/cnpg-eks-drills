@@ -1,0 +1,219 @@
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"postgresql.cnpg.io/v1","kind":"Cluster","metadata":{"annotations":{},"name":"ha","namespace":"ha"},"spec":{"affinity":{"enablePodAntiAffinity":true,"nodeSelector":{"lab/role":"ha"},"podAntiAffinityType":"required","tolerations":[{"effect":"NoSchedule","key":"lab/role","operator":"Equal","value":"ha"}],"topologyKey":"topology.kubernetes.io/zone"},"bootstrap":{"initdb":{"database":"app","owner":"app"}},"imageName":"ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie","instances":3,"postgresql":{"synchronous":{"dataDurability":"required","method":"any","number":1}},"storage":{"size":"5Gi","storageClass":"gp3-expand"}}}
+  creationTimestamp: "2026-12-01T12:30:10Z"
+  generation: 2
+  name: ha
+  namespace: ha
+  resourceVersion: "11068"
+  uid: b5cfa65e-61a1-4f15-b49b-50ba13353e51
+spec:
+  affinity:
+    enablePodAntiAffinity: true
+    nodeSelector:
+      lab/role: ha
+    podAntiAffinityType: required
+    tolerations:
+    - effect: NoSchedule
+      key: lab/role
+      operator: Equal
+      value: ha
+    topologyKey: topology.kubernetes.io/zone
+  bootstrap:
+    initdb:
+      database: app
+      encoding: UTF8
+      localeCType: C
+      localeCollate: C
+      owner: app
+  enablePDB: true
+  enableSuperuserAccess: false
+  failoverDelay: 0
+  imageName: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+  immediateShutdownTimeout: 30
+  instances: 3
+  logLevel: info
+  maxSyncReplicas: 0
+  minSyncReplicas: 0
+  monitoring:
+    customQueriesConfigMap:
+    - key: queries
+      name: cnpg-default-monitoring
+    disableDefaultQueries: false
+    enablePodMonitor: false
+  postgresGID: 26
+  postgresUID: 26
+  postgresql:
+    parameters:
+      archive_mode: "on"
+      archive_timeout: 5min
+      dynamic_shared_memory_type: posix
+      full_page_writes: "on"
+      log_destination: csvlog
+      log_directory: /controller/log
+      log_filename: postgres
+      log_rotation_age: "0"
+      log_rotation_size: "0"
+      log_truncate_on_rotation: "false"
+      logging_collector: "on"
+      max_parallel_workers: "32"
+      max_replication_slots: "32"
+      max_worker_processes: "32"
+      shared_memory_type: mmap
+      shared_preload_libraries: ""
+      ssl_max_protocol_version: TLSv1.3
+      ssl_min_protocol_version: TLSv1.3
+      wal_keep_size: 512MB
+      wal_level: logical
+      wal_log_hints: "on"
+      wal_receiver_timeout: 5s
+      wal_sender_timeout: 5s
+    syncReplicaElectionConstraint:
+      enabled: false
+  primaryUpdateMethod: restart
+  primaryUpdateStrategy: unsupervised
+  probes:
+    liveness:
+      isolationCheck:
+        connectionTimeout: 1000
+        enabled: true
+        requestTimeout: 1000
+  replicationSlots:
+    highAvailability:
+      enabled: true
+      slotPrefix: _cnpg_
+    synchronizeReplicas:
+      enabled: true
+    updateInterval: 30
+  resources: {}
+  smartShutdownTimeout: 0
+  startDelay: 3600
+  stopDelay: 1800
+  storage:
+    resizeInUseVolumes: true
+    size: 5Gi
+    storageClass: gp3-expand
+  switchoverDelay: 3600
+status:
+  availableArchitectures:
+  - goArch: amd64
+    hash: 737329fa7b75dbef242110f544f671c07e4c1e44eefdc5e56af926fd3758446d
+  - goArch: arm64
+    hash: a0e25e53bd1e9bf3ff5e867a8980689f401755c14ca5f18f8b6631c95e40575a
+  certificates:
+    clientCASecret: ha-ca
+    expirations:
+      ha-ca: 2027-03-01 12:25:10 +0000 UTC
+      ha-replication: 2027-03-01 12:25:10 +0000 UTC
+      ha-server: 2027-03-01 12:25:10 +0000 UTC
+    replicationTLSSecret: ha-replication
+    serverAltDNSNames:
+    - ha-rw
+    - ha-rw.ha
+    - ha-rw.ha.svc
+    - ha-rw.ha.svc.cluster.local
+    - ha-r
+    - ha-r.ha
+    - ha-r.ha.svc
+    - ha-r.ha.svc.cluster.local
+    - ha-ro
+    - ha-ro.ha
+    - ha-ro.ha.svc
+    - ha-ro.ha.svc.cluster.local
+    serverCASecret: ha-ca
+    serverTLSSecret: ha-server
+  cloudNativePGCommitHash: 1a61c1ac9
+  cloudNativePGOperatorHash: 737329fa7b75dbef242110f544f671c07e4c1e44eefdc5e56af926fd3758446d
+  conditions:
+  - lastTransitionTime: "2026-12-01T12:30:13Z"
+    message: Cluster has been bootstrapped
+    reason: BootstrapCompleted
+    status: "True"
+    type: Initialized
+  - lastTransitionTime: "2026-12-01T12:30:11Z"
+    message: No replica has diverged from the current primary's timeline.
+    reason: AllReplicasHealthy
+    status: "True"
+    type: ReplicasHealthy
+  - lastTransitionTime: "2026-12-01T12:30:44Z"
+    message: A single, unique system ID was found across reporting instances.
+    reason: Unique
+    status: "True"
+    type: ConsistentSystemID
+  - lastTransitionTime: "2026-12-01T12:52:28Z"
+    message: Cluster is Ready
+    reason: ClusterIsReady
+    status: "True"
+    type: Ready
+  - lastTransitionTime: "2026-12-01T12:47:41Z"
+    message: Continuous archiving is working
+    reason: ContinuousArchivingSuccess
+    status: "True"
+    type: ContinuousArchiving
+  configMapResourceVersion:
+    metrics:
+      cnpg-default-monitoring: "3944"
+  currentPrimary: ha-1
+  currentPrimaryTimestamp: "2026-12-01T12:47:40.626802Z"
+  healthyPVC:
+  - ha-1
+  - ha-2
+  - ha-3
+  image: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+  instanceNames:
+  - ha-1
+  - ha-2
+  - ha-3
+  instances: 3
+  instancesReportedState:
+    ha-1:
+      ip: 10.43.32.131
+      isPrimary: true
+      timeLineID: 3
+    ha-2:
+      ip: 10.43.10.110
+      isPrimary: false
+      timeLineID: 2
+    ha-3:
+      ip: 10.43.31.226
+      isPrimary: false
+      timeLineID: 2
+  instancesStatus:
+    healthy:
+    - ha-1
+    - ha-2
+    - ha-3
+  managedRolesStatus: {}
+  operatorCertificateFingerprint: 6e7578856a0d12d26dd57ee6f8c4f1adb1cb8746b85302a2baa3c472f6813d24
+  pgDataImageInfo:
+    image: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+    majorVersion: 18
+  phase: Cluster in healthy state
+  poolerIntegrations:
+    pgBouncerIntegration: {}
+  pvcCount: 3
+  readService: ha-r
+  readyInstances: 3
+  secretsResourceVersion:
+    applicationSecretVersion: "3913"
+    clientCaSecretVersion: "3910"
+    replicationSecretVersion: "3912"
+    serverCaSecretVersion: "3910"
+    serverSecretVersion: "3911"
+  selector: cnpg.io/cluster=ha,cnpg.io/podRole=instance
+  switchReplicaClusterStatus: {}
+  systemID: "7714312031280992277"
+  targetPrimary: ha-1
+  targetPrimaryTimestamp: "2026-12-01T12:47:23.808264Z"
+  timelineID: 3
+  topology:
+    instances:
+      ha-1: {}
+      ha-2: {}
+      ha-3: {}
+    nodesUsed: 3
+    successfullyExtracted: true
+  writeService: ha-rw

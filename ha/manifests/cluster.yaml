@@ -8,6 +8,9 @@ metadata:
   namespace: ha
 spec:
   instances: 3
+  # Pinned so runs on different CloudNativePG versions use the same PostgreSQL
+  # (1.31.0-rc1 defaults to PostgreSQL 19).
+  imageName: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
   storage:
     storageClass: gp3-expand
     size: 5Gi

@@ -8,13 +8,13 @@
 # was told is committed is then looked for in the cluster that survives.
 #
 #   scripts/h3-partition.sh 3        # HOLD (s, default 300), SYNC (required|none, default required),
-#                                    # SMART (smartShutdownTimeout s; default: CNPG's, 180)
+#                                    # SMART (smartShutdownTimeout s; default: CNPG's), TAG (suffix for the results folder, e.g. 1.31.0-rc1)
 #
 # Runs 1 and 2 taught two things, kept here: the node's interfaces are enp*, not ens* (run 1
 # dropped nothing), and a kubectl exec that applies the rules never returns, because it runs over
 # the network it cuts (run 2 hung and was healed by a reboot). So the fault is a script written
 # to the node that drops, holds, records its counters and restores by itself.
-drill=h3-partition-${SYNC:-required}${SMART:+-smart$SMART}; n="${1:?run number}"
+drill=h3-partition-${SYNC:-required}${SMART:+-smart$SMART}${TAG:+-$TAG}; n="${1:?run number}"
 source "$(dirname "$0")/lib.sh"
 p0="$(primary)"; node="$(node_of "$p0")"; ip0="$(k get pod "$p0" -o jsonpath='{.status.podIP}')"
 nsp="$(nodeshell "$node")"

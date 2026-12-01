@@ -1,0 +1,34 @@
+{
+  "run": "h3-partition-required-1.31.0-rc1-1-local",
+  "attempts": 37428,
+  "acked": 5136,
+  "failed": 32264,
+  "ambiguous": 28,
+  "lost_acked": 0,
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {
+    "canceling the wait for synchronous replication and terminating connection due to administrator command": 4
+  },
+  "ambiguous_present": 0,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "13:12:35.853",
+  "last_event": "13:20:35.802",
+  "outages": null,
+  "error_kinds": {
+    "25006 cannot execute INSERT in a read-only transaction": 7928,
+    "57P03 the database system is not yet accepting connections": 104,
+    "57P03 the database system is shutting down": 16,
+    "57P03 the database system is starting up": 52,
+    "connection refused": 24164,
+    "timeout: context deadline exceeded": 24,
+    "unexpected EOF": 4
+  },
+  "ok_latency_ms": {
+    "p100": 16,
+    "p50": 3,
+    "p95": 4,
+    "p99": 4
+  }
+}

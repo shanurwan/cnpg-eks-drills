@@ -1,0 +1,37 @@
+{
+  "run": "h3-partition-none-smart180-1.31.0-rc1-1",
+  "attempts": 232303,
+  "acked": 231961,
+  "failed": 334,
+  "ambiguous": 8,
+  "lost_acked": 0,
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {},
+  "ambiguous_present": 0,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "12:58:54.839",
+  "last_event": "13:09:54.805",
+  "outages": [
+    {
+      "from": "13:00:02.585",
+      "to": "13:01:22.706",
+      "seconds": 80.12115,
+      "errors_in_window": 342,
+      "first_error": "timeout: context deadline exceeded"
+    }
+  ],
+  "error_kinds": {
+    "connection refused": 29,
+    "failed to connect to `user=app database=app`: 172.20.15.157:5432 (ha-rw): dial error: timeout: context deadline exceeded": 185,
+    "i/o timeout": 120,
+    "timeout: context deadline exceeded": 8
+  },
+  "ok_latency_ms": {
+    "p100": 1056,
+    "p50": 2,
+    "p95": 3,
+    "p99": 3
+  }
+}
