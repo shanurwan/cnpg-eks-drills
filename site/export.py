@@ -121,8 +121,10 @@ for rid, title, d, extra in [
     ("h5-switchover", "Rolling restart for a configuration change, switchover", "h5-rolling-update-switchover-2", {}),
     ("h6-operator-down", "Primary lost while the operator is down", "h6-operator-down-1", {}),
     ("u1-major-upgrade", "Major upgrade, PostgreSQL 17 to 18", "u1-major-upgrade-1", {}),
+    ("h3-async-131", "Partition of the primary, asynchronous, CloudNativePG 1.31.0-rc1", "h3-partition-none-1.31.0-rc1-2", {}),
+    ("h7-plugin", "Plugin sidecar image change (restart, then switchover)", "h7-plugin-sidecar-change-1", {}),
 ]:
-    base = R("ha", "results", d)
+    base = os.path.normpath(R("ha", "results", d))
     if not os.path.isdir(base):
         continue
     ev = "remote-events.jsonl" if any(os.path.exists(os.path.join(base, "remote-events.jsonl" + z)) for z in ("", ".gz")) else "events.jsonl"
@@ -136,7 +138,7 @@ for rid, title, d, extra in [
             v = json.load(open(p))
             s[f.replace(".json", "").replace("-", "_")] = {k: v.get(k) for k in ("acked", "lost_acked", "ambiguous", "outages")}
     az = AZ if not rid.startswith("u1") else {"upg-1": "ap-southeast-2a", "upg-2": "ap-southeast-2c", "upg-3": "ap-southeast-2b"}
-    write(rid, {"id": rid, "kind": "ha", "title": title, "results": f"ha/results/{d}", "az": az}, **s)
+    write(rid, {"id": rid, "kind": "ha", "title": title, "results": os.path.relpath(base, R()).replace(os.sep, "/"), "az": az}, **s)
 
 # ---- storage ----
 for rid, title, d, wf in [
