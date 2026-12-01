@@ -1,0 +1,1230 @@
+NOTICE:  relation "beat" already exists, skipping
+1796113660586 ok 48
+1796113661637 ok 34
+1796113662673 ok 35
+1796113663710 ok 34
+1796113664746 ok 34
+1796113665781 ok 35
+1796113666818 ok 33
+1796113667853 ok 45
+1796113668900 ok 33
+1796113669935 ok 50
+1796113670987 ok 35
+1796113672024 ok 34
+1796113673060 ok 35
+1796113674097 ok 34
+1796113675133 ok 33
+1796113676168 ok 33
+1796113677203 ok 34
+1796113678239 ok 35
+1796113679276 ok 36
+1796113680314 ok 34
+1796113681349 ok 37
+1796113682387 ok 37
+1796113683425 ok 38
+1796113684465 ok 34
+1796113685501 ok 34
+1796113686537 ok 34
+1796113687572 ok 35
+1796113688609 ok 37
+1796113689648 ok 34
+1796113690684 ok 38
+1796113691724 ok 34
+1796113692760 ok 36
+1796113693798 ok 34
+1796113694834 ok 34
+1796113695870 ok 36
+1796113696908 ok 37
+1796113697948 ok 42
+1796113698992 ok 33
+1796113700027 ok 35
+1796113701064 ok 35
+1796113702100 ok 35
+1796113703137 ok 34
+1796113704173 ok 34
+1796113705209 ok 37
+1796113706248 ok 36
+1796113707286 ok 40
+1796113708328 ok 37
+1796113709367 ok 36
+1796113710405 ok 36
+1796113711443 ok 34
+1796113712479 ok 49
+1796113713530 ok 34
+1796113714566 ok 37
+1796113715605 ok 35
+1796113716642 ok 34
+1796113717678 ok 37
+1796113718716 ok 38
+1796113719756 ok 34
+1796113720792 ok 35
+1796113721829 ok 35
+1796113722866 ok 35
+1796113723903 ok 37
+1796113724943 ok 45
+1796113725990 ok 34
+1796113727026 ok 35
+1796113728063 ok 34
+1796113729098 ok 36
+1796113730136 ok 36
+1796113731174 ok 36
+1796113732211 ok 36
+1796113733248 ok 35
+1796113734285 ok 35
+1796113735321 ok 35
+1796113736358 ok 36
+1796113737395 ok 35
+1796113738432 ok 35
+1796113739469 ok 34
+1796113740505 ok 35
+1796113741542 ok 37
+1796113742581 ok 34
+1796113743617 ok 35
+1796113744654 ok 33
+1796113745689 ok 34
+1796113746725 ok 34
+1796113747761 ok 35
+1796113748798 ok 36
+1796113749836 ok 34
+1796113750872 ok 33
+1796113751907 ok 37
+1796113752947 ok 43
+1796113753992 ok 34
+1796113755028 ok 34
+1796113756063 ok 34
+1796113757099 ok 35
+1796113758136 ok 35
+1796113759173 ok 33
+1796113760208 ok 33
+1796113761243 ok 33
+1796113762278 ok 37
+1796113763316 ok 35
+1796113764353 ok 33
+1796113765388 ok 35
+1796113766425 ok 35
+1796113767462 ok 39
+1796113768503 ok 34
+1796113769539 ok 34
+1796113770574 ok 34
+1796113771610 ok 35
+1796113772647 ok 36
+1796113773685 ok 33
+1796113774720 ok 38
+1796113775760 ok 34
+1796113776795 ok 37
+1796113777833 ok 34
+1796113778869 ok 36
+1796113779907 ok 36
+1796113780945 ok 43
+1796113781990 ok 34
+1796113783026 ok 36
+1796113784064 ok 35
+1796113785100 ok 34
+1796113786136 ok 34
+1796113787172 ok 33
+1796113788207 ok 36
+1796113789244 ok 36
+1796113790282 ok 37
+1796113791321 ok 35
+1796113792358 ok 38
+1796113793398 ok 36
+1796113794436 ok 35
+1796113795473 ok 36
+1796113796511 ok 35
+1796113797548 ok 35
+1796113798585 ok 35
+1796113799622 ok 34
+1796113800658 ok 35
+1796113801694 ok 37
+1796113802733 ok 36
+1796113803771 ok 36
+1796113804809 ok 38
+1796113805849 ok 35
+1796113806886 ok 37
+1796113807924 ok 47
+1796113808973 ok 36
+1796113810011 ok 38
+1796113811050 ok 34
+1796113812086 ok 35
+1796113813123 ok 34
+1796113814159 ok 37
+1796113815198 ok 37
+1796113816237 ok 35
+1796113817274 ok 38
+1796113818314 ok 35
+1796113819351 ok 35
+1796113820388 ok 41
+1796113821430 ok 34
+1796113822466 ok 35
+1796113823502 ok 36
+1796113824540 ok 36
+1796113825578 ok 36
+1796113826616 ok 40
+1796113827658 ok 35
+1796113828695 ok 36
+1796113829733 ok 36
+1796113830771 ok 38
+1796113831810 ok 36
+1796113832848 ok 35
+1796113833885 ok 39
+1796113834926 ok 44
+1796113835972 ok 37
+1796113837011 ok 38
+1796113838051 ok 37
+1796113839089 ok 36
+1796113840127 ok 34
+1796113841163 ok 35
+1796113842200 ok 37
+1796113843238 ok 36
+1796113844276 ok 36
+1796113845314 ok 36
+1796113846352 ok 36
+1796113847390 ok 35
+1796113848427 ok 37
+1796113849467 ok 34
+1796113850503 ok 35
+1796113851540 ok 36
+1796113852578 ok 37
+1796113853616 ok 36
+1796113854654 ok 35
+1796113855691 ok 36
+1796113856729 ok 34
+1796113857764 ok 34
+1796113858800 ok 34
+1796113859836 ok 35
+1796113860873 ok 35
+1796113861910 ok 38
+1796113862951 ok 38
+1796113863990 ok 35
+1796113865027 ok 35
+1796113866064 ok 35
+1796113867101 ok 35
+1796113868138 ok 36
+1796113869176 ok 34
+1796113870212 ok 35
+1796113871248 ok 35
+1796113872285 ok 35
+1796113873322 ok 35
+1796113874359 ok 34
+1796113875395 ok 35
+1796113876432 ok 34
+1796113877468 ok 35
+1796113878504 ok 34
+1796113879540 ok 36
+1796113880577 ok 36
+1796113881615 ok 36
+1796113882652 ok 36
+1796113883690 ok 36
+1796113884731 ok 33
+1796113885766 ok 36
+1796113886804 ok 35
+1796113887841 ok 35
+1796113888879 ok 36
+1796113889917 ok 50
+1796113890969 ok 35
+1796113892006 ok 37
+1796113893045 ok 36
+1796113894083 ok 35
+1796113895120 ok 34
+1796113896156 ok 35
+1796113897192 ok 35
+1796113898229 ok 37
+1796113899268 ok 36
+1796113900306 ok 34
+1796113901342 ok 37
+1796113902381 ok 34
+1796113903417 ok 35
+1796113904454 ok 36
+1796113905492 ok 35
+1796113906529 ok 45
+1796113907576 ok 36
+1796113908614 ok 35
+1796113909651 ok 33
+1796113910686 ok 39
+1796113911727 ok 34
+1796113912763 ok 35
+1796113913800 ok 35
+1796113914837 ok 35
+1796113915874 ok 35
+1796113916910 ok 46
+1796113917958 ok 36
+1796113918996 ok 37
+1796113920035 ok 35
+1796113921072 ok 38
+1796113922112 ok 36
+1796113923150 ok 36
+1796113924188 ok 43
+1796113925233 ok 36
+1796113926271 ok 38
+1796113927310 ok 37
+1796113928348 ok 43
+1796113929394 ok 36
+1796113930432 ok 36
+1796113931470 ok 36
+1796113932508 ok 36
+1796113933545 ok 39
+1796113934587 ok 36
+1796113935625 ok 36
+1796113936663 ok 35
+1796113937700 ok 37
+1796113938739 ok 36
+1796113939777 ok 36
+1796113940815 ok 36
+1796113941853 ok 36
+1796113942891 ok 36
+1796113943929 ok 48
+1796113944979 ok 37
+1796113946018 ok 38
+1796113947058 ok 38
+1796113948098 ok 36
+1796113949135 ok 34
+1796113950171 ok 36
+1796113951209 ok 38
+1796113952249 ok 35
+1796113953285 ok 38
+1796113954324 ok 35
+1796113955361 ok 38
+1796113956401 ok 35
+1796113957438 ok 44
+1796113958484 ok 34
+1796113959520 ok 34
+1796113960556 ok 35
+1796113961593 ok 34
+1796113962629 ok 35
+1796113963666 ok 35
+1796113964703 ok 35
+1796113965740 ok 35
+1796113966777 ok 36
+1796113967815 ok 34
+1796113968850 ok 34
+1796113969886 ok 33
+1796113970921 ok 58
+1796113971981 ok 35
+1796113973018 ok 38
+1796113974058 ok 37
+1796113975097 ok 37
+1796113976136 ok 35
+1796113977173 ok 36
+1796113978210 ok 35
+1796113979247 ok 34
+1796113980282 ok 41
+1796113981325 ok 35
+1796113982362 ok 35
+1796113983399 ok 36
+1796113984437 ok 35
+1796113985474 ok 34
+1796113986510 ok 35
+1796113987547 ok 37
+1796113988585 ok 37
+1796113989623 ok 34
+1796113990659 ok 35
+1796113991696 ok 36
+1796113992734 ok 35
+1796113993771 ok 35
+1796113994808 ok 36
+1796113995845 ok 35
+1796113996882 ok 33
+1796113997917 ok 56
+1796113998975 ok 37
+1796114000014 ok 37
+1796114001053 ok 34
+1796114002089 ok 35
+1796114003125 ok 36
+1796114004163 ok 35
+1796114005200 ok 36
+1796114006238 ok 35
+1796114007275 ok 37
+1796114008314 ok 36
+1796114009351 ok 36
+1796114010390 ok 39
+1796114011431 ok 36
+1796114012468 ok 35
+1796114013505 ok 37
+1796114014544 ok 35
+1796114015581 ok 36
+1796114016619 ok 34
+1796114017655 ok 37
+1796114018694 ok 34
+1796114019730 ok 34
+1796114020766 ok 34
+1796114021802 ok 36
+1796114022840 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114023870 err 3029 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: timeout expired 
+1796114027902 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114028935 err 45 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114029984 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114031013 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114032042 err 33 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114033078 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114034106 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114035133 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114036161 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114037189 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114038219 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114039246 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114040276 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114041305 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114042335 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114043365 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114044394 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114045422 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114046451 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114047481 err 29 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114048513 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114049544 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114050574 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114051605 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114052633 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114053662 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114054689 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114055717 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114056745 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114057772 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114058801 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114059828 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114060856 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114061884 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114062912 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114063946 err 39 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114064988 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114066016 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114067044 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114068073 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114069100 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114070129 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114071157 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114072185 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114073213 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114074241 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114075270 err 29 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114076304 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114077333 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114078363 err 40 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114079407 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114080434 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114081462 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114082490 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114083517 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114084545 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114085573 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114086603 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114087631 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114088659 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114089686 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114090713 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114091741 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114092768 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114093795 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114094824 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114095851 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114096880 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114097908 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114098935 err 36 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114099974 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114101002 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114102030 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114103056 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114104083 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114105110 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114106136 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114107164 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114108191 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114109219 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114110247 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114111275 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114112304 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114113332 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114114360 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114115389 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114116419 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114117446 err 37 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114118486 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114119513 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114120541 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114121569 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114122596 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114123623 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114124650 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114125678 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114126705 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114127734 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114128762 err 34 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114129799 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114130827 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114131856 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114132883 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114133910 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114134939 err 35 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114135977 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114137004 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114138031 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114139058 err 30 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114140091 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114141120 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114142147 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114143174 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114144202 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114145230 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114146259 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114147287 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114148318 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114149344 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114150372 err 38 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114151414 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114152441 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114153467 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114154495 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114155522 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114156549 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114157577 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114158603 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114159631 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114160659 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114161686 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114162714 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114163742 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114164770 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114165797 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114166824 err 31 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114167860 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114168887 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114169914 err 30 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114170949 err 32 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114171984 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114173013 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114174041 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114175068 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114176095 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114177123 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114178150 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114179178 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114180206 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114181234 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114182262 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114183291 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114184321 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114185349 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114186379 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114187407 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114188435 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114189462 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114190490 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114191516 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114192543 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114193571 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114194598 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114195627 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114196654 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114197682 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114198711 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114199741 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114200769 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114201796 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114202825 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114203853 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114204881 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114205912 err 31 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114206949 err 34 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114207986 err 33 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114209027 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114210056 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114211085 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114212112 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114213139 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114214167 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114215195 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114216223 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114217251 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114218278 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114219306 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114220332 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114221360 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114222388 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114223416 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114224443 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114225470 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114226497 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114227523 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114228552 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114229579 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114230607 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114231638 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114232667 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114233694 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114234723 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114235751 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114236778 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114237807 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114238835 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114239864 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114240891 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114241920 err 32 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114242957 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114243984 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114245013 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114246040 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114247069 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114248097 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114249124 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114250152 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114251182 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114252209 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114253237 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114254265 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114255295 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114256322 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114257350 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114258378 err 34 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114259415 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114260444 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114261473 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114262501 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114263528 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114264555 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114265584 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114266612 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114267640 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114268668 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114269695 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114270723 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114271750 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114272778 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114273806 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114274833 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114275861 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114276889 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114277917 err 29 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114278952 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114279982 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114281011 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114282040 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114283069 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114284098 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114285127 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114286155 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114287185 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114288213 err 29 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114289245 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114290273 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114291301 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114292329 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114293356 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114294386 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114295414 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114296443 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114297472 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114298499 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114299527 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114300555 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114301585 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114302613 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114303640 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114304667 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114305695 err 35 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114306734 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114307762 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114308789 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114309817 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114310844 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114311872 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114312900 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114313929 err 37 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114314970 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114315997 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114317025 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114318054 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114319082 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114320109 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114321137 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114322165 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114323192 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114324222 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114325249 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114326277 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114327305 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114328332 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114329361 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114330389 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114331420 err 40 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114332463 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114333491 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114334519 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114335547 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114336575 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114337605 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114338633 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114339660 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114340689 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114341718 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114342745 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114343773 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114344802 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114345830 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114346859 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114347890 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114348920 err 34 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114349959 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114350987 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114352015 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114353045 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114354073 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114355102 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114356131 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114357158 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114358186 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114359215 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114360244 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114361272 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114362301 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114363328 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114364357 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114365386 err 29 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114366418 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114367448 err 40 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114368491 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114369520 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114370550 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114371582 err 39 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114372624 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114373651 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114374682 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114375710 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114376738 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114377770 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114378801 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114379832 err 29 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114380864 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114381896 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114382926 err 39 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114383969 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114384997 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114386025 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114387052 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114388080 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114389109 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114390137 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114391165 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114392193 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114393221 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114394249 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114395277 err 29 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114396310 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114397337 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114398364 err 36 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114399403 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114400431 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114401461 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114402492 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114403520 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114404549 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114405577 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114406604 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114407631 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114408660 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114409687 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114410715 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114411744 err 29 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114412776 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114413805 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114414834 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114415861 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114416890 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114417917 err 30 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114418952 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114419983 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114421013 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114422042 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114423073 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114424101 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114425129 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114426158 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114427186 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114428213 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114429241 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114430268 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114431296 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114432324 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114433351 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114434380 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114435410 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114436439 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114437467 err 31 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114438503 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114439530 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114440565 err 29 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114441597 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114442626 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114443653 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114444682 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114445710 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114446739 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114447766 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114448792 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114449820 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114450847 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114451875 err 36 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114452914 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114453948 err 34 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114454985 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114456012 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114457040 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114458068 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114459095 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114460123 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114461152 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114462180 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114463210 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114464239 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114465267 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114466298 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114467326 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114468354 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114469384 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114470412 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114471440 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114472468 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114473496 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114474523 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114475549 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114476577 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114477605 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114478632 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114479659 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114480688 err 36 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114481728 err 31 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114482763 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114483792 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114484819 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114485847 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114486876 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114487905 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114488933 err 47 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114489986 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114491015 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114492044 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114493073 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114494102 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114495132 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114496160 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114497188 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114498217 err 34 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114499255 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114500283 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114501311 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114502339 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114503367 err 30 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114504400 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114505428 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114506457 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114507486 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114508515 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114509543 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114510572 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114511600 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114512628 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114513656 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114514685 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114515713 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114516741 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114517769 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114518798 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114519827 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114520855 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114521883 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114522911 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114523940 err 35 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114524979 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114526006 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114527034 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114528060 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114529088 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114530115 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114531143 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114532172 err 33 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114533208 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114534235 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114535262 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114536290 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114537316 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114538343 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114539372 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114540400 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114541427 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114542456 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114543485 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114544512 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114545540 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114546570 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114547599 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114548630 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114549659 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114550687 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114551714 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114552742 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114553768 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114554796 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114555826 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114556853 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114557882 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114558912 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114559943 err 30 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114560976 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114562004 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114563032 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114564059 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114565087 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114566114 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114567142 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114568170 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114569199 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114570227 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114571256 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114572286 err 38 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114573329 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114574358 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114575386 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114576415 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114577444 err 44 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114578491 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114579519 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114580547 err 31 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114581581 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114582609 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114583637 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114584666 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114585694 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114586723 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114587751 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114588779 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114589810 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114590841 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114591869 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114592898 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114593927 err 37 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114594968 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114595995 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114597025 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114598052 err 29 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114599084 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114600111 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114601139 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114602169 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114603197 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114604225 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114605252 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114606280 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114607308 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114608338 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114609368 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114610395 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114611423 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114612451 err 44 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114613500 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114614527 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114615554 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114616583 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114617611 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114618640 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114619667 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114620695 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114621722 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114622750 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114623779 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114624810 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114625839 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114626867 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114627896 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114628924 err 36 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114629964 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114630991 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114632020 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114633048 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114634075 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114635105 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114636133 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114637160 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114638187 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114639215 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114640242 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114641270 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114642300 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114643328 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114644356 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114645383 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114646412 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114647439 err 33 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114648477 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114649505 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114650531 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114651557 err 33 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114652594 err 37 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114653636 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114654662 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114655690 err 35 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114656729 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114657757 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114658784 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114659812 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114660840 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114661867 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114662894 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114663922 err 35 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114664963 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114665990 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114667018 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114668044 err 37 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114669084 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114670110 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114671138 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114672164 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114673191 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114674220 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114675247 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114676274 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114677302 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114678331 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114679358 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114680386 err 31 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114681420 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114682448 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114683475 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114684504 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114685531 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114686557 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114687585 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114688612 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114689638 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114690665 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114691692 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114692719 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114693746 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114694773 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114695801 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114696830 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114697860 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114698887 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114699915 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114700948 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114701979 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114703008 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114704036 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114705064 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114706092 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114707120 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114708148 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114709176 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114710204 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114711231 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114712259 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114713286 err 30 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114714324 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114715350 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114716379 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114717407 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114718434 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114719461 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114720490 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114721520 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114722550 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114723581 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114724609 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114725637 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114726665 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114727693 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114728722 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114729749 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114730777 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114731806 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114732836 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114733864 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114734892 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114735920 err 33 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114736959 err 40 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114738002 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114739032 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114740059 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114741088 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114742116 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114743143 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114744171 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114745199 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114746227 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114747255 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114748282 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114749310 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114750338 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114751366 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114752394 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114753421 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114754450 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114755478 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114756507 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114757535 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114758564 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114759592 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114760620 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114761647 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114762675 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114763703 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114764731 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114765759 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114766786 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114767816 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114768845 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114769874 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114770901 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114771930 err 43 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114772977 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114774004 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114775032 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114776059 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114777086 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114778114 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114779141 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114780169 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114781196 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114782223 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114783250 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114784277 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114785305 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114786334 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114787361 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114788390 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114789420 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114790450 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114791477 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114792504 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114793534 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114794561 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114795590 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114796617 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114797644 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114798671 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114799698 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114800726 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114801754 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114802784 err 29 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114803816 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114804844 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114805871 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114806899 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114807927 err 33 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114808963 err 30 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114809996 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114811024 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114812052 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114813080 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114814107 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114815133 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114816163 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114817191 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114818218 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114819246 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114820273 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114821302 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114822329 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114823357 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114824385 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114825414 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114826445 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114827473 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114828502 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114829530 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114830556 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114831584 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114832611 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114833639 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114834667 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114835697 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114836725 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114837754 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114838781 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114839808 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114840837 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114841866 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114842893 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114843920 err 30 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114844956 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114845984 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114847012 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114848039 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114849065 err 34 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114850102 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114851133 err 23 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114852160 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114853187 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114854215 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114855243 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114856271 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114857302 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114858330 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114859359 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114860387 err 35 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114861425 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114862452 err 29 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114863484 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114864511 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114865540 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114866567 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114867594 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114868621 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114869649 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114870676 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114871704 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114872732 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114873761 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114874788 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114875816 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114876844 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114877871 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114878898 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114879926 err 34 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114880964 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114881993 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114883022 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114884050 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114885077 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114886104 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114887132 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114888159 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114889189 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114890217 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114891248 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114892278 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114893309 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114894339 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114895366 err 28 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114896397 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114897424 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114898454 err 26 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114899483 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114900511 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114901539 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114902567 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114903595 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114904622 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114905650 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114906677 err 27 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114907707 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114908735 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114909762 err 24 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114910789 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114911817 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114912845 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114913874 err 25 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114914902 err 30 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114915935 err 38 psql: error: connection to server at "pg-enc-rw" (172.20.70.123), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796114916976 ok 41
+1796114918019 ok 33
+1796114919054 ok 36
+1796114920091 ok 34
+1796114921126 ok 34
+1796114922162 ok 33
+1796114923196 ok 34
+1796114924232 ok 33
+1796114925266 ok 36
+1796114926304 ok 33
+1796114927339 ok 33
+1796114928375 ok 46
+1796114929422 ok 33
+1796114930457 ok 34

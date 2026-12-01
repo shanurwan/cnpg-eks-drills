@@ -1,0 +1,1 @@
+ABORTED: the script stopped at the source checksum (a full read of 4.3 M rows), killed by its own 120 s query timeout under set -e. Nothing was changed. Rerun as s6-encryption-2 with a 1800 s timeout for full-table checksums.

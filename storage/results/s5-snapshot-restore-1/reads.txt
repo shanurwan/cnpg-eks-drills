@@ -1,0 +1,6 @@
+# copy | read | seconds | rows | checksum
+source | cold cache | 153.8 | 4300000 | f54c54a05920a72d43ff0dd580d8b3f3
+pg-r1-lazy | first read | 813.9 | 4300000 | f54c54a05920a72d43ff0dd580d8b3f3
+pg-r1-lazy | second read | 181.6 | 4300000 | f54c54a05920a72d43ff0dd580d8b3f3
+pg-r1-init | first read | 153.5 | 4300000 | f54c54a05920a72d43ff0dd580d8b3f3
+pg-r1-init | second read | 153.0 | 4300000 | f54c54a05920a72d43ff0dd580d8b3f3

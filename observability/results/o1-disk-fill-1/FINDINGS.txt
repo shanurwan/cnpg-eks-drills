@@ -1,0 +1,23 @@
+Seconds relative to the first refused write (09:50:06), from alerts.txt (Prometheus ALERTS, 15 s evaluation):
+
+Before the disk was full
+  PostgresVolumeFullWithin1h   (trend, manifests/predictive-disk-rules.yaml)   firing -420
+  PostgresVolumeFullWithin15m  (trend, critical)                                firing -300
+  CNPGClusterLowDiskSpaceWarning (chart: >70% for 5m)                           firing  -60
+  CNPGClusterLowDiskSpaceCritical (chart: >90% for 5m)                          pending -45, NEVER fired
+
+After the disk was full
+  All disk alerts stopped firing at +75 s, while the disk was still full.
+  Cause: kubelet_volume_stats_* for PVC pg-o1r1-1 stopped at 09:51:00 (+54 s), when Postgres began
+  crash-looping (query: kubelet_volume_stats_available_bytes{persistentvolumeclaim="pg-o1r1-1"}, last
+  value 0 MiB available). The rules' input disappeared, so they resolved.
+  CNPGClusterOffline (chart)        firing +360
+  CNPGInstanceMetricsAbsent (chart) firing +660
+  TargetDown                        firing +660
+
+So the page an on-call engineer gets for a full disk, with the chart's rules alone, is "cluster offline"
+6 min after the outage began, and the disk alerts show as resolved.
+
+Fix to propose: evaluate the disk rules over a window that outlives the series, e.g.
+  max_over_time((1 - kubelet_volume_stats_available_bytes / kubelet_volume_stats_capacity_bytes)[15m:]) > 0.9
+and add a trend rule (predict_linear) for early warning.

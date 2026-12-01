@@ -1,0 +1,16 @@
+2026-12-01T06:18:25.781Z start: ha-1=a90e512d-f021-449b-a00a-90bf3b100d55:v0.16.0 ha-2=3b0ff495-6bf5-44a6-bb4c-7f586e3f3270:v0.16.0 ha-3=26f4bb2b-1b20-4891-86c9-ff29349913d1:v0.16.0 ; primaryUpdateMethod=restart (the default)
+2026-12-01T06:18:29.858Z writer started in ackcheck: 8 workers, 50/s total, 45m 
+2026-12-01T06:19:30.080Z A: sidecar image -> v0.15.1, no annotation
+2026-12-01T06:24:10.568Z A: all instances restarted onto v0.15.1 in 260 s: ha-1=ab4a5c41-4c5b-4aa7-b5ef-9147adc8f187:v0.15.1 ha-2=084389d9-39c7-4e19-b3ee-6c45623a6b3e:v0.15.1 ha-3=56f56642-eaee-4d2f-a2da-6590933bceca:v0.15.1 
+2026-12-01T06:25:17.498Z B: annotated cnpg.io/reconcilePodSpec=disabled; sidecar image -> v0.16.0
+2026-12-01T06:30:36.443Z B: no instance restarted in 300 s (same pod UIDs, sidecars still v0.15.1)
+2026-12-01T06:30:54.907Z B (plugin v0.16.0, sidecars v0.15.1): WAL 00000005000000000000002B archived 4 s after the switch; ContinuousArchiving=True
+2026-12-01T06:31:36.639Z B (plugin v0.16.0, sidecars v0.15.1): backup h7-plugin-sidecar-change-1-1796106655 completed in 35 s
+2026-12-01T06:31:53.623Z C: primaryUpdateMethod=switchover, annotation removed
+2026-12-01T06:33:25.305Z C: all instances on v0.16.0 in 88 s: ha-1=e128dbeb-6e7a-4768-a8d7-8b0fcbc3c5b8:v0.16.0 ha-2=1606e0aa-309e-4257-957c-72f6ddfeec3f:v0.16.0 ha-3=4084a897-42fe-4419-ab2c-68f358e3aefc:v0.16.0 
+2026-12-01T06:33:43.405Z C (all v0.16.0): WAL 00000006000000000000002D archived 4 s after the switch; ContinuousArchiving=True
+2026-12-01T06:40:00.000Z the script stopped after the C archive check: its pkill of the writer also matched the shell running it. The writer had received SIGINT and flushed its record ("finished" in run.log); verify and collection were run by hand.
+  writer: 351875 acknowledged, 0 lost, 16 ambiguous (all present) (verify.json)
+  A (sidecar change, no annotation, primaryUpdateMethod=restart): one write outage 06:23:40.082 - 06:24:06.360, 26.3 s
+  B (annotation, sidecar change): no outage; no restart in 300 s; WAL archived and a backup completed with plugin v0.16.0 and sidecars v0.15.1
+  C (annotation removed, primaryUpdateMethod=switchover): one write outage 06:32:34.000 - 06:32:45.295, 11.3 s

@@ -1,0 +1,13 @@
+24 one-instance clusters (1 GiB gp3 each) on two m7i-flex.large storage nodes.
+- 24 of 24 Ready 111 s after apply. All landed on the emptier node: 25 of its 31 EBS attachments, and its pods at the
+  VPC CNI limit (maxPods 29). On this instance type the pod limit binds before the EBS attachment limit.
+- Plain drain of that node (as a node group upgrade without surge capacity does): blocked for its whole 120 s by the
+  24 clusters' PodDisruptionBudgets, 575 eviction refusals.
+- With every fleet PDB removed (enablePDB: false), the drain evicted the instances, but the other node had room for
+  5 more pods: 19 of 24 clusters stayed Pending ("Too many pods") with no instance running, i.e. down. The drain itself
+  then hung on drill/pg-new1-1, an unrelated one-instance cluster on the same node that still had its PDB.
+- When capacity came back (node uncordoned at 10:48:41, standing in for a replacement node), all 24 were Ready
+  again by 10:49:40 (about 60 s).
+How long the 19 were down is set by when capacity returns; here that was an intervention, so no outage duration is claimed.
+What it means: for one-cluster-per-tenant density, drains need spare capacity first (surge a node before draining),
+and every one-instance cluster's PDB, inside or outside the fleet, can hold a node upgrade.

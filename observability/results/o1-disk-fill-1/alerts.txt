@@ -1,0 +1,29 @@
+# fault 2026-12-01T09:50:06Z; window -3600 s to +900 s; seconds relative to the fault
+# alert | namespace | object | severity | pending from | firing from | firing until | pending until
+CNPGClusterHACritical | ha |  | critical | -1230 | - | - | -1230
+CNPGClusterHAWarning | ha |  | warning | -1230 | - | - | -1230
+KubeContainerWaiting | cnpg-system | cnpg-controller-manager-59675d7b89-rz9xd | warning | -1110 | - | - | -1110
+KubePodNotReady | cnpg-system | cnpg-controller-manager-59675d7b89-rz9xd | warning | -1110 | - | - | -1110
+CPUThrottlingHigh | cnpg-system | cnpg-controller-manager-59675d7b89-rz9xd | info | -1080 | - | - | -1080
+InfoInhibitor | cnpg-system |  | none | - | -1065 | -1065 | -
+KubeContainerWaiting | drill | pg-o1r1-1 | warning | -1005 | - | - | -1005
+KubePodNotReady | drill | pg-o1r1-1 | warning | -1005 | - | - | +900
+CNPGClusterHACritical | drill |  | critical | -1230 | -930 | +900 | -645
+CNPGClusterHAWarning | drill |  | warning | -1230 | -930 | +900 | -645
+KubePdbNotEnoughHealthyPods | ha | kps-kube-state-metrics-59d88fb46c-n9vx5 | warning | -690 | - | - | -165
+KubePodNotReady | ha | ha-restore-1 | warning | -690 | - | - | +285
+PostgresVolumeFullWithin1h | drill | pg-o1r1-1 | warning | -540 | -420 | +75 | -435
+PostgresVolumeFullWithin15m | drill | pg-o1r1-1 | critical | -360 | -300 | +75 | -315
+KubeContainerWaiting | ha | ha-restore-1-full-recovery-rkpkg | warning | -210 | - | - | -210
+KubePersistentVolumeFillingUp | drill | pg-o1r1-1 | warning | -165 | - | - | +75
+KubeContainerWaiting | ha | ha-restore-1 | warning | -150 | - | - | +285
+CNPGClusterLowDiskSpaceWarning | drill |  | warning | -360 | -60 | +75 | -75
+CNPGClusterLowDiskSpaceCritical | drill |  | critical | -45 | - | - | +75
+KubePersistentVolumeFillingUp | drill | pg-o1r1-1 | critical | +30 | - | - | +75
+KubePdbNotEnoughHealthyPods | drill | kps-kube-state-metrics-59d88fb46c-n9vx5 | warning | +60 | - | - | +900
+KubePodCrashLooping | drill | pg-o1r1-1 | warning | +60 | - | - | +900
+KubeContainerWaiting | ha | ha-restore-1-full-recovery-nlp9h | warning | +225 | - | - | +225
+CNPGClusterOffline | drill |  | critical | +60 | +360 | +900 | +345
+LastFailedArchiveTime | ha | ha-3 | warning | +510 | +570 | +900 | +555
+CNPGInstanceMetricsAbsent | drill | pg-o1r1-1 | critical | +60 | +660 | +900 | +645
+TargetDown | drill |  | warning | +60 | +660 | +900 | +645

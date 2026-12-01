@@ -1,0 +1,4 @@
+Two corrections to this run, from observer.txt:
+1. "rollout done 23 s after the change" is wrong: the script checked the phase 20 s after the change, before CNPG had started the rollout. The rollout ran from about 08:37:35 to 08:41:08.
+2. This run is not comparable with h5-rolling-update-restart-1: it lowered max_connections (120 -> 100) while the restart run raised it (100 -> 120). Lowering a parameter that standbys must match or exceed makes CNPG change the primary first; ha-2 stayed the primary (no switchover happened) and the write outage was 6.4 s (08:40:10.924 - 08:40:17.331), 0 of 189,456 acknowledged writes lost.
+The switchover method was rerun with an increase as h5-rolling-update-switchover-2, after the script was fixed to wait for the rollout to start.

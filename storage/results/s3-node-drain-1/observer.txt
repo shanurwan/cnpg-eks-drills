@@ -1,0 +1,17 @@
+# epoch | pvc spec | pvc status | allocated | resize status | pvc conditions | df used/avail MiB | pod node | pod ready | cnpg phase
+1796108562 | 10Gi | 10Gi |  |  |  | 5449 4543 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108580 | 10Gi | 10Gi |  |  |  | 5449 4543 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108599 | 10Gi | 10Gi |  |  |  | 5449 4543 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108618 | 10Gi | 10Gi |  |  |  | 5449 4543 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108635 | 10Gi | 10Gi |  |  |  | 5449 4543 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108653 | 10Gi | 10Gi |  |  |  | 5449 4543 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108670 | 10Gi | 10Gi |  |  |  | 5449 4543 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108688 | 10Gi | 10Gi |  |  |  | 5449 4543 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108705 | 10Gi | 10Gi |  |  |  | 5449 4543 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108722 | 10Gi | 10Gi |  |  |  | 5433 4559 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108740 | 10Gi | 10Gi |  |  |  | 5433 4559 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108759 | 10Gi | 10Gi |  |  |  | 5433 4559 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108776 | 10Gi | 10Gi |  |  |  | ? |  |  | Waiting for the instances to become active
+1796108794 | 10Gi | 10Gi |  |  |  | ? |  |  | Waiting for the instances to become active
+1796108813 | 10Gi | 10Gi |  |  |  | ? |  |  | Waiting for the instances to become active
+1796108832 | 10Gi | 10Gi |  |  |  | ? |  |  | Waiting for the instances to become active

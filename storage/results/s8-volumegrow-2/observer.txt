@@ -1,0 +1,155 @@
+# epoch | pvc spec | pvc status | allocated | resize status | pvc conditions | df used/avail MiB | pod node | pod ready | cnpg phase
+1796103575 | 2Gi | 2Gi |  |  |  |  64 1867 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103593 | 2Gi | 2Gi |  |  |  |  64 1867 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103610 | 2Gi | 2Gi |  |  |  |  64 1867 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103627 | 2Gi | 2Gi |  |  |  |  64 1867 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103644 | 2Gi | 2Gi |  |  |  |  161 1770 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103661 | 2Gi | 2Gi |  |  |  |  161 1770 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103679 | 2Gi | 2Gi |  |  |  |  258 1673 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103697 | 2Gi | 2Gi |  |  |  |  258 1673 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103714 | 2Gi | 2Gi |  |  |  |  355 1576 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103731 | 2Gi | 2Gi |  |  |  |  355 1576 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103749 | 2Gi | 2Gi |  |  |  |  452 1479 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103766 | 2Gi | 2Gi |  |  |  |  484 1447 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103782 | 2Gi | 2Gi |  |  |  |  581 1350 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103799 | 2Gi | 2Gi |  |  |  |  581 1350 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103816 | 2Gi | 2Gi |  |  |  |  709 1221 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103833 | 2Gi | 2Gi |  |  |  |  709 1221 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103849 | 2Gi | 2Gi |  |  |  |  806 1125 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103865 | 2Gi | 2Gi |  |  |  |  806 1125 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103883 | 2Gi | 2Gi |  |  |  |  903 1028 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103901 | 2Gi | 2Gi |  |  |  |  903 1028 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103918 | 2Gi | 2Gi |  |  |  | 1000 931 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103936 | 2Gi | 2Gi |  |  |  | 1112 819 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103954 | 4Gi | 2Gi | 4Gi | ControllerResizeInProgress | Resizing=True  | 1177 754 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103972 | 4Gi | 2Gi | 4Gi | NodeResizePending | Resizing=True FileSystemResizePending=True  | 1177 754 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103989 | 4Gi | 4Gi | 4Gi |  |  | 1226 2719 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104006 | 4Gi | 4Gi | 4Gi |  |  | 1226 2719 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104025 | 4Gi | 4Gi | 4Gi |  |  | 1258 2686 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104043 | 4Gi | 4Gi | 4Gi |  |  | 1258 2686 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104060 | 4Gi | 4Gi | 4Gi |  |  | 1307 2637 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104077 | 4Gi | 4Gi | 4Gi |  |  | 1307 2637 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104094 | 4Gi | 4Gi | 4Gi |  |  | 1356 2589 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104111 | 4Gi | 4Gi | 4Gi |  |  | 1356 2589 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104129 | 4Gi | 4Gi | 4Gi |  |  | 1421 2524 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104146 | 4Gi | 4Gi | 4Gi |  |  | 1421 2524 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104164 | 4Gi | 4Gi | 4Gi |  |  | 1470 2475 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104182 | 4Gi | 4Gi | 4Gi |  |  | 1470 2475 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104199 | 11Gi | 4Gi | 11Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  | 1519 2426 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104216 | 11Gi | 4Gi | 11Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  | 1519 2426 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104233 | 11Gi | 4Gi | 11Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  | 1568 2377 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104250 | 11Gi | 4Gi | 11Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  | 1568 2377 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104267 | 11Gi | 4Gi | 11Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  | 1616 2328 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104284 | 11Gi | 4Gi | 11Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  | 1616 2328 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104301 | 11Gi | 11Gi | 11Gi |  |  | 1665 9333 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104318 | 11Gi | 11Gi | 11Gi |  |  | 1665 9333 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104335 | 11Gi | 11Gi | 11Gi |  |  | 1714 9284 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104352 | 11Gi | 11Gi | 11Gi |  |  | 1714 9284 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104370 | 11Gi | 11Gi | 11Gi |  |  | 1747 9251 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104387 | 11Gi | 11Gi | 11Gi |  |  | 1747 9251 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104404 | 11Gi | 11Gi | 11Gi |  |  | 1796 9202 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104422 | 11Gi | 11Gi | 11Gi |  |  | 1796 9202 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104439 | 11Gi | 11Gi | 11Gi |  |  | 1845 9154 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104456 | 11Gi | 11Gi | 11Gi |  |  | 1845 9154 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104473 | 11Gi | 11Gi | 11Gi |  |  | 1910 9089 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104491 | 11Gi | 11Gi | 11Gi |  |  | 1910 9089 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104508 | 11Gi | 11Gi | 11Gi |  |  | 1958 9040 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104525 | 11Gi | 11Gi | 11Gi |  |  | 1958 9040 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104542 | 11Gi | 11Gi | 11Gi |  |  | 2007 8991 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104559 | 11Gi | 11Gi | 11Gi |  |  | 2007 8991 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104577 | 11Gi | 11Gi | 11Gi |  |  | 2040 8958 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104594 | 11Gi | 11Gi | 11Gi |  |  | 2040 8958 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104611 | 11Gi | 11Gi | 11Gi |  |  | 2089 8909 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104627 | 11Gi | 11Gi | 11Gi |  |  | 2089 8909 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104644 | 11Gi | 11Gi | 11Gi |  |  | 2138 8861 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104661 | 11Gi | 11Gi | 11Gi |  |  | 2154 8845 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104678 | 11Gi | 11Gi | 11Gi |  |  | 2154 8845 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104694 | 11Gi | 11Gi | 11Gi |  |  | 2203 8796 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104712 | 11Gi | 11Gi | 11Gi |  |  | 2203 8796 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104728 | 11Gi | 11Gi | 11Gi |  |  | 2251 8747 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104745 | 11Gi | 11Gi | 11Gi |  |  | 2251 8747 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104761 | 11Gi | 11Gi | 11Gi |  |  | 2300 8698 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104778 | 11Gi | 11Gi | 11Gi |  |  | 2300 8698 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104794 | 11Gi | 11Gi | 11Gi |  |  | 2333 8665 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104811 | 11Gi | 11Gi | 11Gi |  |  | 2333 8665 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104828 | 11Gi | 11Gi | 11Gi |  |  | 2382 8616 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104844 | 11Gi | 11Gi | 11Gi |  |  | 2382 8616 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104861 | 11Gi | 11Gi | 11Gi |  |  | 2431 8567 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104878 | 11Gi | 11Gi | 11Gi |  |  | 2431 8567 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104895 | 11Gi | 11Gi | 11Gi |  |  | 2480 8519 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104911 | 11Gi | 11Gi | 11Gi |  |  | 2480 8519 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104928 | 11Gi | 11Gi | 11Gi |  |  | 2529 8470 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104944 | 11Gi | 11Gi | 11Gi |  |  | 2529 8470 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104961 | 11Gi | 11Gi | 11Gi |  |  | 2577 8421 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104978 | 11Gi | 11Gi | 11Gi |  |  | 2577 8421 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796104994 | 11Gi | 11Gi | 11Gi |  |  | 2626 8372 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105011 | 11Gi | 11Gi | 11Gi |  |  | 2626 8372 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105028 | 11Gi | 11Gi | 11Gi |  |  | 2675 8323 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105044 | 11Gi | 11Gi | 11Gi |  |  | 2675 8323 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105061 | 11Gi | 11Gi | 11Gi |  |  | 2724 8274 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105077 | 11Gi | 11Gi | 11Gi |  |  | 2724 8274 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105094 | 11Gi | 11Gi | 11Gi |  |  | 2773 8225 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105110 | 11Gi | 11Gi | 11Gi |  |  | 2773 8225 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105126 | 11Gi | 11Gi | 11Gi |  |  | 2773 8225 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105143 | 11Gi | 11Gi | 11Gi |  |  | 2838 8161 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105160 | 11Gi | 11Gi | 11Gi |  |  | 2838 8161 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105176 | 11Gi | 11Gi | 11Gi |  |  | 2886 8112 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105193 | 11Gi | 11Gi | 11Gi |  |  | 2886 8112 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105209 | 11Gi | 11Gi | 11Gi |  |  | 2935 8063 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105226 | 11Gi | 11Gi | 11Gi |  |  | 2935 8063 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105243 | 11Gi | 11Gi | 11Gi |  |  | 2968 8030 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105259 | 11Gi | 11Gi | 11Gi |  |  | 2968 8030 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105276 | 11Gi | 11Gi | 11Gi |  |  | 3017 7981 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105293 | 11Gi | 11Gi | 11Gi |  |  | 3017 7981 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105309 | 11Gi | 11Gi | 11Gi |  |  | 3066 7932 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105326 | 11Gi | 11Gi | 11Gi |  |  | 3066 7932 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105343 | 11Gi | 11Gi | 11Gi |  |  | 3115 7884 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105360 | 11Gi | 11Gi | 11Gi |  |  | 3115 7884 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105376 | 11Gi | 11Gi | 11Gi |  |  | 3164 7835 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105393 | 11Gi | 11Gi | 11Gi |  |  | 3164 7835 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105409 | 11Gi | 11Gi | 11Gi |  |  | 3212 7786 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105426 | 11Gi | 11Gi | 11Gi |  |  | 3212 7786 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105442 | 11Gi | 11Gi | 11Gi |  |  | 3261 7737 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105459 | 11Gi | 11Gi | 11Gi |  |  | 3261 7737 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105475 | 11Gi | 11Gi | 11Gi |  |  | 3310 7688 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105492 | 11Gi | 11Gi | 11Gi |  |  | 3310 7688 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105508 | 11Gi | 11Gi | 11Gi |  |  | 3375 7623 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105525 | 11Gi | 11Gi | 11Gi |  |  | 3375 7623 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105542 | 11Gi | 11Gi | 11Gi |  |  | 3375 7623 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105559 | 11Gi | 11Gi | 11Gi |  |  | 3424 7574 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105575 | 11Gi | 11Gi | 11Gi |  |  | 3424 7574 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105592 | 11Gi | 11Gi | 11Gi |  |  | 3473 7526 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105609 | 11Gi | 11Gi | 11Gi |  |  | 3473 7526 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105625 | 11Gi | 11Gi | 11Gi |  |  | 3505 7493 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105642 | 11Gi | 11Gi | 11Gi |  |  | 3505 7493 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105659 | 11Gi | 11Gi | 11Gi |  |  | 3554 7444 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105676 | 11Gi | 11Gi | 11Gi |  |  | 3554 7444 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105692 | 11Gi | 11Gi | 11Gi |  |  | 3603 7395 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105709 | 11Gi | 11Gi | 11Gi |  |  | 3603 7395 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105726 | 11Gi | 11Gi | 11Gi |  |  | 3652 7346 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105743 | 11Gi | 11Gi | 11Gi |  |  | 3652 7346 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105760 | 11Gi | 11Gi | 11Gi |  |  | 3701 7297 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105777 | 11Gi | 11Gi | 11Gi |  |  | 3701 7297 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105793 | 11Gi | 11Gi | 11Gi |  |  | 3750 7249 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105810 | 11Gi | 11Gi | 11Gi |  |  | 3750 7249 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105827 | 11Gi | 11Gi | 11Gi |  |  | 3799 7200 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105843 | 11Gi | 11Gi | 11Gi |  |  | 3799 7200 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105859 | 11Gi | 11Gi | 11Gi |  |  | 3863 7135 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105876 | 11Gi | 11Gi | 11Gi |  |  | 3863 7135 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105893 | 11Gi | 11Gi | 11Gi |  |  | 3912 7086 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105910 | 11Gi | 11Gi | 11Gi |  |  | 3912 7086 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105927 | 11Gi | 11Gi | 11Gi |  |  | 3961 7037 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105944 | 11Gi | 11Gi | 11Gi |  |  | 3961 7037 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105960 | 11Gi | 11Gi | 11Gi |  |  | 4010 6988 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105978 | 11Gi | 11Gi | 11Gi |  |  | 4010 6988 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796105996 | 11Gi | 11Gi | 11Gi |  |  | 4059 6939 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796106014 | 11Gi | 11Gi | 11Gi |  |  | 4059 6939 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796106032 | 11Gi | 11Gi | 11Gi |  |  | 4092 6907 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796106049 | 11Gi | 11Gi | 11Gi |  |  | 4092 6907 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796106068 | 11Gi | 11Gi | 11Gi |  |  | 4092 6907 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796106086 | 11Gi | 11Gi | 11Gi |  |  | 4092 6907 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796106103 | 11Gi | 11Gi | 11Gi |  |  | 4092 6907 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796106122 | 11Gi | 11Gi | 11Gi |  |  | 4092 6907 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796106140 | 11Gi | 11Gi | 11Gi |  |  | 4092 6907 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796106157 | 11Gi | 11Gi | 11Gi |  |  | 4092 6907 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796106175 | 11Gi | 11Gi | 11Gi |  |  | 4092 6907 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state

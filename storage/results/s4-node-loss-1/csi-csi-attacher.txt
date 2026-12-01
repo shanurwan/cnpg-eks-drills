@@ -1,0 +1,1 @@
+I1201 10:16:00.269597       1 leaderelection.go:258] "Attempting to acquire leader lease..." lock="kube-system/external-attacher-leader-ebs-csi-aws-com"

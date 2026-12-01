@@ -1,0 +1,14 @@
+2026-12-01T03:30:21.559Z +9s created 10GiB gp3, available
+2026-12-01T03:30:25.777Z +13s grow to 11GiB (#1 first): ACCEPTED, state=modifying
+2026-12-01T03:30:29.998Z +17s grow to 12GiB (#2 while previous is modifying): ACCEPTED, state=modifying
+2026-12-01T03:30:34.255Z +22s grow to 13GiB (#3 while previous is modifying): ACCEPTED, state=modifying
+2026-12-01T03:30:38.545Z +26s grow to 14GiB (#4 while previous is modifying): ACCEPTED, state=modifying
+2026-12-01T03:30:42.770Z +30s grow to 15GiB (#5 while previous is modifying): REJECTED:  An error occurred (VolumeModificationRateExceeded) when calling the ModifyVolume operation: You've reached the maximum modification rate per volume limit. Wait until 2026-12-02T03:30:25.930Z before you can issue the next modification request for this volume. 
+2026-12-01T03:30:46.788Z +34s state: completed	100	14
+2026-12-01T03:30:51.082Z +38s grow to 15GiB (#5 as soon as previous is optimizing): REJECTED:  An error occurred (VolumeModificationRateExceeded) when calling the ModifyVolume operation: You've reached the maximum modification rate per volume limit. Wait until 2026-12-02T03:30:25.930Z before you can issue the next modification request for this volume. 
+2026-12-01T03:30:55.355Z +43s state: completed	100	14
+2026-12-01T03:30:59.659Z +47s grow to 15GiB (#5 after previous completed): REJECTED:  An error occurred (VolumeModificationRateExceeded) when calling the ModifyVolume operation: You've reached the maximum modification rate per volume limit. Wait until 2026-12-02T03:30:25.930Z before you can issue the next modification request for this volume. 
+2026-12-01T03:30:59.942Z +47s stop: grow #5 rejected even after completion
+2026-12-01T03:31:04.007Z +51s state: completed	100	14
+2026-12-01T03:31:08.108Z +55s done, accepted=4
+2026-12-01T03:31:12.047Z deleted volume

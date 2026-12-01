@@ -1,0 +1,42 @@
+LAST SEEN   TYPE      REASON                        OBJECT                           MESSAGE
+32m         Normal    CreatingPodDisruptionBudget   cluster/pg                       Creating PodDisruptionBudget pg-primary
+32m         Normal    CreatingServiceAccount        cluster/pg                       Creating ServiceAccount
+32m         Normal    CreatingRole                  cluster/pg                       Creating Cluster Role
+32m         Normal    NoPods                        poddisruptionbudget/pg-primary   No matching pods found
+32m         Normal    Provisioning                  persistentvolumeclaim/pg-1       External provisioner is provisioning volume for claim "drill/pg-1"
+32m         Normal    CreatingInstance              cluster/pg                       Primary instance (initdb)
+32m         Normal    ExternalProvisioning          persistentvolumeclaim/pg-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+32m         Normal    SuccessfulCreate              job/pg-1-initdb                  Created pod: pg-1-initdb-5vwxz
+32m         Normal    WaitForFirstConsumer          persistentvolumeclaim/pg-1       waiting for first consumer to be created before binding
+32m         Normal    ProvisioningSucceeded         persistentvolumeclaim/pg-1       Successfully provisioned volume pvc-a9fdd126-2e21-4d0b-9b27-61f6539b7d3c
+32m         Normal    Scheduled                     pod/pg-1-initdb-5vwxz            Successfully assigned drill/pg-1-initdb-5vwxz to ip-10-43-8-157.ap-southeast-2.compute.internal
+32m         Normal    SuccessfulAttachVolume        pod/pg-1-initdb-5vwxz            AttachVolume.Attach succeeded for volume "pvc-a9fdd126-2e21-4d0b-9b27-61f6539b7d3c"
+32m         Normal    Started                       pod/pg-1-initdb-5vwxz            Container started
+32m         Normal    Created                       pod/pg-1-initdb-5vwxz            Container created
+32m         Normal    Pulled                        pod/pg-1-initdb-5vwxz            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+31m         Normal    Pulling                       pod/pg-1-initdb-5vwxz            Pulling image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie"
+31m         Normal    Started                       pod/pg-1-initdb-5vwxz            Container started
+31m         Normal    Created                       pod/pg-1-initdb-5vwxz            Container created
+31m         Normal    Pulled                        pod/pg-1-initdb-5vwxz            Successfully pulled image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" in 16.165s (16.165s including waiting). Image size: 274382578 bytes.
+31m         Normal    Completed                     job/pg-1-initdb                  Job completed
+31m         Normal    Scheduled                     pod/pg-1                         Successfully assigned drill/pg-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+31m         Normal    Started                       pod/pg-1                         Container started
+31m         Normal    Pulled                        pod/pg-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+31m         Normal    Created                       pod/pg-1                         Container created
+25m         Warning   FailedScheduling              pod/writer                       0/1 nodes are available: 1 node(s) didn't match pod anti-affinity rules. no new claims to deallocate, preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+25m         Warning   FailedScheduling              pod/writer                       0/2 nodes are available: 1 node(s) didn't match pod anti-affinity rules, 1 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+25m         Normal    Scheduled                     pod/writer                       Successfully assigned drill/writer to ip-10-43-5-179.ap-southeast-2.compute.internal
+25m         Normal    Pulling                       pod/writer                       Pulling image "ghcr.io/cloudnative-pg/postgresql:17"
+25m         Normal    TaintManagerEviction          pod/writer                       Cancelling deletion of Pod drill/writer
+24m         Normal    Started                       pod/writer                       Container started
+24m         Normal    Created                       pod/writer                       Container created
+24m         Normal    Pulled                        pod/writer                       Successfully pulled image "ghcr.io/cloudnative-pg/postgresql:17" in 15.192s (15.192s including waiting). Image size: 254478364 bytes.
+11m         Normal    Started                       pod/pg-1                         Container started
+6m35s       Normal    Created                       pod/pg-1                         Container created
+5m38s       Normal    Resizing                      persistentvolumeclaim/pg-1       External resizer is resizing volume pvc-a9fdd126-2e21-4d0b-9b27-61f6539b7d3c
+5m30s       Normal    FileSystemResizeRequired      persistentvolumeclaim/pg-1       Require file system resize of volume on node
+5m3s        Normal    ExternalExpanding             persistentvolumeclaim/pg-1       waiting for an external controller to expand this PVC
+5m3s        Normal    FileSystemResizeSuccessful    persistentvolumeclaim/pg-1       MountVolume.NodeExpandVolume succeeded for volume "pvc-a9fdd126-2e21-4d0b-9b27-61f6539b7d3c" ip-10-43-8-157.ap-southeast-2.compute.internal
+5m3s        Normal    FileSystemResizeSuccessful    pod/pg-1                         MountVolume.NodeExpandVolume succeeded for volume "pvc-a9fdd126-2e21-4d0b-9b27-61f6539b7d3c" ip-10-43-8-157.ap-southeast-2.compute.internal
+2m29s       Warning   BackOff                       pod/pg-1                         Back-off restarting failed container postgres in pod pg-1_drill(8895acf7-5585-4876-a789-3393f962b21d)
+81s         Normal    Pulled                        pod/pg-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod

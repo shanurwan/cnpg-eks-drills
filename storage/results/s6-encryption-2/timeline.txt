@@ -1,0 +1,22 @@
+2026-12-01T08:07:18.909Z A: source volume: False 
+2026-12-01T08:10:00.918Z A: source fill table: 4300000 f54c54a05920a72d43ff0dd580d8b3f3
+2026-12-01T08:18:29.083Z snapshot snap-e2 of pg-new1-1 ready (504 s, size 10Gi)
+2026-12-01T08:18:36.497Z restore: cluster pg-enc from snapshot snap-e2 on gp3-kms (10Gi)
+2026-12-01T08:19:02.995Z cluster pg-enc Ready (26 s)
+2026-12-01T08:19:03.246Z A: encrypted copy ready 542 s after the snapshot was asked for
+2026-12-01T08:19:18.763Z A: copy volume: True 
+2026-12-01T08:26:17.176Z A: validation: rows and checksum match (4300000 f54c54a05920a72d43ff0dd580d8b3f3)
+2026-12-01T08:27:30.130Z B: audit written: 4 unencrypted, 1 encrypted
+2026-12-01T08:28:20.627Z C: fault: key disabled (Disabled)
+2026-12-01T08:33:24.427Z C: writes on the running instance still OK 300 s after the key was disabled
+2026-12-01T08:33:32.236Z C: asked for a new volume on the disabled key
+2026-12-01T08:33:42.447Z C: pg-enc-1 deleted with its node cordoned, so it must start on the other node
+2026-12-01T08:43:49.156Z C: after 600 s: pod ip-10-43-5-179.ap-southeast-2.compute.internal Pending, ready=False
+2026-12-01T08:43:55.948Z C: new volume probe: pvc=Pending pod=Pending
+2026-12-01T08:44:08.209Z C: key enabled again
+2026-12-01T08:48:39.224Z C: pg-enc-1 Ready 271 s after the key was enabled
+2026-12-01T08:48:43.366Z C: writes OK 275 s after the key was enabled
+2026-12-01T08:48:47.070Z C: new volume probe Ready 278 s after the key was enabled
+2026-12-01T08:51:34.476Z C: validation: rows and checksum still match after the outage
+2026-12-01T08:52:46.042Z collected
+2026-12-01T08:52:46.267Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s6-encryption-2

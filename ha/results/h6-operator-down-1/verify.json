@@ -1,0 +1,45 @@
+{
+  "run": "h6-operator-down-1",
+  "attempts": 130512,
+  "acked": 128884,
+  "failed": 1612,
+  "ambiguous": 16,
+  "lost_acked": 0,
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {},
+  "ambiguous_present": 8,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "10:50:12.804",
+  "last_event": "11:01:12.770",
+  "outages": [
+    {
+      "from": "10:51:24.147",
+      "to": "10:57:01.895",
+      "seconds": 337.747943,
+      "errors_in_window": 1628,
+      "first_error": "read tcp 10.43.7.240:43688-\u003e172.20.99.49:5432: read: connection reset by peer"
+    }
+  ],
+  "error_kinds": {
+    "connection refused": 347,
+    "failed to connect to `user=app database=app`: 172.20.99.49:5432 (ha-rw): dial error: timeout: context deadline exceeded": 1071,
+    "i/o timeout": 194,
+    "read tcp 10.43.7.240:43688-\u003e172.20.99.49:5432: read: connection reset by peer": 1,
+    "read tcp 10.43.7.240:43698-\u003e172.20.99.49:5432: read: connection reset by peer": 1,
+    "read tcp 10.43.7.240:43700-\u003e172.20.99.49:5432: read: connection reset by peer": 1,
+    "read tcp 10.43.7.240:43702-\u003e172.20.99.49:5432: read: connection reset by peer": 1,
+    "read tcp 10.43.7.240:43706-\u003e172.20.99.49:5432: read: connection reset by peer": 1,
+    "read tcp 10.43.7.240:43722-\u003e172.20.99.49:5432: read: connection reset by peer": 1,
+    "read tcp 10.43.7.240:43732-\u003e172.20.99.49:5432: read: connection reset by peer": 1,
+    "read tcp 10.43.7.240:43734-\u003e172.20.99.49:5432: read: connection reset by peer": 1,
+    "timeout: context deadline exceeded": 8
+  },
+  "ok_latency_ms": {
+    "p100": 1791,
+    "p50": 4,
+    "p95": 5,
+    "p99": 5
+  }
+}

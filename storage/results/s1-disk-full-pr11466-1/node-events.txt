@@ -1,0 +1,3 @@
+NAMESPACE   LAST SEEN   TYPE     REASON               OBJECT                                                MESSAGE
+default     43m         Normal   NodeNotSchedulable   node/ip-10-43-8-157.ap-southeast-2.compute.internal   Node ip-10-43-8-157.ap-southeast-2.compute.internal status is now: NodeNotSchedulable
+default     25m         Normal   NodeSchedulable      node/ip-10-43-8-157.ap-southeast-2.compute.internal   Node ip-10-43-8-157.ap-southeast-2.compute.internal status is now: NodeSchedulable

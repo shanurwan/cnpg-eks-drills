@@ -1,0 +1,54 @@
+# Two replicas with leader election: one acts, the other takes over within the lease time.
+# Spread across nodes, with a PDB so a drain never removes both.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: volumegrow
+  namespace: volumegrow-system
+  labels: {app: volumegrow}
+spec:
+  replicas: 2
+  selector: {matchLabels: {app: volumegrow}}
+  template:
+    metadata:
+      labels: {app: volumegrow}
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8080"
+    spec:
+      serviceAccountName: volumegrow
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector: {matchLabels: {app: volumegrow}}
+      securityContext:
+        runAsNonRoot: true
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: volumegrow
+          image: IMAGE
+          args: [--leader-elect, --interval=30s]
+          ports:
+            - {name: metrics, containerPort: 8080}
+            - {name: probes, containerPort: 8081}
+          livenessProbe:
+            httpGet: {path: /healthz, port: probes}
+          readinessProbe:
+            httpGet: {path: /readyz, port: probes}
+          resources:
+            requests: {cpu: 10m, memory: 64Mi}
+            limits: {memory: 128Mi}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL]}
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: volumegrow
+  namespace: volumegrow-system
+spec:
+  minAvailable: 1
+  selector: {matchLabels: {app: volumegrow}}

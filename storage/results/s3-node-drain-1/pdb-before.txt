@@ -1,0 +1,2 @@
+NAME              MIN AVAILABLE   MAX UNAVAILABLE   ALLOWED DISRUPTIONS   AGE
+pg-new1-primary   1               N/A               0                     111m

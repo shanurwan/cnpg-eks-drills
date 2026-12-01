@@ -1,0 +1,95 @@
+LAST SEEN   TYPE     REASON                        OBJECT                           MESSAGE
+10m         Normal   SuccessfulCreate              job/ha-1-initdb                  Created pod: ha-1-initdb-hnb9t
+10m         Normal   CreatingPodDisruptionBudget   cluster/ha                       Creating PodDisruptionBudget ha-primary
+10m         Normal   CreatingInstance              cluster/ha                       Primary instance (initdb)
+10m         Normal   CreatingRole                  cluster/ha                       Creating Cluster Role
+10m         Normal   NoPods                        poddisruptionbudget/ha           No matching pods found
+10m         Normal   CreatingPodDisruptionBudget   cluster/ha                       Creating PodDisruptionBudget ha
+10m         Normal   CreatingServiceAccount        cluster/ha                       Creating ServiceAccount
+10m         Normal   ExternalProvisioning          persistentvolumeclaim/ha-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+10m         Normal   Provisioning                  persistentvolumeclaim/ha-1       External provisioner is provisioning volume for claim "ha/ha-1"
+10m         Normal   WaitForFirstConsumer          persistentvolumeclaim/ha-1       waiting for first consumer to be created before binding
+10m         Normal   ProvisioningSucceeded         persistentvolumeclaim/ha-1       Successfully provisioned volume pvc-9535b447-e590-40e3-b9df-380137b30f0d
+10m         Normal   Scheduled                     pod/ha-1-initdb-hnb9t            Successfully assigned ha/ha-1-initdb-hnb9t to ip-10-43-13-205.ap-southeast-2.compute.internal
+10m         Normal   SuccessfulAttachVolume        pod/ha-1-initdb-hnb9t            AttachVolume.Attach succeeded for volume "pvc-9535b447-e590-40e3-b9df-380137b30f0d"
+10m         Normal   Pulling                       pod/ha-1-initdb-hnb9t            Pulling image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2"
+10m         Normal   Created                       pod/ha-1-initdb-hnb9t            Container created
+10m         Normal   Started                       pod/ha-1-initdb-hnb9t            Container started
+10m         Normal   Pulled                        pod/ha-1-initdb-hnb9t            Successfully pulled image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" in 6.768s (6.768s including waiting). Image size: 39127520 bytes.
+10m         Normal   Pulling                       pod/ha-1-initdb-hnb9t            Pulling image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie"
+10m         Normal   Started                       pod/ha-1-initdb-hnb9t            Container started
+10m         Normal   Created                       pod/ha-1-initdb-hnb9t            Container created
+10m         Normal   Pulled                        pod/ha-1-initdb-hnb9t            Successfully pulled image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" in 17.797s (17.797s including waiting). Image size: 274382578 bytes.
+10m         Normal   Completed                     job/ha-1-initdb                  Job completed
+10m         Normal   Scheduled                     pod/ha-1                         Successfully assigned ha/ha-1 to ip-10-43-13-205.ap-southeast-2.compute.internal
+10m         Normal   Pulled                        pod/ha-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+10m         Normal   Created                       pod/ha-1                         Container created
+10m         Normal   Started                       pod/ha-1                         Container started
+10m         Normal   Pulled                        pod/ha-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+10m         Normal   Started                       pod/ha-1                         Container started
+10m         Normal   Created                       pod/ha-1                         Container created
+9m52s       Normal   Provisioning                  persistentvolumeclaim/ha-2       External provisioner is provisioning volume for claim "ha/ha-2"
+9m52s       Normal   CreatingInstance              cluster/ha                       Creating instance ha-2
+9m52s       Normal   ExternalProvisioning          persistentvolumeclaim/ha-2       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+9m52s       Normal   WaitForFirstConsumer          persistentvolumeclaim/ha-2       waiting for first consumer to be created before binding
+9m52s       Normal   SuccessfulCreate              job/ha-2-join                    Created pod: ha-2-join-c8bdx
+9m49s       Normal   ProvisioningSucceeded         persistentvolumeclaim/ha-2       Successfully provisioned volume pvc-1d16aa3c-0d80-47b6-a7d0-33bc886c5b49
+9m49s       Normal   Scheduled                     pod/ha-2-join-c8bdx              Successfully assigned ha/ha-2-join-c8bdx to ip-10-43-23-173.ap-southeast-2.compute.internal
+9m46s       Normal   SuccessfulAttachVolume        pod/ha-2-join-c8bdx              AttachVolume.Attach succeeded for volume "pvc-1d16aa3c-0d80-47b6-a7d0-33bc886c5b49"
+9m44s       Normal   Pulling                       pod/ha-2-join-c8bdx              Pulling image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2"
+9m40s       Normal   Started                       pod/ha-2-join-c8bdx              Container started
+9m40s       Normal   Pulled                        pod/ha-2-join-c8bdx              Successfully pulled image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" in 3.848s (3.848s including waiting). Image size: 39127520 bytes.
+9m40s       Normal   Created                       pod/ha-2-join-c8bdx              Container created
+9m38s       Normal   Pulling                       pod/ha-2-join-c8bdx              Pulling image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie"
+9m33s       Normal   Created                       pod/ha-2-join-c8bdx              Container created
+9m33s       Normal   Pulled                        pod/ha-2-join-c8bdx              Successfully pulled image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" in 5.866s (5.866s including waiting). Image size: 274382578 bytes.
+9m32s       Normal   Started                       pod/ha-2-join-c8bdx              Container started
+9m22s       Normal   Scheduled                     pod/ha-2                         Successfully assigned ha/ha-2 to ip-10-43-23-173.ap-southeast-2.compute.internal
+9m22s       Normal   Completed                     job/ha-2-join                    Job completed
+9m13s       Normal   Pulled                        pod/ha-2                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+9m13s       Normal   Started                       pod/ha-2                         Container started
+9m13s       Normal   Created                       pod/ha-2                         Container created
+9m12s       Normal   Started                       pod/ha-2                         Container started
+9m12s       Normal   Created                       pod/ha-2                         Container created
+9m12s       Normal   Pulled                        pod/ha-2                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+9m3s        Normal   WaitForFirstConsumer          persistentvolumeclaim/ha-3       waiting for first consumer to be created before binding
+9m3s        Normal   SuccessfulCreate              job/ha-3-join                    Created pod: ha-3-join-xrc79
+9m3s        Normal   CreatingInstance              cluster/ha                       Creating instance ha-3
+9m3s        Normal   ExternalProvisioning          persistentvolumeclaim/ha-3       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+9m1s        Normal   Provisioning                  persistentvolumeclaim/ha-3       External provisioner is provisioning volume for claim "ha/ha-3"
+9m          Normal   Scheduled                     pod/ha-3-join-xrc79              Successfully assigned ha/ha-3-join-xrc79 to ip-10-43-32-235.ap-southeast-2.compute.internal
+8m59s       Normal   ProvisioningSucceeded         persistentvolumeclaim/ha-3       Successfully provisioned volume pvc-ec271b74-a542-4594-b91e-d07a5b68ff4d
+8m58s       Normal   SuccessfulAttachVolume        pod/ha-3-join-xrc79              AttachVolume.Attach succeeded for volume "pvc-ec271b74-a542-4594-b91e-d07a5b68ff4d"
+8m57s       Normal   Pulling                       pod/ha-3-join-xrc79              Pulling image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2"
+8m53s       Normal   Pulled                        pod/ha-3-join-xrc79              Successfully pulled image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" in 3.97s (3.97s including waiting). Image size: 39127520 bytes.
+8m53s       Normal   Created                       pod/ha-3-join-xrc79              Container created
+8m53s       Normal   Started                       pod/ha-3-join-xrc79              Container started
+8m52s       Normal   Pulling                       pod/ha-3-join-xrc79              Pulling image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie"
+8m46s       Normal   Pulled                        pod/ha-3-join-xrc79              Successfully pulled image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" in 6.182s (6.182s including waiting). Image size: 274382578 bytes.
+8m46s       Normal   Created                       pod/ha-3-join-xrc79              Container created
+8m46s       Normal   Started                       pod/ha-3-join-xrc79              Container started
+8m34s       Normal   Completed                     job/ha-3-join                    Job completed
+8m34s       Normal   Scheduled                     pod/ha-3                         Successfully assigned ha/ha-3 to ip-10-43-32-235.ap-southeast-2.compute.internal
+8m28s       Normal   Started                       pod/ha-3                         Container started
+8m28s       Normal   Created                       pod/ha-3                         Container created
+8m28s       Normal   Started                       pod/ha-3                         Container started
+8m28s       Normal   Pulled                        pod/ha-3                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+8m28s       Normal   Created                       pod/ha-3                         Container created
+8m28s       Normal   Pulled                        pod/ha-3                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+8m10s       Normal   Scheduled                     pod/ackcheck                     Successfully assigned ha/ackcheck to ip-10-43-5-179.ap-southeast-2.compute.internal
+8m9s        Normal   Pulled                        pod/ackcheck                     Successfully pulled image "<ecr>/pg-storage-lab/ackcheck:v1-20261201045141@sha256:6deefcf96e7dd543b8fb3de0e425f35869b37fd89842f6243b50b705a08ea6b4" in 452ms (452ms including waiting). Image size: 8884612 bytes.
+8m9s        Normal   Pulling                       pod/ackcheck                     Pulling image "<ecr>/pg-storage-lab/ackcheck:v1-20261201045141@sha256:6deefcf96e7dd543b8fb3de0e425f35869b37fd89842f6243b50b705a08ea6b4"
+8m9s        Normal   Created                       pod/ackcheck                     Container created
+8m9s        Normal   Started                       pod/ackcheck                     Container started
+4m48s       Normal   Killing                       pod/ha-1                         Stopping container postgres
+4m48s       Normal   FailingOver                   cluster/ha                       Current primary isn't healthy, initiating a failover from ha-1
+4m48s       Normal   NoPods                        poddisruptionbudget/ha-primary   No matching pods found
+4m45s       Normal   FailoverTarget                cluster/ha                       Failing over from ha-1 to ha-2
+4m28s       Normal   Scheduled                     pod/ha-1                         Successfully assigned ha/ha-1 to ip-10-43-13-205.ap-southeast-2.compute.internal
+4m24s       Normal   SuccessfulAttachVolume        pod/ha-1                         AttachVolume.Attach succeeded for volume "pvc-9535b447-e590-40e3-b9df-380137b30f0d"
+4m23s       Normal   Started                       pod/ha-1                         Container started
+4m23s       Normal   Created                       pod/ha-1                         Container created
+4m23s       Normal   Pulled                        pod/ha-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+4m22s       Normal   Started                       pod/ha-1                         Container started
+4m22s       Normal   Created                       pod/ha-1                         Container created
+4m22s       Normal   Pulled                        pod/ha-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod

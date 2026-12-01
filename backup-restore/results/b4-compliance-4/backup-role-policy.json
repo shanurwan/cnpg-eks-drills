@@ -1,0 +1,38 @@
+{
+    "Statement": [
+        {
+            "Action": [
+                "s3:ListBucket",
+                "s3:GetBucketLocation"
+            ],
+            "Condition": {
+                "StringLike": {
+                    "s3:prefix": [
+                        "ha/",
+                        "ha/*"
+                    ]
+                }
+            },
+            "Effect": "Allow",
+            "Resource": "arn:aws:s3:::pg-storage-lab-backups-<account>"
+        },
+        {
+            "Action": [
+                "s3:GetObject",
+                "s3:PutObject",
+                "s3:DeleteObject"
+            ],
+            "Effect": "Allow",
+            "Resource": "arn:aws:s3:::pg-storage-lab-backups-<account>/ha/*"
+        },
+        {
+            "Action": [
+                "kms:GenerateDataKey",
+                "kms:Decrypt"
+            ],
+            "Effect": "Allow",
+            "Resource": "<kms-key-arn>"
+        }
+    ],
+    "Version": "2012-10-17"
+}

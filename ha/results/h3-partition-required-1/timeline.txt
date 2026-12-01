@@ -1,0 +1,6 @@
+2026-12-01T05:20:06.949Z replication: ANY 1 ("ha-2","ha-3","ha-1") (SYNC=required)
+2026-12-01T05:20:19.980Z start: primary ha-1 on the node to isolate; local writer on the same node -> ha-1 directly
+2026-12-01T05:20:24.782Z writer started in ackcheck: 8 workers, 50/s total, 11m 
+2026-12-01T05:20:28.568Z local writer started: 4 workers, 20/s
+2026-12-01T05:21:32.696Z fault: node isolated (ens* dropped) for 300s
+2026-12-01T05:26:44.486Z healed: rules removed, primary is now ha-1

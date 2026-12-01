@@ -1,0 +1,21 @@
+# Snapshots, and StorageClasses for the restore and encryption drills.
+apiVersion: snapshot.storage.k8s.io/v1
+kind: VolumeSnapshotClass
+metadata:
+  name: ebs
+driver: ebs.csi.aws.com
+deletionPolicy: Delete
+---
+# Restored volumes are read from S3 on first access unless initialization is provisioned.
+# volumeInitializationRate (MiB/s) asks EBS to fill the volume at that rate before it is used.
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: gp3-init
+provisioner: ebs.csi.aws.com
+parameters:
+  type: gp3
+  csi.storage.k8s.io/fstype: ext4
+  volumeInitializationRate: "300"
+allowVolumeExpansion: true
+volumeBindingMode: WaitForFirstConsumer

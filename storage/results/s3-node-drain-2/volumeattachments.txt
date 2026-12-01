@@ -1,0 +1,5 @@
+NAME                                                                   ATTACHER          PV                                         NODE                                              ATTACHED   AGE
+csi-0f37f59d33923141a48796dcc9da70d6fd765a44af19b8d07a7b9a9bd29911e9   ebs.csi.aws.com   pvc-ec271b74-a542-4594-b91e-d07a5b68ff4d   ip-10-43-32-235.ap-southeast-2.compute.internal   true       139m
+csi-1eab8de9fa89b21f45668ea7a52617d92f0a292d5d272291780c5ac6b5bb5f9a   ebs.csi.aws.com   pvc-9535b447-e590-40e3-b9df-380137b30f0d   ip-10-43-13-205.ap-southeast-2.compute.internal   true       134m
+csi-8a784a14140f03741962f7b5df2d77c0367b9c3fb86212d69f35da11ab4744b8   ebs.csi.aws.com   pvc-d7420567-6c30-4859-884b-ea5523902b16   ip-10-43-5-179.ap-southeast-2.compute.internal    true       34s
+csi-c1f2ed3965a95cc2249b2c3d1fb89370ff2408a4e87d28760417d0eef7d0d7b5   ebs.csi.aws.com   pvc-1d16aa3c-0d80-47b6-a7d0-33bc886c5b49   ip-10-43-29-112.ap-southeast-2.compute.internal   true       41m

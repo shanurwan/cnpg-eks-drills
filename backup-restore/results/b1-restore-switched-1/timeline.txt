@@ -1,0 +1,9 @@
+2026-12-01T09:41:17.173Z base backup completed in 81 s
+2026-12-01T09:41:21.018Z writer started in ackcheck: 8 workers, 50/s total, 4m 
+2026-12-01T09:45:59.195Z WAL switched and archived before the loss
+2026-12-01T09:46:06.596Z loss: the cluster is treated as gone now (37 s since the last archived WAL, 0000000D0000000000000083 current, 0000000D0000000000000082 last archived)
+2026-12-01T09:47:36.392Z restored cluster ready 90 s after the restore was asked for (RTO)
+2026-12-01T09:47:40.455Z restored cluster accepts writes
+2026-12-01T09:47:57.596Z verify (ackcheck): {  "run": "b1-restore-switched-1",  "attempts": 95984,  "acked": 95984,  "failed": 0,  "ambiguous": 0,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 0,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "09:41:21.659",  "last_event": "09:45:21.571",  "outages": null,  "error_kinds": {},  "ok_latency_ms": {    "p
+2026-12-01T09:48:18.057Z collected
+2026-12-01T09:48:18.205Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/backup-restore/results/b1-restore-switched-1

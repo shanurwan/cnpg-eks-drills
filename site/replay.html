@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Replay</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wide">
+  <p class="small"><a href="index.html">← Postgres on EKS under failure</a></p>
+  <h1 id="title">Replay</h1>
+  <p id="caption"></p>
+  <div class="kpis" id="kpis"></div>
+  <div class="controls">
+    <button id="play">Play</button>
+    <select id="speed" aria-label="speed">
+      <option value="10">10×</option><option value="30" selected>30×</option><option value="60">60×</option>
+    </select>
+    <input id="t" type="range" aria-label="time">
+    <span class="clock" id="clock"></span>
+  </div>
+  <svg id="fig" width="100%" role="img" aria-label="replay figure"></svg>
+  <p class="small">Drag the slider, use ← → (5 s) and space. Click an event to jump to it. Dashed lines mark the events below.
+     Raw data: <a id="src" href="#"></a>.</p>
+  <div class="events" id="events"></div>
+</main>
+<script>
+window.CAPTIONS = {
+  "h3-async": "The primary's node loses all traffic on its physical interfaces for 300 s; a client on the same node keeps writing straight to the primary. With asynchronous replication (CNPG's default) the isolated primary keeps acknowledging those writes until it is stopped: the isolation check fails its liveness probe after ~31 s and the kubelet's smart shutdown lets open sessions commit for another 180 s (<code>smartShutdownTimeout</code>). A standby has been promoted on the other side, so every one of those writes is gone after the heal. Writes through the -rw Service lose nothing.",
+  "h3-sync": "The same partition with quorum synchronous replication (<code>dataDurability: required</code>). The isolated primary cannot get a standby's confirmation, so no commit completes: the local client sees timeouts, never a false acknowledgement. Nothing is lost.",
+  "h3-async-smart0": "Asynchronous replication again, with <code>smartShutdownTimeout: 0</code>. Only the ~31 s the isolation check needs remain; 2,488 acknowledged writes are lost instead of 16,892.",
+  "h1-pod-delete": "The primary pod is force-deleted under write load. A standby is promoted; writes through the -rw Service are refused for 23.7 s and no acknowledged write is lost.",
+  "h2-node-stop": "The primary's EC2 instance is force-stopped. It keeps running until the node group's health check terminates it about two minutes later; the write outage (25.1 s) starts then. No acknowledged write is lost.",
+  "h4-switchover": "A planned switchover to a standby: 8.8 s without acknowledged writes, none lost.",
+  "s1-disk-full": "A 2 GiB volume fills and Postgres stops. Raising the Cluster's <code>storage.size</code> has no effect: CloudNativePG 1.30.2 does not reconcile PVCs while an instance reports no space. Fifteen minutes later the PVC is patched by hand; the filesystem grows in 85 s, then Postgres waits out its crash-loop back-off. 21.8 min of failed writes.",
+  "s1-disk-full-pr11466": "The same drill with the operator built from 1.30.2 plus <a href=\"https://github.com/cloudnative-pg/cloudnative-pg/pull/11466\">PR #11466</a>, which reconciles PVC sizes before the disk-full guard. Writes are back 80 s after the Cluster change, with no manual step.",
+  "h5-restart": "<code>max_connections</code> raised, which needs a restart: CNPG restarts the standbys one by one, then the primary in place (<code>primaryUpdateMethod: restart</code>, the default). 11.3 s without acknowledged writes.",
+  "h5-switchover": "The same change with <code>primaryUpdateMethod: switchover</code>: the standbys restart, then a restarted standby is promoted. 6.5 s.",
+  "h6-operator-down": "The CNPG operator is scaled to zero, then the primary's pod is deleted. Failover is the operator's job: for the 300 s it stays down, nothing is promoted and the status still names the deleted pod. Writes return 7 s after the operator does: 337.7 s in all.",
+  "u1-major-upgrade": "<code>imageName</code> changed from PostgreSQL 17.12 to 18.7. CloudNativePG stops the cluster and runs <code>pg_upgrade</code>: 101.8 s without writes, all three instances ready again at 179 s, every acknowledged write and the 1 M-row table intact.",
+  "s3-drain": "A one-instance cluster's node is drained. The plain drain is refused by the cluster's PodDisruptionBudget; with <code>enablePDB: false</code> the pod moves, the EBS volume detaches and attaches to the other node, and the 274 MB Postgres image is pulled there: 38 s of failed heartbeats.",
+  "s4-stop": "The Postgres node gets an EC2 forced stop. On Amazon Linux 2023 the kubelet still runs its graceful node shutdown: Postgres is stopped, the volume is released and the pod starts on the other node. 80 s, no intervention.",
+  "s4-panic": "A kernel panic on the Postgres node (<code>sysrq c</code>). The node reboots itself and the pod restarts on it with its volume still attached: 50 s.",
+  "s8-volumegrow": "The same kind of steady fill with the volumegrow controller (operator/): the volume grows from 2 to 4 to 11 GiB before it is full, using 2 of the 4 EBS modifications allowed per 24 h. No heartbeat fails."
+};
+</script>
+<script src="replay.js"></script>
+</body>
+</html>

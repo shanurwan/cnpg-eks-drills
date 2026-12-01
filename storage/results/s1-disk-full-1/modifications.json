@@ -1,0 +1,21 @@
+{
+    "VolumesModifications": [
+        {
+            "VolumeId": "<ebs-volume>",
+            "ModificationState": "completed",
+            "TargetSize": 3,
+            "TargetIops": 3000,
+            "TargetVolumeType": "gp3",
+            "TargetThroughput": 125,
+            "TargetMultiAttachEnabled": false,
+            "OriginalSize": 2,
+            "OriginalIops": 3000,
+            "OriginalVolumeType": "gp3",
+            "OriginalThroughput": 125,
+            "OriginalMultiAttachEnabled": false,
+            "Progress": 100,
+            "StartTime": "2026-12-01T04:18:53+00:00",
+            "EndTime": "2026-12-01T04:20:35+00:00"
+        }
+    ]
+}

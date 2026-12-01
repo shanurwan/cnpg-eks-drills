@@ -1,0 +1,11 @@
+2026-12-01T09:11:03.398Z start: volume 2Gi, filling
+2026-12-01T09:11:35.082Z fill: 5 inserts done
+2026-12-01T09:12:01.396Z fill: 10 inserts done
+2026-12-01T09:12:18.692Z fill: insert 13 refused: ERROR:  could not extend file "base/16385/16400.1": No space left on device HINT:  Check free disk space. command terminated with exit code 1 
+2026-12-01T09:12:18.816Z full: holding 120s
+2026-12-01T09:14:23.169Z grow: Cluster storage.size set to 3Gi
+2026-12-01T09:15:32.638Z PVC capacity is 3Gi (69 s after waiting started)
+2026-12-01T09:15:43.780Z writes OK again (11 s after waiting started)
+2026-12-01T09:15:43.972Z writes OK 80 s after the grow
+2026-12-01T09:17:40.199Z collected
+2026-12-01T09:17:40.320Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s1-disk-full-pr11466-1

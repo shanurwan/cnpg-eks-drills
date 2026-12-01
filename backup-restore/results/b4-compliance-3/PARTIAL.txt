@@ -1,0 +1,1 @@
+INCOMPLETE: stopped at the volume list (the AWS CLI on Windows returned "None\r", so the unencrypted-volume check called KMS with an invalid key ID). The five bucket/key/role checks in checks.txt are valid. Rerun as b4-compliance-2.

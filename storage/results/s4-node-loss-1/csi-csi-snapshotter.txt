@@ -1,0 +1,3 @@
+I1201 10:16:00.293206       1 main.go:249] Start NewCSISnapshotSideCarController with snapshotter [ebs.csi.aws.com] kubeconfig [] csiTimeout [1m0s] csiAddress [/var/lib/csi/sockets/pluginproxy/csi.sock] resyncPeriod [15m0s] snapshotNamePrefix [snapshot] snapshotNameUUIDLength [59268605553264]
+E1201 10:16:00.337230       1 main.go:276] error determining if driver supports create/delete group snapshot operations: rpc error: code = Unimplemented desc = unknown service csi.v1.GroupController
+I1201 10:16:00.339701       1 leaderelection.go:258] "Attempting to acquire leader lease..." lock="kube-system/external-snapshotter-leader-ebs-csi-aws-com"

@@ -1,0 +1,7 @@
+# namespace/pvc | storage class | encrypted | kms key
+drill/pg-enc-1 | gp3-kms | True | 
+drill/pg-new1-1 | gp3-expand | False | 
+ha/ha-1 | gp3-expand | False | 
+ha/ha-2 | gp3-expand | False | 
+ha/ha-3 | gp3-expand | False | 
+# checked by hand at 2026-12-01T08:28:14Z: the kms key column above is empty because of a lookup bug in the script's helper; drill/pg-enc-1's EBS volume KmsKeyId equals the lab key (terraform output kms_key_arn), alias/pg-storage-lab-ebs. The other four volumes have no key: they are not encrypted.

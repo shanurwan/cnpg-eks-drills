@@ -1,0 +1,15 @@
+# gp3 encrypted with the customer managed key. scripts/s6-encryption.sh fills in KMS_KEY_ARN
+# from the terraform output, so the key ARN is never committed.
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: gp3-kms
+provisioner: ebs.csi.aws.com
+parameters:
+  type: gp3
+  csi.storage.k8s.io/fstype: ext4
+  encrypted: "true"
+  kmsKeyId: KMS_KEY_ARN
+allowVolumeExpansion: true
+reclaimPolicy: Delete
+volumeBindingMode: WaitForFirstConsumer

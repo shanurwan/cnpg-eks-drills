@@ -1,0 +1,10 @@
+2026-12-01T10:50:08.317Z start: primary ha-3; operator replicas 1
+2026-12-01T10:50:12.182Z writer started in ackcheck: 8 workers, 50/s total, 11m 
+2026-12-01T10:51:18.520Z operator stopped
+2026-12-01T10:51:22.063Z fault: ha-3 force-deleted with the operator down
+2026-12-01T10:56:29.050Z after 300s without the operator: primary ha-3, pods ha-1:Running ha-2:Running 
+2026-12-01T10:56:32.530Z operator started again
+2026-12-01T10:56:46.355Z healthy 7 s after the operator came back, primary ha-3
+2026-12-01T11:01:28.131Z verify (ackcheck): {  "run": "h6-operator-down-1",  "attempts": 130512,  "acked": 128884,  "failed": 1612,  "ambiguous": 16,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 8,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "10:50:12.804",  "last_event": "11:01:12.770",  "outages": [    {      "from": "10:51:24.147",      "to": "
+2026-12-01T11:01:53.573Z collected
+2026-12-01T11:01:53.725Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/ha/results/h6-operator-down-1

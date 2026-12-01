@@ -1,0 +1,12 @@
+INPUT        0        0 DROP       all  --  eth+   *       0.0.0.0/0            0.0.0.0/0           
+INPUT        0        0 DROP       all  --  ens+   *       0.0.0.0/0            0.0.0.0/0           
+INPUT       36     6300 DROP       all  --  enp+   *       0.0.0.0/0            0.0.0.0/0           
+OUTPUT        0        0 DROP       all  --  *      eth+    0.0.0.0/0            0.0.0.0/0           
+OUTPUT        0        0 DROP       all  --  *      ens+    0.0.0.0/0            0.0.0.0/0           
+OUTPUT     4607   679026 DROP       all  --  *      enp+    0.0.0.0/0            0.0.0.0/0           
+FORWARD        0        0 DROP       all  --  *      eth+    0.0.0.0/0            0.0.0.0/0           
+FORWARD        0        0 DROP       all  --  eth+   *       0.0.0.0/0            0.0.0.0/0           
+FORWARD        0        0 DROP       all  --  *      ens+    0.0.0.0/0            0.0.0.0/0           
+FORWARD        0        0 DROP       all  --  ens+   *       0.0.0.0/0            0.0.0.0/0           
+FORWARD     1111   235851 DROP       all  --  *      enp+    0.0.0.0/0            0.0.0.0/0           
+FORWARD      847    66135 DROP       all  --  enp+   *       0.0.0.0/0            0.0.0.0/0           

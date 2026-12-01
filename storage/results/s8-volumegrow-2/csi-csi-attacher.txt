@@ -1,0 +1,4 @@
+I1201 05:38:40.628303       1 csi_handler.go:264] "Attaching" VolumeAttachment="cs<instance>"
+I1201 05:38:42.418775       1 csi_handler.go:276] "Attached" VolumeAttachment="cs<instance>"
+I1201 06:19:40.172719       1 csi_handler.go:295] "Detaching" VolumeAttachment="cs<instance>"
+I1201 06:19:49.577139       1 csi_handler.go:594] "Detached" VolumeAttachment="cs<instance>"

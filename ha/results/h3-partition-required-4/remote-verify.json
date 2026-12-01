@@ -1,0 +1,37 @@
+{
+  "run": "h3-partition-required-4",
+  "attempts": 233007,
+  "acked": 232672,
+  "failed": 319,
+  "ambiguous": 16,
+  "lost_acked": 0,
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {},
+  "ambiguous_present": 8,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "07:53:24.060",
+  "last_event": "08:04:24.033",
+  "outages": [
+    {
+      "from": "07:54:32.108",
+      "to": "07:55:50.476",
+      "seconds": 78.367718,
+      "errors_in_window": 335,
+      "first_error": "timeout: context deadline exceeded"
+    }
+  ],
+  "error_kinds": {
+    "connection refused": 31,
+    "failed to connect to `user=app database=app`: 172.20.99.49:5432 (ha-rw): dial error: timeout: context deadline exceeded": 186,
+    "i/o timeout": 102,
+    "timeout: context deadline exceeded": 16
+  },
+  "ok_latency_ms": {
+    "p100": 187,
+    "p50": 5,
+    "p95": 5,
+    "p99": 6
+  }
+}

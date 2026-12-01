@@ -1,0 +1,4 @@
+NAME    READY   STATUS    RESTARTS   AGE     IP             NODE                                              NOMINATED NODE   READINESS GATES
+upg-1   1/1     Running   0          4m3s    10.43.15.137   ip-10-43-13-205.ap-southeast-2.compute.internal   <none>           <none>
+upg-2   1/1     Running   0          3m14s   10.43.44.123   ip-10-43-32-235.ap-southeast-2.compute.internal   <none>           <none>
+upg-3   1/1     Running   0          2m17s   10.43.28.11    ip-10-43-29-112.ap-southeast-2.compute.internal   <none>           <none>

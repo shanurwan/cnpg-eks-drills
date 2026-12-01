@@ -1,0 +1,2 @@
+ABORTED: no fault was injected. The drop rules matched interfaces ens+, but this node's interfaces are enp39s0 and enp40s0 (Amazon Linux 2023 on m7i-flex), so iptables-counters.txt shows 0 packets dropped and the cluster stayed healthy. Fixed in scripts/h3-partition.sh (en+ and eth+); see h3-partition-required-2.
+The script then stopped with a syntax error because scripts/h3-partition.sh was edited while it ran; nothing after the heal was collected.

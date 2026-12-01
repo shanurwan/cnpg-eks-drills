@@ -1,0 +1,11 @@
+2026-12-01T05:06:40.017Z start: pg-1 is Running (Not enough disk space), PVC 5Gi ControllerResizeInProgress
+2026-12-01T05:06:44.482Z last acknowledged write: 2026-12-01T04:43:51Z
+2026-12-01T05:11:13.786Z snapshot snap-lock1 of pg-1 ready (266 s, size 5Gi)
+2026-12-01T05:11:20.277Z restore: cluster pg-new1 from snapshot snap-lock1 on gp3-expand (10Gi)
+2026-12-01T05:12:21.169Z cluster pg-new1 Ready (61 s)
+2026-12-01T05:12:24.474Z pg-new1 ready 354 s after the start, on a 10Gi volume
+2026-12-01T05:22:00.808Z note: the script stopped here: its 120 s query timeout expired counting the fill table on the restored volume (first read from a snapshot, see S5); the steps below were run by hand
+2026-12-01T05:22:04.996Z validation: newest heartbeat row 2026-12-01T04:43:51.228Z, last acknowledged 2026-12-01T04:43:51Z
+2026-12-01T05:22:41.547Z fill rows: 4300000 (count took 36 s on the restored volume)
+2026-12-01T05:22:45.644Z write on pg-new1: OK
+2026-12-01T05:22:45.852Z validation: PASS if the newest row is at or after the last acknowledged write: PASS

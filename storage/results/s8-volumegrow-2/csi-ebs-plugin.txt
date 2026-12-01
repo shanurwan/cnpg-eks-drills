@@ -1,0 +1,7 @@
+I1201 05:38:40.641766       1 controller.go:507] "ControllerPublishVolume: attaching" volumeID="<ebs-volume>" nodeID="<instance>"
+I1201 05:38:42.418455       1 controller.go:518] "ControllerPublishVolume: attached" volumeID="<ebs-volume>" nodeID="<instance>" devicePath="/dev/xvdac"
+I1201 06:19:40.173221       1 controller.go:604] "ControllerUnpublishVolume: detaching" volumeID="<ebs-volume>" nodeID="<instance>"
+I1201 06:19:41.724890       1 cloud.go:1862] "Waiting for volume state" volumeID="<ebs-volume>" actual="detaching" desired="detached"
+I1201 06:19:43.292568       1 cloud.go:1862] "Waiting for volume state" volumeID="<ebs-volume>" actual="detaching" desired="detached"
+I1201 06:19:45.701026       1 cloud.go:1862] "Waiting for volume state" volumeID="<ebs-volume>" actual="detaching" desired="detached"
+I1201 06:19:49.576807       1 controller.go:612] "ControllerUnpublishVolume: detached" volumeID="<ebs-volume>" nodeID="<instance>"

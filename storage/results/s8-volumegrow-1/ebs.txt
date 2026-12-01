@@ -1,0 +1,43 @@
+# epoch | ebs size state attachment | ebs modification (state progress target)
+1796102649 | 2 in-use attached | none
+1796102669 | 2 in-use attached | none
+1796102689 | 2 in-use attached | none
+1796102711 | 2 in-use attached | none
+1796102731 | 2 in-use attached | optimizing 14 8
+1796102752 | 8 in-use attached | optimizing 14 8
+1796102772 | 8 in-use attached | optimizing 14 8
+1796102791 | 8 in-use attached | optimizing 14 8
+1796102812 | 8 in-use attached | optimizing 14 8
+1796102835 | 8 in-use attached | optimizing 14 8
+1796102856 | 8 in-use attached | optimizing 14 8
+1796102875 | 8 in-use attached | optimizing 14 8
+1796102895 | 8 in-use attached | optimizing 14 8
+1796102915 | 8 in-use attached | optimizing 14 8
+1796102935 | 8 in-use attached | optimizing 14 8
+1796102956 | 8 in-use attached | optimizing 14 8
+1796102976 | 8 in-use attached | optimizing 14 8
+1796102996 | 8 in-use attached | optimizing 14 8
+1796103016 | 8 in-use attached | optimizing 14 8
+1796103037 | 8 in-use attached | completed 100 8
+1796103058 | 8 in-use attached | completed 100 8
+1796103078 | 100 in-use attached | optimizing 2 100
+1796103099 | 100 in-use attached | optimizing 2 100
+1796103119 | 100 in-use attached | optimizing 2 100
+1796103139 | 100 in-use attached | optimizing 2 100
+1796103160 | 100 in-use attached | optimizing 2 100
+1796103180 | 100 in-use attached | optimizing 2 100
+1796103201 | 100 in-use attached | optimizing 2 100
+1796103222 | 100 in-use attached | optimizing 2 100
+1796103243 | 100 in-use attached | optimizing 2 100
+1796103263 | 100 in-use attached | optimizing 2 100
+1796103287 | 100 in-use attached | optimizing 2 100
+1796103309 | 100 in-use attached | optimizing 2 100
+1796103329 | 100 in-use attached | optimizing 2 100
+1796103350 | 100 in-use attached | optimizing 2 100
+1796103371 | 100 in-use attached | optimizing 2 100
+1796103392 | 100 in-use attached | completed 100 100
+1796103413 | 100 in-use attached | completed 100 100
+1796103433 | 100 in-use attached | completed 100 100
+1796103451 | ? | none
+1796103470 | ? | none
+1796103487 | ? | none

@@ -1,0 +1,22 @@
+LAST SEEN   TYPE      REASON                       OBJECT                        MESSAGE
+13m         Normal    WaitForFirstConsumer         persistentvolumeclaim/pg8-1   waiting for first consumer to be created before binding
+13m         Normal    Provisioning                 persistentvolumeclaim/pg8-1   External provisioner is provisioning volume for claim "drill/pg8-1"
+13m         Normal    ExternalProvisioning         persistentvolumeclaim/pg8-1   Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+13m         Normal    ProvisioningSucceeded        persistentvolumeclaim/pg8-1   Successfully provisioned volume pvc-200a8f95-a9b0-43fb-810f-860c1a69bf25
+13m         Normal    Scheduled                    pod/pg8-1                     Successfully assigned drill/pg8-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+13m         Normal    Started                      pod/pg8-1                     Container started
+13m         Normal    Started                      pod/pg8-1                     Container started
+13m         Normal    Pulled                       pod/pg8-1                     Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+13m         Normal    Created                      pod/pg8-1                     Container created
+13m         Normal    Pulled                       pod/pg8-1                     Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+13m         Normal    Created                      pod/pg8-1                     Container created
+11m         Normal    Grow                         persistentvolumeclaim/pg8-1   8% used: grow to 8Gi (8.3% used, full in 18m0s, 4 of 4 modifications left)
+8m24s       Normal    Grow                         persistentvolumeclaim/pg8-1   8% used: grow to 27Gi (8.9% used, full in 21m0s, 3 of 4 modifications left)
+7m24s       Normal    Grow                         persistentvolumeclaim/pg8-1   12% used: grow to 100Gi (12.1% used, full in 28m0s, 2 of 4 modifications left)
+7m21s       Warning   VolumeResizeFailed           persistentvolumeclaim/pg8-1   resize volume "pvc-200a8f95-a9b0-43fb-810f-860c1a69bf25" by resizer "ebs.csi.aws.com" failed: rpc error: code = Internal desc = Could not resize volume "<ebs-volume>": rpc error: code = Internal desc = Could not modify volume "<ebs-volume>": volume "<ebs-volume>" in OPTIMIZING state, cannot currently modify
+5m42s       Normal    Resizing                     persistentvolumeclaim/pg8-1   External resizer is resizing volume pvc-200a8f95-a9b0-43fb-810f-860c1a69bf25
+5m34s       Normal    FileSystemResizeRequired     persistentvolumeclaim/pg8-1   Require file system resize of volume on node
+5m24s       Warning   GrowBlocked                  persistentvolumeclaim/pg8-1   15% used, grow needed but blocked until 2026-12-02T05:25:24Z: only the reserved slot is left; it is spent at 95% used or when full within 15m0s
+5m23s       Normal    FileSystemResizeSuccessful   persistentvolumeclaim/pg8-1   MountVolume.NodeExpandVolume succeeded for volume "pvc-200a8f95-a9b0-43fb-810f-860c1a69bf25" ip-10-43-8-157.ap-southeast-2.compute.internal
+5m23s       Normal    FileSystemResizeSuccessful   pod/pg8-1                     MountVolume.NodeExpandVolume succeeded for volume "pvc-200a8f95-a9b0-43fb-810f-860c1a69bf25" ip-10-43-8-157.ap-southeast-2.compute.internal
+5m23s       Normal    ExternalExpanding            persistentvolumeclaim/pg8-1   waiting for an external controller to expand this PVC

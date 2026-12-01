@@ -1,0 +1,82 @@
+# epoch | current primary | target primary | phase | instance:node-az:ready:role ...
+1796101607 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101616 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101625 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101635 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101644 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101653 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101663 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101672 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101681 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101690 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101699 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101708 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101717 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101726 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101735 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101744 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101753 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101762 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101772 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101781 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101790 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101799 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101808 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101817 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:True:primary ha-3:node:True:replica 
+1796101825 | ha-2 | ha-2 | Cluster in healthy state | ha-1:node:True:replica ha-2:node:False:unhealthy ha-3:node:True:replica 
+1796101834 | ha-2 | ha-1 | Failing over | ha-1:node:True:replica ha-2:node:False:unhealthy ha-3:node:True:replica 
+1796101843 | ha-2 | ha-1 | Failing over | ha-1:node:True:replica ha-2:node:False:unhealthy ha-3:node:True:replica 
+1796101852 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101861 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101869 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101878 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101887 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101895 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101904 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101913 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101921 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101930 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101939 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101948 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101957 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101966 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101975 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101984 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796101992 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102001 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102010 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102018 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102027 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102036 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102045 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102053 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102062 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102071 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102080 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102089 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102098 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102106 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102115 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102124 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102132 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102141 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102150 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102159 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102167 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102176 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102185 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102194 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102203 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102212 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102220 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102229 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102238 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102247 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102256 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102266 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102275 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102285 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False: ha-3:node:True:replica 
+1796102296 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:False:replica ha-3:node:True:replica 
+1796102306 | ha-1 | ha-1 | Waiting for the instances to become active | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796102315 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 
+1796102323 | ha-1 | ha-1 | Cluster in healthy state | ha-1:node:True:primary ha-2:node:True:replica ha-3:node:True:replica 

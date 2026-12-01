@@ -1,0 +1,10 @@
+# namespace/pvc | encrypted | kms key
+ha/ha-1 | False | none
+ha/ha-2 | False | none
+ha/ha-3 | False | none
+ha/upg-1 | False | none
+ha/upg-2 | False | none
+ha/upg-3 | False | none
+drill/pg-enc-1 | True | alias/pg-storage-lab-ebs
+drill/pg-new1-1 | False | none
+drill/pg11-1 | False | none

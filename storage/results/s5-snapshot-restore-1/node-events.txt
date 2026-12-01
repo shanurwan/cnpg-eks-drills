@@ -1,0 +1,6 @@
+NAMESPACE   LAST SEEN   TYPE     REASON                    OBJECT                                                 MESSAGE
+default     7m51s       Normal   NodeNotReady              node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeNotReady
+default     3m37s       Normal   NodeHasSufficientMemory   node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeHasSufficientMemory
+default     3m37s       Normal   NodeHasNoDiskPressure     node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeHasNoDiskPressure
+default     3m37s       Normal   NodeHasSufficientPID      node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeHasSufficientPID
+default     3m37s       Normal   NodeReady                 node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeReady

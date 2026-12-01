@@ -1,0 +1,24 @@
+{
+  "run": "b1-restore-switched-1",
+  "attempts": 95984,
+  "acked": 95984,
+  "failed": 0,
+  "ambiguous": 0,
+  "lost_acked": 0,
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {},
+  "ambiguous_present": 0,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "09:41:21.659",
+  "last_event": "09:45:21.571",
+  "outages": null,
+  "error_kinds": {},
+  "ok_latency_ms": {
+    "p100": 75,
+    "p50": 5,
+    "p95": 5,
+    "p99": 6
+  }
+}

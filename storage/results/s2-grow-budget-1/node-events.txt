@@ -1,0 +1,31 @@
+NAMESPACE   LAST SEEN   TYPE      REASON                    OBJECT                                                 MESSAGE
+default     15m         Normal    Starting                  node/ip-10-43-13-205.ap-southeast-2.compute.internal   
+default     15m         Normal    Starting                  node/ip-10-43-32-235.ap-southeast-2.compute.internal   
+default     15m         Normal    Starting                  node/ip-10-43-23-173.ap-southeast-2.compute.internal   
+default     15m         Normal    NodeHasSufficientPID      node/ip-10-43-23-173.ap-southeast-2.compute.internal   Node ip-10-43-23-173.ap-southeast-2.compute.internal status is now: NodeHasSufficientPID
+default     15m         Normal    NodeAllocatableEnforced   node/ip-10-43-23-173.ap-southeast-2.compute.internal   Updated Node Allocatable limit across pods
+default     15m         Normal    Starting                  node/ip-10-43-23-173.ap-southeast-2.compute.internal   Starting kubelet.
+default     15m         Warning   InvalidDiskCapacity       node/ip-10-43-23-173.ap-southeast-2.compute.internal   invalid capacity 0 on image filesystem
+default     15m         Normal    NodeHasSufficientMemory   node/ip-10-43-23-173.ap-southeast-2.compute.internal   Node ip-10-43-23-173.ap-southeast-2.compute.internal status is now: NodeHasSufficientMemory
+default     15m         Normal    NodeHasNoDiskPressure     node/ip-10-43-23-173.ap-southeast-2.compute.internal   Node ip-10-43-23-173.ap-southeast-2.compute.internal status is now: NodeHasNoDiskPressure
+default     15m         Normal    NodeAllocatableEnforced   node/ip-10-43-13-205.ap-southeast-2.compute.internal   Updated Node Allocatable limit across pods
+default     15m         Warning   InvalidDiskCapacity       node/ip-10-43-13-205.ap-southeast-2.compute.internal   invalid capacity 0 on image filesystem
+default     15m         Normal    NodeHasNoDiskPressure     node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeHasNoDiskPressure
+default     15m         Normal    NodeHasSufficientMemory   node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeHasSufficientMemory
+default     15m         Normal    NodeHasSufficientPID      node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeHasSufficientPID
+default     15m         Normal    Starting                  node/ip-10-43-13-205.ap-southeast-2.compute.internal   Starting kubelet.
+default     15m         Normal    Synced                    node/ip-10-43-23-173.ap-southeast-2.compute.internal   Node synced successfully
+default     15m         Normal    NodeAllocatableEnforced   node/ip-10-43-32-235.ap-southeast-2.compute.internal   Updated Node Allocatable limit across pods
+default     15m         Normal    NodeHasSufficientPID      node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeHasSufficientPID
+default     15m         Normal    NodeHasNoDiskPressure     node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeHasNoDiskPressure
+default     15m         Normal    NodeHasSufficientMemory   node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeHasSufficientMemory
+default     15m         Normal    Starting                  node/ip-10-43-32-235.ap-southeast-2.compute.internal   Starting kubelet.
+default     15m         Warning   InvalidDiskCapacity       node/ip-10-43-32-235.ap-southeast-2.compute.internal   invalid capacity 0 on image filesystem
+default     15m         Normal    RegisteredNode            node/ip-10-43-23-173.ap-southeast-2.compute.internal   Node ip-10-43-23-173.ap-southeast-2.compute.internal event: Registered Node ip-10-43-23-173.ap-southeast-2.compute.internal in Controller
+default     15m         Normal    Synced                    node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node synced successfully
+default     15m         Normal    Synced                    node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node synced successfully
+default     15m         Normal    RegisteredNode            node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal event: Registered Node ip-10-43-13-205.ap-southeast-2.compute.internal in Controller
+default     15m         Normal    RegisteredNode            node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal event: Registered Node ip-10-43-32-235.ap-southeast-2.compute.internal in Controller
+default     15m         Normal    NodeReady                 node/ip-10-43-23-173.ap-southeast-2.compute.internal   Node ip-10-43-23-173.ap-southeast-2.compute.internal status is now: NodeReady
+default     15m         Normal    NodeReady                 node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeReady
+default     15m         Normal    NodeReady                 node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeReady

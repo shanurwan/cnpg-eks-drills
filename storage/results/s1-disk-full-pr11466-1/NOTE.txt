@@ -1,0 +1,7 @@
+Same drill as s1-disk-full-1, with the CloudNativePG operator built from v1.30.2 plus the commit of
+cloudnative-pg PR #11466 (3d93913, "fix: reconcile WAL PVC resize before disk-full guard"),
+cherry-picked; the only conflict was two new functions added at the same place, both kept. The
+PR's own regression test passes on that build. Only the operator Deployment's image was replaced
+(official 1.30.2 image with /manager swapped); OPERATOR_IMAGE_NAME stayed on the official 1.30.2,
+so no instance pod was restarted by the test build. Fresh cluster pg11, same 2Gi -> 3Gi grow
+through the Cluster's storage.size only, no manual PVC patch.

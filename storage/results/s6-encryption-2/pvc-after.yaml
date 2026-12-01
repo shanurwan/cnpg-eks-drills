@@ -1,0 +1,154 @@
+apiVersion: v1
+items:
+- apiVersion: v1
+  kind: PersistentVolumeClaim
+  metadata:
+    annotations:
+      cnpg.io/nodeSerial: "1"
+      cnpg.io/operatorVersion: 1.30.2
+      cnpg.io/pvcStatus: ready
+      pv.kubernetes.io/bind-completed: "yes"
+      pv.kubernetes.io/bound-by-controller: "yes"
+      volume.beta.kubernetes.io/storage-provisioner: ebs.csi.aws.com
+      volume.kubernetes.io/selected-node: ip-10-43-8-157.ap-southeast-2.compute.internal
+      volume.kubernetes.io/storage-provisioner: ebs.csi.aws.com
+    creationTimestamp: "2026-12-01T08:18:37Z"
+    finalizers:
+    - kubernetes.io/pvc-protection
+    labels:
+      app.kubernetes.io/component: database
+      app.kubernetes.io/managed-by: cloudnative-pg
+      app.kubernetes.io/name: postgresql
+      cnpg.io/cluster: pg-enc
+      cnpg.io/instanceName: pg-enc-1
+      cnpg.io/instanceRole: primary
+      cnpg.io/pvcRole: PG_DATA
+      role: primary
+    name: pg-enc-1
+    namespace: drill
+    ownerReferences:
+    - apiVersion: postgresql.cnpg.io/v1
+      controller: true
+      kind: Cluster
+      name: pg-enc
+      uid: 85268fbe-d7ae-45c0-8bc0-6490f5165427
+    resourceVersion: "109037"
+    uid: 43845ede-0a52-4f85-aa22-0f24b80016a6
+  spec:
+    accessModes:
+    - ReadWriteOnce
+    dataSource:
+      apiGroup: snapshot.storage.k8s.io
+      kind: VolumeSnapshot
+      name: snap-e2
+    dataSourceRef:
+      apiGroup: snapshot.storage.k8s.io
+      kind: VolumeSnapshot
+      name: snap-e2
+    resources:
+      requests:
+        storage: 10Gi
+    storageClassName: gp3-kms
+    volumeMode: Filesystem
+    volumeName: pvc-43845ede-0a52-4f85-aa22-0f24b80016a6
+  status:
+    accessModes:
+    - ReadWriteOnce
+    capacity:
+      storage: 10Gi
+    phase: Bound
+- apiVersion: v1
+  kind: PersistentVolumeClaim
+  metadata:
+    annotations:
+      cnpg.io/nodeSerial: "1"
+      cnpg.io/operatorVersion: 1.30.2
+      cnpg.io/pvcStatus: ready
+      pv.kubernetes.io/bind-completed: "yes"
+      pv.kubernetes.io/bound-by-controller: "yes"
+      volume.beta.kubernetes.io/storage-provisioner: ebs.csi.aws.com
+      volume.kubernetes.io/selected-node: ip-10-43-8-157.ap-southeast-2.compute.internal
+      volume.kubernetes.io/storage-provisioner: ebs.csi.aws.com
+    creationTimestamp: "2026-12-01T05:11:21Z"
+    finalizers:
+    - kubernetes.io/pvc-protection
+    labels:
+      app.kubernetes.io/component: database
+      app.kubernetes.io/managed-by: cloudnative-pg
+      app.kubernetes.io/name: postgresql
+      cnpg.io/cluster: pg-new1
+      cnpg.io/instanceName: pg-new1-1
+      cnpg.io/instanceRole: primary
+      cnpg.io/pvcRole: PG_DATA
+      role: primary
+    name: pg-new1-1
+    namespace: drill
+    ownerReferences:
+    - apiVersion: postgresql.cnpg.io/v1
+      controller: true
+      kind: Cluster
+      name: pg-new1
+      uid: 023d7523-a05d-4558-ae34-caa3bd8bde01
+    resourceVersion: "108692"
+    uid: d7420567-6c30-4859-884b-ea5523902b16
+  spec:
+    accessModes:
+    - ReadWriteOnce
+    dataSource:
+      apiGroup: snapshot.storage.k8s.io
+      kind: VolumeSnapshot
+      name: snap-lock1
+    dataSourceRef:
+      apiGroup: snapshot.storage.k8s.io
+      kind: VolumeSnapshot
+      name: snap-lock1
+    resources:
+      requests:
+        storage: 10Gi
+    storageClassName: gp3-expand
+    volumeMode: Filesystem
+    volumeName: pvc-d7420567-6c30-4859-884b-ea5523902b16
+  status:
+    accessModes:
+    - ReadWriteOnce
+    capacity:
+      storage: 10Gi
+    phase: Bound
+- apiVersion: v1
+  kind: PersistentVolumeClaim
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"v1","kind":"PersistentVolumeClaim","metadata":{"annotations":{},"name":"probe-new-volume","namespace":"drill"},"spec":{"accessModes":["ReadWriteOnce"],"resources":{"requests":{"storage":"1Gi"}},"storageClassName":"gp3-kms"}}
+      pv.kubernetes.io/bind-completed: "yes"
+      pv.kubernetes.io/bound-by-controller: "yes"
+      volume.beta.kubernetes.io/storage-provisioner: ebs.csi.aws.com
+      volume.kubernetes.io/selected-node: ip-10-43-8-157.ap-southeast-2.compute.internal
+      volume.kubernetes.io/storage-provisioner: ebs.csi.aws.com
+    creationTimestamp: "2026-12-01T08:33:31Z"
+    deletionGracePeriodSeconds: 0
+    deletionTimestamp: "2026-12-01T08:51:49Z"
+    finalizers:
+    - kubernetes.io/pvc-protection
+    name: probe-new-volume
+    namespace: drill
+    resourceVersion: "123462"
+    uid: 67038877-d936-4624-ac58-e2fc09cde633
+  spec:
+    accessModes:
+    - ReadWriteOnce
+    resources:
+      requests:
+        storage: 1Gi
+    storageClassName: gp3-kms
+    volumeMode: Filesystem
+    volumeName: pvc-67038877-d936-4624-ac58-e2fc09cde633
+  status:
+    accessModes:
+    - ReadWriteOnce
+    capacity:
+      storage: 1Gi
+    phase: Bound
+kind: List
+metadata:
+  resourceVersion: ""

@@ -1,0 +1,1 @@
+volume_type=gp3 size=10GiB az=ap-southeast-2a

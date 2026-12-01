@@ -1,0 +1,24 @@
+# epoch | pvc spec | pvc status | allocated | resize status | pvc conditions | df used/avail MiB | pod node | pod ready | cnpg phase
+1796116274 | 2Gi | 2Gi |  |  |  |  64 1867 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796116290 | 2Gi | 2Gi |  |  |  |  645 1286 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796116307 | 2Gi | 2Gi |  |  |  | 1242 689 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796116323 | 2Gi | 2Gi |  |  |  | 1551 380 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796116340 | 2Gi | 2Gi |  |  |  | 1860 71 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796116356 | 2Gi | 2Gi |  |  |  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796116373 | 2Gi | 2Gi |  |  |  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796116390 | 2Gi | 2Gi |  |  |  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796116406 | 2Gi | 2Gi |  |  |  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796116422 | 2Gi | 2Gi |  |  |  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796116439 | 2Gi | 2Gi |  |  |  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796116457 | 2Gi | 2Gi |  |  |  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796116476 | 2Gi | 2Gi |  |  |  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796116494 | 3Gi | 2Gi | 3Gi | NodeResizePending | Resizing=True FileSystemResizePending=True  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796116511 | 3Gi | 2Gi | 3Gi | NodeResizePending | Resizing=True FileSystemResizePending=True  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796116529 | 3Gi | 2Gi | 3Gi | NodeResizePending | Resizing=True FileSystemResizePending=True  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796116547 | 3Gi | 3Gi | 3Gi |  |  | 1931 1008 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796116564 | 3Gi | 3Gi | 3Gi |  |  | 1931 1008 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796116580 | 3Gi | 3Gi | 3Gi |  |  | 1931 1008 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796116598 | 3Gi | 3Gi | 3Gi |  |  | 1931 1008 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796116615 | 3Gi | 3Gi | 3Gi |  |  | 1931 1008 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796116632 | 3Gi | 3Gi | 3Gi |  |  | 1931 1008 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796116650 | 3Gi | 3Gi | 3Gi |  |  | 1931 1008 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state

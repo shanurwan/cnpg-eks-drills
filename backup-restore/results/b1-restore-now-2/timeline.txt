@@ -1,0 +1,10 @@
+2026-12-01T09:33:06.116Z base backup completed in 72 s
+2026-12-01T09:33:09.984Z writer started in ackcheck: 8 workers, 50/s total, 4m 
+2026-12-01T09:37:20.517Z loss: the cluster is treated as gone now (82 s since the last archived WAL, 0000000D0000000000000080 current, 0000000D000000000000007F last archived)
+2026-12-01T09:38:47.188Z restored cluster ready 87 s after the restore was asked for (RTO)
+2026-12-01T09:38:51.189Z restored cluster accepts writes
+2026-12-01T09:39:04.890Z verify failed in ackcheck
+2026-12-01T09:39:13.999Z verify (ackcheck): {  "run": "b1-restore-now-2",  "attempts": 95911,  "acked": 95911,  "failed": 0,  "ambiguous": 0,  "lost_acked": 29279,  "lost_acked_sample": [    "7/8329",    "2/8330",    "0/8330",    "5/8330",    "6/8330",    "1/8331",    "3/8330",    "4/8330",    "7/8330",    "6/8331",    "1/8332",    "0/8331",    "5/8331",    "2/8331",    "3/8331",    "7/8331",    "4/8331",    "6/8332",    "5/8332",    "1/833
+2026-12-01T09:39:34.916Z collected
+2026-12-01T09:39:35.063Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/backup-restore/results/b1-restore-now-2
+2026-12-01T09:39:37.786Z note: "verify failed" is ackcheck's exit code 1 for missing acknowledged writes. Result: 29,279 of 95,911 acknowledged writes are not in the restored cluster; the missing ones start at 09:35:57.387 (lost_acked_sample in verify.json), i.e. the last ~73 s of acknowledged writes, which were in WAL not yet archived when the cluster was treated as lost (the newest archived WAL was 82 s old). RPO of a total loss = the archive lag at that moment.

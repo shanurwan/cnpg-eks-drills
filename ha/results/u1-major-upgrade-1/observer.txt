@@ -1,0 +1,48 @@
+# epoch | current primary | target primary | phase | instance:node-az:ready:role ...
+1796120820 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796120829 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796120838 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796120847 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796120855 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796120864 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796120873 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796120882 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796120891 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796120900 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796120908 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796120917 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:False:primary 
+1796120926 | upg-1 | upg-1 | Upgrading Postgres major version | upg-1-major-upgrade-t64nc:node:False:primary 
+1796120935 | upg-1 | upg-1 | Upgrading Postgres major version | upg-1-major-upgrade-t64nc:node:True:primary 
+1796120944 | upg-1 | upg-1 | Upgrading Postgres major version | upg-1-major-upgrade-t64nc:node:True:primary 
+1796120953 | upg-1 | upg-1 | Upgrading Postgres major version | upg-1-major-upgrade-t64nc:node:True:primary 
+1796120961 | upg-1 | upg-1 | Upgrading Postgres major version | upg-1-major-upgrade-t64nc:node:False:primary 
+1796120970 | upg-1 | upg-1 | Waiting for the instances to become active | upg-1:node:False: 
+1796120978 | upg-1 | upg-1 | Waiting for the instances to become active | upg-1:node:False:primary 
+1796120987 | upg-1 | upg-1 | Creating a new replica | upg-1:node:True:primary upg-2-join-cqftb:node:False: 
+1796120995 | upg-1 | upg-1 | Creating a new replica | upg-1:node:True:primary upg-2-join-cqftb:node:True: 
+1796121004 | upg-1 | upg-1 | Creating a new replica | upg-1:node:True:primary upg-2-join-cqftb:node:True: 
+1796121013 | upg-1 | upg-1 | Creating a new replica | upg-1:node:True:primary upg-2:node:False: upg-2-join-cqftb:node:False: 
+1796121021 | upg-1 | upg-1 | Waiting for the instances to become active | upg-1:node:True:primary upg-2:node:False:replica upg-2-join-cqftb:node:False: 
+1796121030 | upg-1 | upg-1 | Creating a new replica | upg-1:node:True:primary upg-2:node:True:replica upg-2-join-cqftb:node:False: upg-3-join-glhl5::: 
+1796121039 | upg-1 | upg-1 | Creating a new replica | upg-1:node:True:primary upg-2:node:True:replica upg-2-join-cqftb:node:False: upg-3-join-glhl5:node:False: 
+1796121047 | upg-1 | upg-1 | Creating a new replica | upg-1:node:True:primary upg-2:node:True:replica upg-2-join-cqftb:node:False: upg-3-join-glhl5:node:True: 
+1796121057 | upg-1 | upg-1 | Creating a new replica | upg-1:node:True:primary upg-2:node:True:replica upg-2-join-cqftb:node:False: upg-3-join-glhl5:node:True: 
+1796121066 | upg-1 | upg-1 | Creating a new replica | upg-1:node:True:primary upg-2:node:True:replica upg-2-join-cqftb:node:False: upg-3-join-glhl5:node:True: 
+1796121075 | upg-1 | upg-1 | Waiting for the instances to become active | upg-1:node:True:primary upg-2:node:True:replica upg-2-join-cqftb:node:False: upg-3:node:False: upg-3-join-glhl5:node:False: 
+1796121084 | upg-1 | upg-1 | Waiting for the instances to become active | upg-1:node:True:primary upg-2:node:True:replica upg-2-join-cqftb:node:False: upg-3:node:False:replica upg-3-join-glhl5:node:False: 
+1796121093 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121102 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121112 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121121 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121130 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121139 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121148 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121157 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121165 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121175 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121184 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121193 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121204 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121214 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121224 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 
+1796121235 | upg-1 | upg-1 | Cluster in healthy state | upg-1:node:True:primary upg-2:node:True:replica upg-3:node:True:replica 

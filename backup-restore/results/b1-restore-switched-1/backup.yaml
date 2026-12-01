@@ -1,0 +1,45 @@
+apiVersion: postgresql.cnpg.io/v1
+kind: Backup
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"postgresql.cnpg.io/v1","kind":"Backup","metadata":{"annotations":{},"name":"base-b1-restore-switched-1","namespace":"ha"},"spec":{"cluster":{"name":"ha"},"method":"plugin","pluginConfiguration":{"name":"barman-cloud.cloudnative-pg.io"},"target":"prefer-standby"}}
+  creationTimestamp: "2026-12-01T09:39:57Z"
+  generation: 1
+  name: base-b1-restore-switched-1
+  namespace: ha
+  resourceVersion: "147382"
+  uid: 8dc66ed8-3efb-4b2d-b205-dfc17a97acb8
+spec:
+  cluster:
+    name: ha
+  method: plugin
+  pluginConfiguration:
+    name: barman-cloud.cloudnative-pg.io
+  target: prefer-standby
+status:
+  backupId: 20261201T093957
+  backupName: backup-20261201093957
+  beginLSN: 0/73A5F3E0
+  beginWal: 0000000D0000000000000073
+  endLSN: 0/81000000
+  endWal: 0000000D0000000000000081
+  instanceID:
+    ContainerID: containerd://d95bd1649784fc306f09fd7bfcb7e3511b39b188643e361a09f2aa8b3165433f
+    podName: ha-1
+    sessionID: 0457a267-26bf-4be3-b4c7-498b9a5eb386
+  majorVersion: 18
+  method: plugin
+  online: true
+  phase: completed
+  pluginMetadata:
+    clusterUID: 1a01ea47-9585-4efa-a816-71f98b0f55f3
+    displayName: BarmanCloudInstance
+    name: barman-cloud.cloudnative-pg.io
+    pluginName: barman-cloud.cloudnative-pg.io
+    timeline: "13"
+    version: 0.16.0
+  reconciliationStartedAt: "2026-12-01T09:39:57Z"
+  reconciliationTerminatedAt: "2026-12-01T09:41:07Z"
+  startedAt: "2026-12-01T09:39:57Z"
+  stoppedAt: "2026-12-01T09:41:04Z"

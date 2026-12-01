@@ -1,0 +1,107 @@
+node/ip-10-43-8-157.ap-southeast-2.compute.internal cordoned
+Warning: ignoring DaemonSet-managed Pods: kube-system/aws-node-qlcxv, kube-system/ebs-csi-node-qct99, kube-system/kube-proxy-lpzw5
+evicting pod volumegrow-system/volumegrow-665c8f5844-2tdx7
+evicting pod drill/pg-new1-1
+evicting pod kube-system/snapshot-controller-958b4b5d-dt6tw
+evicting pod kube-system/ebs-csi-controller-59bc696fc4-qnvk4
+evicting pod kube-system/ebs-csi-controller-59bc696fc4-m7zr9
+evicting pod cnpg-system/cnpg-controller-manager-59675d7b89-bpwgd
+evicting pod kube-system/snapshot-controller-958b4b5d-pp9z5
+evicting pod kube-system/coredns-6b99f66f8d-rwcfn
+evicting pod kube-system/coredns-6b99f66f8d-nlb2l
+error when evicting pods/"snapshot-controller-958b4b5d-pp9z5" -n "kube-system" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"ebs-csi-controller-59bc696fc4-m7zr9" -n "kube-system" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"coredns-6b99f66f8d-nlb2l" -n "kube-system" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+pod/snapshot-controller-958b4b5d-dt6tw evicted
+pod/ebs-csi-controller-59bc696fc4-qnvk4 evicted
+pod/cnpg-controller-manager-59675d7b89-bpwgd evicted
+pod/volumegrow-665c8f5844-2tdx7 evicted
+evicting pod drill/pg-new1-1
+evicting pod kube-system/snapshot-controller-958b4b5d-pp9z5
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod kube-system/ebs-csi-controller-59bc696fc4-m7zr9
+evicting pod kube-system/coredns-6b99f66f8d-nlb2l
+error when evicting pods/"ebs-csi-controller-59bc696fc4-m7zr9" -n "kube-system" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+pod/coredns-6b99f66f8d-rwcfn evicted
+pod/snapshot-controller-958b4b5d-pp9z5 evicted
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod kube-system/ebs-csi-controller-59bc696fc4-m7zr9
+error when evicting pods/"ebs-csi-controller-59bc696fc4-m7zr9" -n "kube-system" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+pod/coredns-6b99f66f8d-nlb2l evicted
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod kube-system/ebs-csi-controller-59bc696fc4-m7zr9
+error when evicting pods/"ebs-csi-controller-59bc696fc4-m7zr9" -n "kube-system" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod kube-system/ebs-csi-controller-59bc696fc4-m7zr9
+pod/ebs-csi-controller-59bc696fc4-m7zr9 evicted
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+There are pending pods in node "ip-10-43-8-157.ap-southeast-2.compute.internal" when an error occurred: error when evicting pods/"pg-new1-1" -n "drill": global timeout reached: 3m0s
+pod/pg-new1-1
+error: unable to drain node "ip-10-43-8-157.ap-southeast-2.compute.internal" due to error: error when evicting pods/"pg-new1-1" -n "drill": global timeout reached: 3m0s, continuing command...
+There are pending nodes to be drained:
+ ip-10-43-8-157.ap-southeast-2.compute.internal
+error when evicting pods/"pg-new1-1" -n "drill": global timeout reached: 3m0s

@@ -1,0 +1,2 @@
+I1201 09:14:25.485150       1 event.go:395] "Event occurred" object="drill/pg11-1" fieldPath="" kind="PersistentVolumeClaim" apiVersion="v1" type="Normal" reason="Resizing" message="External resizer is resizing volume pvc-dfda52b5-eb09-4bd2-a6f4-4822439d5a4f"
+I1201 09:14:33.500977       1 event.go:395] "Event occurred" object="drill/pg11-1" fieldPath="" kind="PersistentVolumeClaim" apiVersion="v1" type="Normal" reason="FileSystemResizeRequired" message="Require file system resize of volume on node"

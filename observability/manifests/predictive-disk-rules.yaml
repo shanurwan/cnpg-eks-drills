@@ -1,0 +1,28 @@
+# Disk alerts on the trend instead of a level. The CNPG chart's LowDiskSpace alerts fire 5 min
+# after usage crosses 70% / 90%; on a fast-filling volume the critical one fires after the disk is
+# already full (observability/results/o1-*). These fire on the time left at the current rate.
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: postgres-volume-trend
+  namespace: monitoring
+spec:
+  groups:
+    - name: postgres-volume-trend
+      rules:
+        - alert: PostgresVolumeFullWithin1h
+          expr: |
+            predict_linear(kubelet_volume_stats_available_bytes{persistentvolumeclaim=~".+-[0-9]+"}[15m], 3600) < 0
+              and kubelet_volume_stats_available_bytes{persistentvolumeclaim=~".+-[0-9]+"} / kubelet_volume_stats_capacity_bytes < 0.5
+          for: 2m
+          labels: {severity: warning}
+          annotations:
+            summary: "PVC {{ $labels.persistentvolumeclaim }} will be full within 1 h at the current rate"
+        - alert: PostgresVolumeFullWithin15m
+          expr: |
+            predict_linear(kubelet_volume_stats_available_bytes{persistentvolumeclaim=~".+-[0-9]+"}[10m], 900) < 0
+              and kubelet_volume_stats_available_bytes{persistentvolumeclaim=~".+-[0-9]+"} / kubelet_volume_stats_capacity_bytes < 0.3
+          for: 1m
+          labels: {severity: critical}
+          annotations:
+            summary: "PVC {{ $labels.persistentvolumeclaim }} will be full within 15 min at the current rate"

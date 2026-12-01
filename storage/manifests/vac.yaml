@@ -1,0 +1,9 @@
+# Performance changes for S2. Applying one to a PVC is an EBS ModifyVolume, like a grow.
+apiVersion: storage.k8s.io/v1
+kind: VolumeAttributesClass
+metadata:
+  name: gp3-4000
+driverName: ebs.csi.aws.com
+parameters:
+  iops: "4000"
+  throughput: "150"

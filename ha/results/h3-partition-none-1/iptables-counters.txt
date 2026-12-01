@@ -1,0 +1,8 @@
+INPUT        0        0 DROP       all  --  eth+   *       0.0.0.0/0            0.0.0.0/0           
+INPUT       48     7932 DROP       all  --  en+    *       0.0.0.0/0            0.0.0.0/0           
+OUTPUT        0        0 DROP       all  --  *      eth+    0.0.0.0/0            0.0.0.0/0           
+OUTPUT     4709   602578 DROP       all  --  *      en+     0.0.0.0/0            0.0.0.0/0           
+FORWARD        0        0 DROP       all  --  *      eth+    0.0.0.0/0            0.0.0.0/0           
+FORWARD        0        0 DROP       all  --  eth+   *       0.0.0.0/0            0.0.0.0/0           
+FORWARD     3038   267011 DROP       all  --  *      en+     0.0.0.0/0            0.0.0.0/0           
+FORWARD        4     1360 DROP       all  --  en+    *       0.0.0.0/0            0.0.0.0/0           

@@ -1,0 +1,1231 @@
+node/ip-10-43-0-138.ap-southeast-2.compute.internal cordoned
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+evicting pod fleet/t03-1
+evicting pod fleet/t19-1
+evicting pod fleet/t13-1
+evicting pod fleet/t02-1
+evicting pod fleet/t09-1
+evicting pod fleet/t11-1
+evicting pod fleet/t08-1
+evicting pod fleet/t12-1
+evicting pod fleet/t10-1
+evicting pod fleet/t04-1
+evicting pod fleet/t07-1
+evicting pod fleet/t05-1
+evicting pod fleet/t21-1
+evicting pod fleet/t18-1
+evicting pod fleet/t14-1
+evicting pod fleet/t20-1
+evicting pod drill/pg-new1-1
+evicting pod fleet/t23-1
+evicting pod fleet/t22-1
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+evicting pod fleet/t01-1
+evicting pod fleet/t17-1
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+I1201 18:29:07.383983   47604 request.go:752] "Waited before sending request" delay="1.1989644s" reason="client-side throttling, not priority and fairness" verb="POST" URL="https://ACD460370973387095FE1F7CAC85E41F.gr7.ap-southeast-2.eks.amazonaws.com/api/v1/namespaces/fleet/pods/t18-1/eviction"
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t06-1
+evicting pod fleet/t11-1
+evicting pod fleet/t24-1
+evicting pod fleet/t13-1
+evicting pod fleet/t03-1
+evicting pod fleet/t19-1
+evicting pod fleet/t09-1
+evicting pod fleet/t12-1
+evicting pod fleet/t02-1
+evicting pod fleet/t08-1
+evicting pod fleet/t10-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t04-1
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t07-1
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t06-1
+evicting pod fleet/t24-1
+evicting pod fleet/t11-1
+evicting pod fleet/t02-1
+evicting pod fleet/t19-1
+evicting pod fleet/t13-1
+evicting pod fleet/t10-1
+evicting pod fleet/t08-1
+evicting pod fleet/t09-1
+evicting pod fleet/t03-1
+evicting pod fleet/t12-1
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t04-1
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t07-1
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t11-1
+evicting pod fleet/t06-1
+evicting pod fleet/t02-1
+evicting pod fleet/t10-1
+evicting pod fleet/t12-1
+evicting pod fleet/t19-1
+evicting pod fleet/t09-1
+evicting pod fleet/t13-1
+evicting pod fleet/t03-1
+evicting pod fleet/t08-1
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t04-1
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t07-1
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t02-1
+evicting pod fleet/t06-1
+evicting pod fleet/t11-1
+evicting pod fleet/t10-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t08-1
+evicting pod fleet/t13-1
+evicting pod fleet/t03-1
+evicting pod fleet/t12-1
+evicting pod fleet/t19-1
+evicting pod fleet/t09-1
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t04-1
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t07-1
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t02-1
+evicting pod fleet/t06-1
+evicting pod fleet/t11-1
+evicting pod fleet/t10-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t12-1
+evicting pod fleet/t13-1
+evicting pod fleet/t03-1
+evicting pod fleet/t08-1
+evicting pod fleet/t09-1
+evicting pod fleet/t19-1
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t04-1
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t07-1
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+evicting pod fleet/t11-1
+evicting pod fleet/t02-1
+evicting pod fleet/t10-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t12-1
+evicting pod fleet/t03-1
+evicting pod fleet/t09-1
+evicting pod fleet/t08-1
+evicting pod fleet/t19-1
+evicting pod fleet/t13-1
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t04-1
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t07-1
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t11-1
+evicting pod fleet/t02-1
+evicting pod fleet/t06-1
+evicting pod fleet/t10-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t12-1
+evicting pod fleet/t03-1
+evicting pod fleet/t13-1
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t08-1
+evicting pod fleet/t19-1
+evicting pod fleet/t09-1
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t04-1
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t07-1
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t11-1
+evicting pod fleet/t02-1
+evicting pod fleet/t06-1
+evicting pod fleet/t10-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t12-1
+evicting pod fleet/t03-1
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t13-1
+evicting pod fleet/t08-1
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t09-1
+evicting pod fleet/t04-1
+evicting pod fleet/t19-1
+evicting pod fleet/t07-1
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t11-1
+evicting pod fleet/t06-1
+evicting pod fleet/t02-1
+evicting pod fleet/t10-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t03-1
+evicting pod fleet/t12-1
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t08-1
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t13-1
+evicting pod fleet/t19-1
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t04-1
+evicting pod fleet/t09-1
+evicting pod fleet/t07-1
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+evicting pod fleet/t11-1
+evicting pod fleet/t02-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t10-1
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t03-1
+evicting pod fleet/t12-1
+evicting pod fleet/t08-1
+evicting pod fleet/t13-1
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t04-1
+evicting pod fleet/t09-1
+evicting pod fleet/t19-1
+evicting pod fleet/t07-1
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t10-1
+evicting pod fleet/t02-1
+evicting pod fleet/t11-1
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t03-1
+evicting pod fleet/t12-1
+evicting pod fleet/t13-1
+evicting pod fleet/t08-1
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t04-1
+evicting pod fleet/t19-1
+evicting pod fleet/t09-1
+evicting pod fleet/t07-1
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t11-1
+evicting pod fleet/t02-1
+evicting pod fleet/t10-1
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t12-1
+evicting pod fleet/t03-1
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t13-1
+evicting pod fleet/t08-1
+evicting pod fleet/t19-1
+evicting pod fleet/t04-1
+evicting pod fleet/t09-1
+evicting pod fleet/t07-1
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t11-1
+evicting pod fleet/t10-1
+evicting pod fleet/t02-1
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t12-1
+evicting pod fleet/t03-1
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t04-1
+evicting pod fleet/t13-1
+evicting pod fleet/t19-1
+evicting pod fleet/t08-1
+evicting pod fleet/t09-1
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t07-1
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t02-1
+evicting pod fleet/t11-1
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t10-1
+evicting pod fleet/t12-1
+evicting pod fleet/t03-1
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t04-1
+evicting pod fleet/t08-1
+evicting pod fleet/t09-1
+evicting pod fleet/t19-1
+evicting pod fleet/t13-1
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t07-1
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t02-1
+evicting pod fleet/t11-1
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t10-1
+evicting pod fleet/t03-1
+evicting pod fleet/t04-1
+evicting pod fleet/t08-1
+evicting pod fleet/t12-1
+evicting pod fleet/t09-1
+evicting pod fleet/t13-1
+evicting pod fleet/t19-1
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t07-1
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+evicting pod fleet/t21-1
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t02-1
+evicting pod fleet/t11-1
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t10-1
+evicting pod fleet/t03-1
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t09-1
+evicting pod fleet/t13-1
+evicting pod fleet/t12-1
+evicting pod fleet/t04-1
+evicting pod fleet/t19-1
+evicting pod fleet/t08-1
+evicting pod fleet/t07-1
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+evicting pod fleet/t21-1
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t02-1
+evicting pod fleet/t11-1
+evicting pod fleet/t10-1
+evicting pod fleet/t03-1
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t08-1
+evicting pod fleet/t12-1
+evicting pod fleet/t19-1
+evicting pod fleet/t04-1
+evicting pod fleet/t09-1
+evicting pod fleet/t13-1
+evicting pod fleet/t07-1
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t02-1
+evicting pod fleet/t11-1
+evicting pod fleet/t10-1
+evicting pod fleet/t03-1
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t08-1
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t12-1
+evicting pod fleet/t19-1
+evicting pod fleet/t07-1
+evicting pod fleet/t13-1
+evicting pod fleet/t09-1
+evicting pod fleet/t04-1
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+evicting pod fleet/t21-1
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t11-1
+evicting pod fleet/t02-1
+evicting pod fleet/t10-1
+evicting pod fleet/t03-1
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t08-1
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t12-1
+evicting pod fleet/t19-1
+evicting pod fleet/t13-1
+evicting pod fleet/t07-1
+evicting pod fleet/t09-1
+evicting pod fleet/t04-1
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+evicting pod fleet/t21-1
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t02-1
+evicting pod fleet/t11-1
+evicting pod fleet/t10-1
+evicting pod fleet/t03-1
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t08-1
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t12-1
+evicting pod fleet/t13-1
+evicting pod fleet/t19-1
+evicting pod fleet/t09-1
+evicting pod fleet/t04-1
+evicting pod fleet/t07-1
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t05-1
+evicting pod fleet/t21-1
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t02-1
+evicting pod fleet/t10-1
+evicting pod fleet/t11-1
+evicting pod fleet/t03-1
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t08-1
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t12-1
+evicting pod fleet/t13-1
+evicting pod fleet/t19-1
+evicting pod fleet/t07-1
+evicting pod fleet/t04-1
+evicting pod fleet/t09-1
+evicting pod fleet/t05-1
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t21-1
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+error when evicting pods/"t24-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t06-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t02-1
+evicting pod fleet/t11-1
+evicting pod fleet/t03-1
+evicting pod fleet/t10-1
+error when evicting pods/"t02-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t11-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t08-1
+error when evicting pods/"t10-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t03-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t12-1
+evicting pod fleet/t19-1
+evicting pod fleet/t13-1
+error when evicting pods/"t08-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t07-1
+evicting pod fleet/t04-1
+evicting pod fleet/t09-1
+evicting pod fleet/t05-1
+evicting pod fleet/t21-1
+error when evicting pods/"t12-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t18-1
+error when evicting pods/"t19-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t13-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t04-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t07-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t09-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t05-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t21-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t14-1
+error when evicting pods/"t18-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t20-1
+error when evicting pods/"t14-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod drill/pg-new1-1
+error when evicting pods/"t20-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t23-1
+error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t22-1
+error when evicting pods/"t23-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t22-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+error when evicting pods/"t15-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t01-1
+error when evicting pods/"t16-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t17-1
+error when evicting pods/"t01-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+error when evicting pods/"t17-1" -n "fleet" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.
+evicting pod fleet/t24-1
+evicting pod fleet/t06-1
+evicting pod fleet/t02-1
+evicting pod fleet/t11-1
+evicting pod fleet/t03-1
+evicting pod fleet/t10-1
+evicting pod fleet/t08-1
+evicting pod fleet/t12-1
+evicting pod fleet/t13-1
+evicting pod fleet/t19-1
+evicting pod fleet/t04-1
+evicting pod fleet/t09-1
+evicting pod fleet/t07-1
+evicting pod fleet/t05-1
+evicting pod fleet/t21-1
+evicting pod fleet/t18-1
+evicting pod fleet/t14-1
+evicting pod fleet/t20-1
+evicting pod drill/pg-new1-1
+evicting pod fleet/t23-1
+evicting pod fleet/t22-1
+evicting pod fleet/t15-1
+evicting pod fleet/t16-1
+evicting pod fleet/t01-1
+evicting pod fleet/t17-1
+There are pending pods in node "ip-10-43-0-138.ap-southeast-2.compute.internal" when an error occurred: [error when evicting pods/"t24-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t06-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t02-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t11-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t03-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t10-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t08-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t12-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t13-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t19-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t04-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t09-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t07-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t05-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t21-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t18-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t14-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t20-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"pg-new1-1" -n "drill": global timeout reached: 2m0s, error when evicting pods/"t23-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t22-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t15-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t16-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t01-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t17-1" -n "fleet": global timeout reached: 2m0s]
+pod/pg-new1-1
+pod/t01-1
+pod/t02-1
+pod/t03-1
+pod/t04-1
+pod/t05-1
+pod/t06-1
+pod/t07-1
+pod/t08-1
+pod/t09-1
+pod/t10-1
+pod/t11-1
+pod/t12-1
+pod/t13-1
+pod/t14-1
+pod/t15-1
+pod/t16-1
+pod/t17-1
+pod/t18-1
+pod/t19-1
+pod/t20-1
+pod/t21-1
+pod/t22-1
+pod/t23-1
+pod/t24-1
+error: unable to drain node "ip-10-43-0-138.ap-southeast-2.compute.internal" due to error: [error when evicting pods/"t24-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t06-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t02-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t11-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t03-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t10-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t08-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t12-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t13-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t19-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t04-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t09-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t07-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t05-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t21-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t18-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t14-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t20-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"pg-new1-1" -n "drill": global timeout reached: 2m0s, error when evicting pods/"t23-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t22-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t15-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t16-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t01-1" -n "fleet": global timeout reached: 2m0s, error when evicting pods/"t17-1" -n "fleet": global timeout reached: 2m0s], continuing command...
+There are pending nodes to be drained:
+ ip-10-43-0-138.ap-southeast-2.compute.internal
+error when evicting pods/"t24-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t06-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t02-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t11-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t03-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t10-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t08-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t12-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t13-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t19-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t04-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t09-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t07-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t05-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t21-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t18-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t14-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t20-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"pg-new1-1" -n "drill": global timeout reached: 2m0s
+error when evicting pods/"t23-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t22-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t15-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t16-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t01-1" -n "fleet": global timeout reached: 2m0s
+error when evicting pods/"t17-1" -n "fleet": global timeout reached: 2m0s

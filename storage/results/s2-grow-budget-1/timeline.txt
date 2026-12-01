@@ -1,0 +1,20 @@
+2026-12-01T04:27:08.820Z grow: Cluster storage.size set to 4Gi
+2026-12-01T04:27:37.910Z PVC capacity is 4Gi (29 s after waiting started)
+2026-12-01T04:28:01.280Z performance change: PVC volumeAttributesClassName set to gp3-4000
+2026-12-01T04:32:53.840Z PVC currentVolumeAttributesClassName=gp3-4000 (292 s)
+2026-12-01T04:33:21.339Z grow: Cluster storage.size set to 5Gi
+2026-12-01T04:39:07.072Z PVC capacity is 5Gi (345 s after waiting started)
+2026-12-01T04:39:27.526Z steps done, filling
+2026-12-01T04:40:24.544Z fill: 5 inserts done
+2026-12-01T04:41:00.308Z fill: 10 inserts done
+2026-12-01T04:41:27.329Z fill: 15 inserts done
+2026-12-01T04:42:07.893Z fill: 20 inserts done
+2026-12-01T04:42:53.101Z fill: 25 inserts done
+2026-12-01T04:43:27.387Z fill: 30 inserts done
+2026-12-01T04:43:39.615Z fill: insert 32 refused: ERROR:  could not extend file "base/16385/16400.4": No space left on device HINT:  Check free disk space. command terminated with exit code 1 
+2026-12-01T04:43:39.737Z full: holding 60s
+2026-12-01T04:44:48.476Z grow: PVC pg-1 and Cluster storage.size set to 8Gi
+2026-12-01T05:04:55.353Z PVC capacity NOT 8Gi after 1200 s
+2026-12-01T05:05:27.006Z writes NOT OK after 30 s
+2026-12-01T05:06:26.994Z collected
+2026-12-01T05:06:27.104Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s2-grow-budget-1

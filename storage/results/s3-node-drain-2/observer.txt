@@ -1,0 +1,22 @@
+# epoch | pvc spec | pvc status | allocated | resize status | pvc conditions | df used/avail MiB | pod node | pod ready | cnpg phase
+1796108953 | 10Gi | 10Gi |  |  |  | 5401 4591 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108972 | 10Gi | 10Gi |  |  |  | 5401 4591 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796108989 | 10Gi | 10Gi |  |  |  | 5401 4591 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109006 | 10Gi | 10Gi |  |  |  | 5401 4591 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109023 | 10Gi | 10Gi |  |  |  | 5401 4591 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109039 | 10Gi | 10Gi |  |  |  | 5401 4591 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109057 | 10Gi | 10Gi |  |  |  | 5401 4591 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109074 | 10Gi | 10Gi |  |  |  | 5401 4591 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109091 | 10Gi | 10Gi |  |  |  | 5401 4591 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109107 | 10Gi | 10Gi |  |  |  | 5401 4591 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109124 | 10Gi | 10Gi |  |  |  | 5401 4591 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109142 | 10Gi | 10Gi |  |  |  | 5401 4591 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109160 | 10Gi | 10Gi |  |  |  | 5385 4607 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Waiting for the instances to become active
+1796109177 | 10Gi | 10Gi |  |  |  | ? | ip-10-43-5-179.ap-southeast-2.compute.internal | False | Waiting for the instances to become active
+1796109195 | 10Gi | 10Gi |  |  |  | ? | ip-10-43-5-179.ap-southeast-2.compute.internal | False | Waiting for the instances to become active
+1796109213 | 10Gi | 10Gi |  |  |  | 5369 4623 | ip-10-43-5-179.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109230 | 10Gi | 10Gi |  |  |  | 5369 4623 | ip-10-43-5-179.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109247 | 10Gi | 10Gi |  |  |  | 5369 4623 | ip-10-43-5-179.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109265 | 10Gi | 10Gi |  |  |  | 5369 4623 | ip-10-43-5-179.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109283 | 10Gi | 10Gi |  |  |  | 5369 4623 | ip-10-43-5-179.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796109301 | 10Gi | 10Gi |  |  |  | 5369 4623 | ip-10-43-5-179.ap-southeast-2.compute.internal | True | Cluster in healthy state

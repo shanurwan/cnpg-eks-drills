@@ -1,0 +1,1 @@
+2026-12-01T07:37:49.805Z PARTIAL: the remote writer is verified (remote-verify.json). The local writer's pod was evicted by the taint manager (node unreachable longer than the default 300 s toleration) and its records went with it; the local result is not known for this run. The local writer now tolerates unreachable/not-ready indefinitely; rerun as h3-partition-none-3.

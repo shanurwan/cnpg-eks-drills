@@ -1,0 +1,7 @@
+This run measured a CLEAN node stop, not a crash. aws ec2 stop-instances --force on this Amazon Linux 2023
+EKS node still let the kubelet's graceful node shutdown run: postgres was stopped ("Killing ... Stopping
+container postgres"), the pod ended Succeeded, CloudNativePG deleted it ("Deleted 'Succeeded' pod") and
+recreated it on the other node; the volume attach there failed with "already attached" until EC2 released it,
+then succeeded. Heartbeat writes failed 10:15:27 -> 10:16:47 (80 s), with no intervention.
+In H2 the same API call left the instance running for 2 min until the node group's health check terminated it.
+A crash (kernel panic, hardware failure) gets no graceful shutdown; that is s4-node-loss-2 (kernel panic).

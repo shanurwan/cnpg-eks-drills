@@ -1,0 +1,4 @@
+I1201 10:16:00.413964       1 leaderelection.go:258] "Attempting to acquire leader lease..." lock="kube-system/external-resizer-ebs-csi-aws-com"
+I1201 10:16:16.986679       1 leaderelection.go:272] "Successfully acquired lease" lock="kube-system/external-resizer-ebs-csi-aws-com"
+I1201 10:16:16.988392       1 controller.go:227] "Starting external resizer for modify volume" controller="ebs.csi.aws.com"
+I1201 10:16:16.990569       1 controller.go:269] "Starting external resizer" controller="ebs.csi.aws.com"

@@ -1,0 +1,42 @@
+{
+  "run": "h1-primary-loss-delete-1",
+  "attempts": 134646,
+  "acked": 134540,
+  "failed": 82,
+  "ambiguous": 24,
+  "lost_acked": 0,
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {},
+  "ambiguous_present": 16,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "04:56:56.677",
+  "last_event": "05:02:56.649",
+  "outages": [
+    {
+      "from": "04:58:32.567",
+      "to": "04:58:56.237",
+      "seconds": 23.670379,
+      "errors_in_window": 106,
+      "first_error": "unexpected EOF"
+    }
+  ],
+  "error_kinds": {
+    "connection refused": 17,
+    "failed to connect to `user=app database=app`: 172.20.99.49:5432 (ha-rw): dial error: timeout: context deadline exceeded": 50,
+    "i/o timeout": 15,
+    "read tcp 10.43.3.147:37186-\u003e172.20.99.49:5432: read: connection reset by peer": 1,
+    "read tcp 10.43.3.147:37198-\u003e172.20.99.49:5432: read: connection reset by peer": 1,
+    "read tcp 10.43.3.147:37210-\u003e172.20.99.49:5432: read: connection reset by peer": 1,
+    "read tcp 10.43.3.147:37214-\u003e172.20.99.49:5432: read: connection reset by peer": 1,
+    "timeout: context deadline exceeded": 16,
+    "unexpected EOF": 4
+  },
+  "ok_latency_ms": {
+    "p100": 1554,
+    "p50": 4,
+    "p95": 5,
+    "p99": 6
+  }
+}

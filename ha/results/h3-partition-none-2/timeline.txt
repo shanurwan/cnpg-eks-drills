@@ -1,0 +1,10 @@
+2026-12-01T07:05:32.290Z replication:  (SYNC=none)
+2026-12-01T07:05:44.311Z start: primary ha-1 on the node to isolate; local writer on the same node -> ha-1 directly
+2026-12-01T07:05:49.107Z writer started in ackcheck: 8 workers, 50/s total, 11m 
+2026-12-01T07:05:54.114Z local writer started: 4 workers, 20/s
+2026-12-01T07:06:54.386Z fault: node isolation started for 300s (self-restoring script on the node)
+2026-12-01T07:12:18.029Z node: isolate 07:06:59.417363386 rules_in 07:06:59.433803519 restored 07:11:59.897214406 
+2026-12-01T07:12:18.139Z packets dropped by the partition rules: 7494
+2026-12-01T07:12:21.918Z healed: network restored, primary is now ha-2
+2026-12-01T07:17:10.090Z verify (ackcheck): {  "run": "h3-partition-none-2",  "attempts": 235059,  "acked": 234745,  "failed": 306,  "ambiguous": 8,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 0,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "07:05:49.628",  "last_event": "07:16:49.599",  "outages": [    {      "from": "07:06:59.416",      "to": "0
+2026-12-01T07:37:49.805Z PARTIAL: the remote writer is verified (remote-verify.json). The local writer's pod was evicted by the taint manager (node unreachable longer than the default 300 s toleration) and its records went with it; the local result is not known for this run. The local writer now tolerates unreachable/not-ready indefinitely; rerun as h3-partition-none-3.

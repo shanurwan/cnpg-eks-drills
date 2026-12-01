@@ -1,0 +1,6 @@
+2026-12-01T10:23:26.905Z start: pg-new1-1 on ip-10-43-0-138.ap-southeast-2.compute.internal (<instance>)
+2026-12-01T10:23:40.852Z fault: kernel panic triggered on the node (sysrq c)
+2026-12-01T10:24:38.638Z writes OK again (57 s after waiting started)
+2026-12-01T10:24:38.853Z recovered with no intervention, 58 s after the stop
+2026-12-01T10:25:43.131Z collected
+2026-12-01T10:25:43.259Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s4-node-loss-panic-1

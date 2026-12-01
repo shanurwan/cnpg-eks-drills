@@ -1,0 +1,10 @@
+# epoch | pvc spec | pvc status | allocated | resize status | pvc conditions | df used/avail MiB | pod node | pod ready | cnpg phase
+1796120135 | 10Gi | 10Gi |  |  |  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Waiting for the instances to become active
+1796120152 | 10Gi | 10Gi |  |  |  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Waiting for the instances to become active
+1796120169 | 10Gi | 10Gi |  |  |  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Waiting for the instances to become active
+1796120186 | 10Gi | 10Gi |  |  |  | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Waiting for the instances to become active
+1796120203 | 10Gi | 10Gi |  |  |  | 4906 5086 | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Waiting for the instances to become active
+1796120220 | 10Gi | 10Gi |  |  |  | 4906 5086 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796120238 | 10Gi | 10Gi |  |  |  | 4906 5086 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796120256 | 10Gi | 10Gi |  |  |  | 4906 5086 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796120274 | 10Gi | 10Gi |  |  |  | 4906 5086 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state

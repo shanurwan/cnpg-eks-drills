@@ -1,0 +1,5 @@
+I1201 10:16:00.245526       1 csi-provisioner.go:320] CSI driver supports PUBLISH_UNPUBLISH_VOLUME, watching VolumeAttachments
+I1201 10:16:21.753093       1 reflector.go:507] "Caches populated" type="*v1.VolumeAttachment" reflector="k8s.io/client-go/informers/factory.go:177"
+I1201 10:16:21.759077       1 snapshot_finalizer_controller.go:85] Starting SnapshotFinalizerProtection controller
+I1201 10:16:21.768828       1 reflector.go:507] "Caches populated" type="*v1.VolumeSnapshot" reflector="pkg/controller/snapshot_finalizer_controller.go:97"
+I1201 10:16:21.865961       1 snapshot_finalizer_controller.go:114] Started SnapshotFinalizerProtection controller

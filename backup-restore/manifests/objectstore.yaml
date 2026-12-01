@@ -1,0 +1,18 @@
+# Where base backups and WAL go. Credentials come from the pod's IRSA role (inheritFromIAMRole),
+# so no keys are stored in the cluster. BUCKET is filled in from the terraform output.
+apiVersion: barmancloud.cnpg.io/v1
+kind: ObjectStore
+metadata:
+  name: s3
+  namespace: ha
+spec:
+  retentionPolicy: "7d"
+  configuration:
+    destinationPath: s3://BUCKET/ha
+    s3Credentials:
+      inheritFromIAMRole: true
+    wal:
+      compression: gzip
+      maxParallel: 4
+    data:
+      compression: gzip

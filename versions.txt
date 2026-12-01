@@ -1,0 +1,11 @@
+date: 2026-12-01
+kubernetes: v1.35.9-eks-91f89a9
+ebs-csi:   ebs-plugin=<ecr>/eks/aws-ebs-csi-driver:v1.68.1
+  csi-provisioner=<ecr>/eks/csi-provisioner:v6.4.0-eksbuild.6
+  csi-attacher=<ecr>/eks/csi-attacher:v4.13.0-eksbuild.6
+  csi-snapshotter=<ecr>/eks/csi-snapshotter:v8.7.0-eksbuild.5
+  csi-resizer=<ecr>/eks/csi-resizer:v2.3.0-eksbuild.6
+  liveness-probe=<ecr>/eks/livenessprobe:v2.20.0-eksbuild.6
+cloudnative-pg: 1.30.2
+postgres: postgres (PostgreSQL) 18.7 (Debian 18.7-1.pgdg13+5)
+node: m7i-flex.large Amazon Linux 2023.12.20261118 v1.35.9-eks-9adbfea

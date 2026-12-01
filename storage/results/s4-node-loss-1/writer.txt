@@ -1,0 +1,119 @@
+1796120108816 ok 34
+1796120109852 ok 33
+1796120110887 ok 32
+1796120111921 ok 36
+1796120112958 ok 33
+1796120113993 ok 33
+1796120115028 ok 33
+1796120116063 ok 43
+1796120117108 ok 33
+1796120118142 ok 34
+1796120119178 ok 32
+1796120120212 ok 44
+1796120121258 ok 34
+1796120122294 ok 33
+1796120123329 ok 34
+1796120124365 ok 34
+1796120125401 ok 33
+1796120126436 ok 41
+1796120127479 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120128509 err 3156 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: timeout expired 
+1796120132679 err 26 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120133708 err 54 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120134767 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120135793 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120136819 err 28 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120137851 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120138877 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120139904 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120140931 err 25 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120141959 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120142985 err 22 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120144010 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120145038 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120146065 err 29 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120147099 err 32 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120148134 err 22 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120149160 err 25 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120150188 err 28 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120151219 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120152246 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120153273 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120154299 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120155326 err 25 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120156354 err 37 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120157395 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120158422 err 28 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120159459 err 52 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120160516 err 25 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120161544 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120162571 err 25 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120163607 err 5013  
+1796120169623 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120170650 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120171677 err 26 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120172706 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120173732 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120174758 err 25 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120175786 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120176812 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120177838 err 26 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120178867 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120179894 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120180920 err 25 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120181948 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120182974 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120184001 err 25 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120185029 err 25 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120186057 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120187084 err 34 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120188122 err 22 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120189147 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120190174 err 25 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120191203 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120192230 err 29 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120193263 err 28 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120194294 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120195322 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120196349 err 38 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120197394 err 47 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120198448 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120199475 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120200502 err 25 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120201530 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120202557 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120203584 err 23 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120204610 err 32 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120205647 err 24 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120206674 err 28 psql: error: connection to server at "pg-new1-rw" (172.20.176.24), port 5432 failed: Connection refused 	Is the server running on that host and accepting TCP/IP connections? 
+1796120207705 ok 40
+1796120208747 ok 32
+1796120209781 ok 32
+1796120210815 ok 33
+1796120211850 ok 33
+1796120212885 ok 33
+1796120213920 ok 32
+1796120214954 ok 33
+1796120215989 ok 32
+1796120217023 ok 33
+1796120218058 ok 33
+1796120219092 ok 57
+1796120220151 ok 33
+1796120221186 ok 34
+1796120222222 ok 32
+1796120223256 ok 36
+1796120224294 ok 33
+1796120225329 ok 32
+1796120226362 ok 32
+1796120227396 ok 33
+1796120228431 ok 32
+1796120229465 ok 33
+1796120230500 ok 34
+1796120231536 ok 32
+1796120232570 ok 33
+1796120233605 ok 32
+1796120234639 ok 43
+1796120235683 ok 33
+1796120236718 ok 33
+1796120237752 ok 33
+1796120238787 ok 33

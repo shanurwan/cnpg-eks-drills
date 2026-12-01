@@ -1,0 +1,7 @@
+2026-12-01T10:15:21.626Z start: pg-new1-1 on ip-10-43-5-179.ap-southeast-2.compute.internal (<instance>)
+2026-12-01T10:15:27.709Z fault: instance force-stopped
+2026-12-01T10:16:53.228Z writes OK again (86 s after waiting started)
+2026-12-01T10:16:53.439Z recovered with no intervention, 86 s after the stop
+2026-12-01T10:17:58.692Z collected
+2026-12-01T10:17:58.817Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s4-node-loss-1
+2026-12-01T10:18:11.315Z undo: started the stopped instance

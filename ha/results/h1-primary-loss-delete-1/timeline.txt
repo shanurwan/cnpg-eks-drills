@@ -1,0 +1,7 @@
+2026-12-01T04:56:51.660Z start: primary ha-1 on ip-10-43-13-205.ap-southeast-2.compute.internal
+2026-12-01T04:56:56.197Z writer started in ackcheck: 8 workers, 50/s total, 6m 
+2026-12-01T04:58:30.575Z fault: ha-1 force-deleted
+2026-12-01T04:59:20.078Z healthy again 46 s after the fault, primary ha-2
+2026-12-01T05:03:14.104Z verify (ackcheck): {  "run": "h1-primary-loss-delete-1",  "attempts": 134646,  "acked": 134540,  "failed": 82,  "ambiguous": 24,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 16,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "04:56:56.677",  "last_event": "05:02:56.649",  "outages": [    {      "from": "04:58:32.567",      "t
+2026-12-01T05:03:43.505Z collected
+2026-12-01T05:03:43.683Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/ha/results/h1-primary-loss-delete-1

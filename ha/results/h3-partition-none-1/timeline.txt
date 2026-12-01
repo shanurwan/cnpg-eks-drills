@@ -1,0 +1,13 @@
+2026-12-01T06:51:16.266Z replication:  (SYNC=none)
+2026-12-01T06:51:25.908Z start: primary ha-3 on the node to isolate; local writer on the same node -> ha-3 directly
+2026-12-01T06:51:29.747Z writer started in ackcheck: 8 workers, 50/s total, 11m 
+2026-12-01T06:51:33.466Z local writer started: 4 workers, 20/s
+2026-12-01T06:52:33.736Z fault: node isolation started for 300s (self-restoring script on the node)
+2026-12-01T06:57:56.581Z node: isolate 06:52:37.877191823 rules_in 06:52:37.889989760 restored 06:57:38.302532402 
+2026-12-01T06:57:56.706Z packets dropped by the partition rules: 7799
+2026-12-01T06:58:00.114Z healed: network restored, primary is now ha-1
+2026-12-01T07:02:52.552Z verify (ackcheck): {  "run": "h3-partition-none-1",  "attempts": 235068,  "acked": 234755,  "failed": 305,  "ambiguous": 8,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 0,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "06:51:30.304",  "last_event": "07:02:30.266",  "outages": [    {      "from": "06:52:37.865",      "to": "0
+2026-12-01T07:03:11.666Z verify (ackcheck-local): {  "run": "h3-partition-none-1-local",  "attempts": 14916,  "acked": 5108,  "failed": 9804,  "ambiguous": 4,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 0,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "06:51:34.045",  "last_event": "06:59:33.996",  "outages": null,  "error_kinds": {    "25006 cannot exec
+2026-12-01T07:03:40.876Z collected
+2026-12-01T07:03:40.997Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/ha/results/h3-partition-none-1
+2026-12-01T07:03:46.695Z CORRECTION (added 07:10 UTC): this run isolated the node completely, including traffic between pods on the node. The drop rules matched en+, and the VPC CNI names pod interfaces eni* (eni3dbe58c1da8 ...), which en+ also matches. The local writer therefore could not reach the old primary at all: its errors during the partition are connection/i/o timeouts, not commits waiting on a standby. So this run does NOT answer the split-brain question (could an isolated primary acknowledge writes to a client next to it?). What it does show is valid: full isolation of the primary node, failover, and 0 acknowledged writes lost on either writer. The rule was fixed to enp+/ens+/eth+ and the split-brain question rerun.

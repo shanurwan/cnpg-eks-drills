@@ -1,0 +1,7 @@
+2026-12-01T08:36:02.320Z start: primary ha-2, max_connections 120 -> 100, primaryUpdateMethod switchover
+2026-12-01T08:36:06.362Z writer started in ackcheck: 8 workers, 50/s total, 8m 
+2026-12-01T08:37:09.937Z change applied
+2026-12-01T08:37:37.054Z rollout done 23 s after the change, primary ha-2
+2026-12-01T08:44:25.773Z verify (ackcheck): {  "run": "h5-rolling-update-switchover-1",  "attempts": 189495,  "acked": 189456,  "failed": 31,  "ambiguous": 8,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 8,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "08:36:06.916",  "last_event": "08:44:06.884",  "outages": [    {      "from": "08:40:10.924",    
+2026-12-01T08:44:52.016Z collected
+2026-12-01T08:44:52.160Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/ha/results/h5-rolling-update-switchover-1

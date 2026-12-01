@@ -1,0 +1,14 @@
+2026-12-01T07:39:17.074Z replication:  (SYNC=none)
+2026-12-01T07:39:26.865Z start: primary ha-2 on the node to isolate; local writer on the same node -> ha-2 directly
+2026-12-01T07:39:30.670Z writer started in ackcheck: 8 workers, 50/s total, 11m 
+2026-12-01T07:39:34.393Z local writer started: 4 workers, 20/s
+2026-12-01T07:40:34.632Z fault: node isolation started for 300s (self-restoring script on the node)
+2026-12-01T07:45:57.369Z node: isolate 07:40:38.740160100 rules_in 07:40:38.754928933 restored 07:45:39.317607651 
+2026-12-01T07:45:57.519Z packets dropped by the partition rules: 7299
+2026-12-01T07:46:00.832Z healed: network restored, primary is now ha-1
+2026-12-01T07:50:46.228Z verify (ackcheck): {  "run": "h3-partition-none-3",  "attempts": 235062,  "acked": 234745,  "failed": 309,  "ambiguous": 8,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 0,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "07:39:31.191",  "last_event": "07:50:31.165",  "outages": [    {      "from": "07:40:38.741",      "to": "0
+2026-12-01T07:50:54.027Z verify failed in ackcheck-local
+2026-12-01T07:51:03.259Z verify (ackcheck-local): {  "run": "h3-partition-none-3-local",  "attempts": 38400,  "acked": 21996,  "failed": 16404,  "ambiguous": 0,  "lost_acked": 16892,  "lost_acked_sample": [    "2/1277",    "1/1277",    "3/1277",    "0/1277",    "0/1278",    "3/1278",    "2/1278",    "1/1278",    "3/1279",    "0/1279",    "1/1279",    "2/1279",    "0/1280",    "2/1280",    "1/1280",    "3/1280",    "1/1281",    "2/1281",    "3/128
+2026-12-01T07:51:14.960Z note: "verify failed in ackcheck-local" is ackcheck's exit code 1, which it uses when acknowledged writes are missing; local-verify.json is complete: 21996 acknowledged, 16892 lost, all of them acknowledged by the isolated ha-2 between 07:40:38.765 and 07:44:09.865 (local-events.jsonl)
+2026-12-01T07:51:29.602Z collected
+2026-12-01T07:51:29.755Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/ha/results/h3-partition-none-3

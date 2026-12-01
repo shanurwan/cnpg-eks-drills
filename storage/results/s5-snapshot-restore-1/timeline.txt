@@ -1,0 +1,17 @@
+2026-12-01T06:22:56.302Z read source (cold cache): 153.8 4300000 f54c54a05920a72d43ff0dd580d8b3f3
+2026-12-01T06:36:05.526Z snapshot snap-r1 of pg-new1-1 ready (786 s, size 10Gi)
+2026-12-01T06:36:11.776Z restore: cluster pg-r1-lazy from snapshot snap-r1 on gp3-expand (10Gi)
+2026-12-01T06:36:42.292Z cluster pg-r1-lazy Ready (31 s)
+2026-12-01T06:36:42.523Z pg-r1-lazy: ready 37 s after the restore was asked for
+2026-12-01T06:50:32.664Z read pg-r1-lazy (first read): 813.9 4300000 f54c54a05920a72d43ff0dd580d8b3f3
+2026-12-01T06:53:47.359Z read pg-r1-lazy (second read): 181.6 4300000 f54c54a05920a72d43ff0dd580d8b3f3
+2026-12-01T06:53:54.068Z restore: cluster pg-r1-init from snapshot snap-r1 on gp3-init (10Gi)
+2026-12-01T06:54:22.741Z cluster pg-r1-init Ready (28 s)
+2026-12-01T06:54:22.957Z pg-r1-init: ready 35 s after the restore was asked for
+2026-12-01T06:57:13.322Z read pg-r1-init (first read): 153.5 4300000 f54c54a05920a72d43ff0dd580d8b3f3
+2026-12-01T06:59:59.671Z read pg-r1-init (second read): 153.0 4300000 f54c54a05920a72d43ff0dd580d8b3f3
+validation: FAILED, copies differ
+2026-12-01T07:00:15.173Z correction: the FAILED line above is a bug in the check (its awk field separator split on spaces); all 5 reads have 4300000 rows and checksum f54c54a05920a72d43ff0dd580d8b3f3 (reads.txt). validation: PASS, every copy matches the source
+2026-12-01T07:01:04.258Z collected
+2026-12-01T07:02:02.552Z collected
+2026-12-01T07:02:02.711Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s5-snapshot-restore-1

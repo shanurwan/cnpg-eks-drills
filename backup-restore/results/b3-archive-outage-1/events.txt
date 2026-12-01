@@ -1,0 +1,233 @@
+LAST SEEN   TYPE      REASON                        OBJECT                                        MESSAGE
+60m         Normal    Starting                      backup/base-b1-restore-now-1                  Backup started
+60m         Normal    Starting                      backup/base-b1-restore-now-1                  Starting backup for cluster ha
+59m         Normal    Completed                     backup/base-b1-restore-now-1                  Backup completed
+54m         Normal    CreatingRole                  cluster/ha-restore-now1                       Creating Cluster Role
+54m         Normal    CreatingServiceAccount        cluster/ha-restore-now1                       Creating ServiceAccount
+54m         Normal    CreatingPodDisruptionBudget   cluster/ha-restore-now1                       Creating PodDisruptionBudget ha-restore-now1-primary
+54m         Normal    NoPods                        poddisruptionbudget/ha-restore-now1-primary   No matching pods found
+54m         Normal    WaitForFirstConsumer          persistentvolumeclaim/ha-restore-now1-1       waiting for first consumer to be created before binding
+54m         Normal    CreatingInstance              cluster/ha-restore-now1                       Primary instance (from backup)
+54m         Normal    Provisioning                  persistentvolumeclaim/ha-restore-now1-1       External provisioner is provisioning volume for claim "ha/ha-restore-now1-1"
+54m         Normal    SuccessfulCreate              job/ha-restore-now1-1-full-recovery           Created pod: ha-restore-now1-1-full-recovery-q5zjl
+54m         Normal    ProvisioningSucceeded         persistentvolumeclaim/ha-restore-now1-1       Successfully provisioned volume pvc-9d33153f-cacb-4573-8f19-df104bd6f051
+54m         Normal    ExternalProvisioning          persistentvolumeclaim/ha-restore-now1-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+54m         Normal    Scheduled                     pod/ha-restore-now1-1-full-recovery-q5zjl     Successfully assigned ha/ha-restore-now1-1-full-recovery-q5zjl to ip-10-43-8-157.ap-southeast-2.compute.internal
+54m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-q5zjl     Container created
+54m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-q5zjl     Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+54m         Normal    SuccessfulAttachVolume        pod/ha-restore-now1-1-full-recovery-q5zjl     AttachVolume.Attach succeeded for volume "pvc-9d33153f-cacb-4573-8f19-df104bd6f051"
+54m         Normal    Pulling                       pod/ha-restore-now1-1-full-recovery-q5zjl     Pulling image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0"
+54m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-q5zjl     Container started
+54m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-q5zjl     Container started
+54m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-q5zjl     Successfully pulled image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" in 11.631s (11.631s including waiting). Image size: 107433915 bytes.
+54m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-q5zjl     Container created
+54m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-q5zjl     Container created
+54m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-q5zjl     Container started
+54m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-q5zjl     Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+54m         Normal    Killing                       pod/ha-restore-now1-1-full-recovery-q5zjl     Stopping container plugin-barman-cloud
+54m         Normal    Scheduled                     pod/ha-restore-now1-1-full-recovery-v5zx8     Successfully assigned ha/ha-restore-now1-1-full-recovery-v5zx8 to ip-10-43-8-157.ap-southeast-2.compute.internal
+54m         Normal    SuccessfulCreate              job/ha-restore-now1-1-full-recovery           Created pod: ha-restore-now1-1-full-recovery-v5zx8
+53m         Normal    SuccessfulAttachVolume        pod/ha-restore-now1-1-full-recovery-v5zx8     AttachVolume.Attach succeeded for volume "pvc-9d33153f-cacb-4573-8f19-df104bd6f051"
+53m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-v5zx8     Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+53m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-v5zx8     Container started
+53m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-v5zx8     Container created
+53m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-v5zx8     Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+53m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-v5zx8     Container created
+53m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-v5zx8     Container started
+53m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-v5zx8     Container started
+53m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-v5zx8     Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+53m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-v5zx8     Container created
+53m         Normal    Killing                       pod/ha-restore-now1-1-full-recovery-v5zx8     Stopping container plugin-barman-cloud
+53m         Normal    SuccessfulCreate              job/ha-restore-now1-1-full-recovery           Created pod: ha-restore-now1-1-full-recovery-w84rq
+53m         Normal    Scheduled                     pod/ha-restore-now1-1-full-recovery-w84rq     Successfully assigned ha/ha-restore-now1-1-full-recovery-w84rq to ip-10-43-8-157.ap-southeast-2.compute.internal
+53m         Normal    SuccessfulAttachVolume        pod/ha-restore-now1-1-full-recovery-w84rq     AttachVolume.Attach succeeded for volume "pvc-9d33153f-cacb-4573-8f19-df104bd6f051"
+53m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-w84rq     Container created
+53m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-w84rq     Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+53m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-w84rq     Container started
+53m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-w84rq     Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+53m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-w84rq     Container created
+53m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-w84rq     Container started
+53m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-w84rq     Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+53m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-w84rq     Container created
+53m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-w84rq     Container started
+53m         Normal    Killing                       pod/ha-restore-now1-1-full-recovery-w84rq     Stopping container plugin-barman-cloud
+52m         Normal    Scheduled                     pod/ha-restore-now1-1-full-recovery-thswm     Successfully assigned ha/ha-restore-now1-1-full-recovery-thswm to ip-10-43-8-157.ap-southeast-2.compute.internal
+52m         Normal    SuccessfulCreate              job/ha-restore-now1-1-full-recovery           Created pod: ha-restore-now1-1-full-recovery-thswm
+52m         Normal    SuccessfulAttachVolume        pod/ha-restore-now1-1-full-recovery-thswm     AttachVolume.Attach succeeded for volume "pvc-9d33153f-cacb-4573-8f19-df104bd6f051"
+52m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-thswm     Container created
+52m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-thswm     Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+52m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-thswm     Container started
+52m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-thswm     Container created
+52m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-thswm     Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+52m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-thswm     Container started
+52m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-thswm     Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+52m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-thswm     Container created
+52m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-thswm     Container started
+52m         Normal    Killing                       pod/ha-restore-now1-1-full-recovery-thswm     Stopping container plugin-barman-cloud
+51m         Normal    Scheduled                     pod/ha-restore-now1-1-full-recovery-62tkf     Successfully assigned ha/ha-restore-now1-1-full-recovery-62tkf to ip-10-43-8-157.ap-southeast-2.compute.internal
+51m         Normal    SuccessfulCreate              job/ha-restore-now1-1-full-recovery           Created pod: ha-restore-now1-1-full-recovery-62tkf
+51m         Normal    SuccessfulAttachVolume        pod/ha-restore-now1-1-full-recovery-62tkf     AttachVolume.Attach succeeded for volume "pvc-9d33153f-cacb-4573-8f19-df104bd6f051"
+51m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-62tkf     Container created
+51m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-62tkf     Container started
+51m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-62tkf     Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+51m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-62tkf     Container created
+51m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-62tkf     Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+51m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-62tkf     Container started
+51m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-62tkf     Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+51m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-62tkf     Container created
+51m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-62tkf     Container started
+51m         Normal    Killing                       pod/ha-restore-now1-1-full-recovery-62tkf     Stopping container plugin-barman-cloud
+48m         Normal    SuccessfulCreate              job/ha-restore-now1-1-full-recovery           Created pod: ha-restore-now1-1-full-recovery-q6dn7
+48m         Normal    Scheduled                     pod/ha-restore-now1-1-full-recovery-q6dn7     Successfully assigned ha/ha-restore-now1-1-full-recovery-q6dn7 to ip-10-43-8-157.ap-southeast-2.compute.internal
+48m         Normal    SuccessfulAttachVolume        pod/ha-restore-now1-1-full-recovery-q6dn7     AttachVolume.Attach succeeded for volume "pvc-9d33153f-cacb-4573-8f19-df104bd6f051"
+48m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-q6dn7     Container started
+48m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-q6dn7     Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+48m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-q6dn7     Container created
+48m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-q6dn7     Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+48m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-q6dn7     Container started
+48m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-q6dn7     Container created
+48m         Normal    Pulled                        pod/ha-restore-now1-1-full-recovery-q6dn7     Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+48m         Normal    Created                       pod/ha-restore-now1-1-full-recovery-q6dn7     Container created
+48m         Normal    Started                       pod/ha-restore-now1-1-full-recovery-q6dn7     Container started
+48m         Normal    Killing                       pod/ha-restore-now1-1-full-recovery-q6dn7     Stopping container plugin-barman-cloud
+42m         Normal    Starting                      backup/base-b1-restore-now-2                  Starting backup for cluster ha
+42m         Normal    Starting                      backup/base-b1-restore-now-2                  Backup started
+41m         Normal    Completed                     backup/base-b1-restore-now-2                  Backup completed
+36m         Normal    CreatingRole                  cluster/ha-restore                            Creating Cluster Role
+36m         Normal    CreatingServiceAccount        cluster/ha-restore                            Creating ServiceAccount
+36m         Normal    CreatingPodDisruptionBudget   cluster/ha-restore                            Creating PodDisruptionBudget ha-restore-primary
+36m         Normal    SuccessfulCreate              job/ha-restore-1-full-recovery                Created pod: ha-restore-1-full-recovery-7xbwz
+36m         Normal    CreatingInstance              cluster/ha-restore                            Primary instance (from backup)
+36m         Normal    Provisioning                  persistentvolumeclaim/ha-restore-1            External provisioner is provisioning volume for claim "ha/ha-restore-1"
+36m         Normal    ExternalProvisioning          persistentvolumeclaim/ha-restore-1            Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+36m         Normal    WaitForFirstConsumer          persistentvolumeclaim/ha-restore-1            waiting for first consumer to be created before binding
+36m         Normal    ProvisioningSucceeded         persistentvolumeclaim/ha-restore-1            Successfully provisioned volume pvc-82ece76e-a0fb-4c7e-830a-8ab22ad6195e
+36m         Normal    Scheduled                     pod/ha-restore-1-full-recovery-7xbwz          Successfully assigned ha/ha-restore-1-full-recovery-7xbwz to ip-10-43-8-157.ap-southeast-2.compute.internal
+36m         Normal    SuccessfulAttachVolume        pod/ha-restore-1-full-recovery-7xbwz          AttachVolume.Attach succeeded for volume "pvc-82ece76e-a0fb-4c7e-830a-8ab22ad6195e"
+36m         Normal    Created                       pod/ha-restore-1-full-recovery-7xbwz          Container created
+36m         Normal    Pulled                        pod/ha-restore-1-full-recovery-7xbwz          Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+36m         Normal    Started                       pod/ha-restore-1-full-recovery-7xbwz          Container started
+36m         Normal    Created                       pod/ha-restore-1-full-recovery-7xbwz          Container created
+36m         Normal    Pulled                        pod/ha-restore-1-full-recovery-7xbwz          Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+36m         Normal    Started                       pod/ha-restore-1-full-recovery-7xbwz          Container started
+36m         Normal    Created                       pod/ha-restore-1-full-recovery-7xbwz          Container created
+36m         Normal    Started                       pod/ha-restore-1-full-recovery-7xbwz          Container started
+36m         Normal    Pulled                        pod/ha-restore-1-full-recovery-7xbwz          Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+36m         Normal    Killing                       pod/ha-restore-1-full-recovery-7xbwz          Stopping container plugin-barman-cloud
+36m         Normal    Completed                     job/ha-restore-1-full-recovery                Job completed
+36m         Normal    Scheduled                     pod/ha-restore-1                              Successfully assigned ha/ha-restore-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+36m         Normal    Started                       pod/ha-restore-1                              Container started
+36m         Normal    Created                       pod/ha-restore-1                              Container created
+36m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+36m         Normal    Started                       pod/ha-restore-1                              Container started
+36m         Normal    Created                       pod/ha-restore-1                              Container created
+36m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+36m         Normal    Started                       pod/ha-restore-1                              Container started
+36m         Normal    Created                       pod/ha-restore-1                              Container created
+36m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+35m         Normal    UpgradingInstance             cluster/ha-restore                            Upgrading instance ha-restore-1
+35m         Normal    Killing                       pod/ha-restore-1                              Stopping container postgres
+35m         Normal    Killing                       pod/ha-restore-1                              Stopping container plugin-barman-cloud
+35m         Normal    NoPods                        poddisruptionbudget/ha-restore-primary        No matching pods found
+35m         Normal    Scheduled                     pod/ha-restore-1                              Successfully assigned ha/ha-restore-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+35m         Normal    Created                       pod/ha-restore-1                              Container created
+35m         Normal    Started                       pod/ha-restore-1                              Container started
+35m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+35m         Normal    Started                       pod/ha-restore-1                              Container started
+35m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+35m         Normal    Created                       pod/ha-restore-1                              Container created
+34m         Normal    Killing                       pod/ha-restore-1                              Stopping container postgres
+34m         Normal    Starting                      backup/base-b1-restore-switched-1             Backup started
+34m         Normal    Starting                      backup/base-b1-restore-switched-1             Starting backup for cluster ha
+33m         Normal    Completed                     backup/base-b1-restore-switched-1             Backup completed
+28m         Normal    CreatingRole                  cluster/ha-restore                            Creating Cluster Role
+28m         Normal    CreatingServiceAccount        cluster/ha-restore                            Creating ServiceAccount
+28m         Normal    CreatingPodDisruptionBudget   cluster/ha-restore                            Creating PodDisruptionBudget ha-restore-primary
+28m         Normal    SuccessfulCreate              job/ha-restore-1-full-recovery                Created pod: ha-restore-1-full-recovery-rkpkg
+28m         Normal    CreatingInstance              cluster/ha-restore                            Primary instance (from backup)
+28m         Normal    WaitForFirstConsumer          persistentvolumeclaim/ha-restore-1            waiting for first consumer to be created before binding
+28m         Normal    Provisioning                  persistentvolumeclaim/ha-restore-1            External provisioner is provisioning volume for claim "ha/ha-restore-1"
+28m         Normal    ExternalProvisioning          persistentvolumeclaim/ha-restore-1            Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+28m         Normal    ProvisioningSucceeded         persistentvolumeclaim/ha-restore-1            Successfully provisioned volume pvc-8e122e04-64a2-4c1e-a926-4353669628be
+28m         Normal    Scheduled                     pod/ha-restore-1-full-recovery-rkpkg          Successfully assigned ha/ha-restore-1-full-recovery-rkpkg to ip-10-43-8-157.ap-southeast-2.compute.internal
+28m         Normal    SuccessfulAttachVolume        pod/ha-restore-1-full-recovery-rkpkg          AttachVolume.Attach succeeded for volume "pvc-8e122e04-64a2-4c1e-a926-4353669628be"
+27m         Normal    Created                       pod/ha-restore-1-full-recovery-rkpkg          Container created
+27m         Normal    Pulled                        pod/ha-restore-1-full-recovery-rkpkg          Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+27m         Normal    Started                       pod/ha-restore-1-full-recovery-rkpkg          Container started
+27m         Normal    Pulled                        pod/ha-restore-1-full-recovery-rkpkg          Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+27m         Normal    Created                       pod/ha-restore-1-full-recovery-rkpkg          Container created
+27m         Normal    Started                       pod/ha-restore-1-full-recovery-rkpkg          Container started
+27m         Normal    Pulled                        pod/ha-restore-1-full-recovery-rkpkg          Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+27m         Normal    Created                       pod/ha-restore-1-full-recovery-rkpkg          Container created
+27m         Normal    Started                       pod/ha-restore-1-full-recovery-rkpkg          Container started
+27m         Normal    Killing                       pod/ha-restore-1-full-recovery-rkpkg          Stopping container plugin-barman-cloud
+27m         Normal    Completed                     job/ha-restore-1-full-recovery                Job completed
+27m         Normal    Scheduled                     pod/ha-restore-1                              Successfully assigned ha/ha-restore-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+27m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+27m         Normal    Started                       pod/ha-restore-1                              Container started
+27m         Normal    Created                       pod/ha-restore-1                              Container created
+27m         Normal    Started                       pod/ha-restore-1                              Container started
+27m         Normal    Created                       pod/ha-restore-1                              Container created
+27m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+27m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+27m         Normal    Created                       pod/ha-restore-1                              Container created
+27m         Normal    Started                       pod/ha-restore-1                              Container started
+27m         Normal    UpgradingInstance             cluster/ha-restore                            Upgrading instance ha-restore-1
+27m         Normal    Killing                       pod/ha-restore-1                              Stopping container postgres
+27m         Normal    Killing                       pod/ha-restore-1                              Stopping container plugin-barman-cloud
+27m         Normal    Scheduled                     pod/ha-restore-1                              Successfully assigned ha/ha-restore-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+27m         Normal    NoPods                        poddisruptionbudget/ha-restore-primary        No matching pods found
+26m         Normal    Created                       pod/ha-restore-1                              Container created
+26m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+26m         Normal    Created                       pod/ha-restore-1                              Container created
+26m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+26m         Normal    Started                       pod/ha-restore-1                              Container started
+26m         Normal    Started                       pod/ha-restore-1                              Container started
+26m         Normal    Killing                       pod/ha-restore-1                              Stopping container postgres
+25m         Warning   Unhealthy                     pod/ha-restore-1                              Readiness probe failed: HTTP probe failed with statuscode: 500
+20m         Normal    SuccessfulCreate              job/ha-restore-1-full-recovery                Created pod: ha-restore-1-full-recovery-nlp9h
+20m         Normal    CreatingRole                  cluster/ha-restore                            Creating Cluster Role
+20m         Normal    WaitForFirstConsumer          persistentvolumeclaim/ha-restore-1            waiting for first consumer to be created before binding
+20m         Normal    Provisioning                  persistentvolumeclaim/ha-restore-1            External provisioner is provisioning volume for claim "ha/ha-restore-1"
+20m         Normal    ExternalProvisioning          persistentvolumeclaim/ha-restore-1            Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+20m         Normal    CreatingInstance              cluster/ha-restore                            Primary instance (from backup)
+20m         Normal    CreatingServiceAccount        cluster/ha-restore                            Creating ServiceAccount
+20m         Normal    CreatingPodDisruptionBudget   cluster/ha-restore                            Creating PodDisruptionBudget ha-restore-primary
+20m         Normal    Scheduled                     pod/ha-restore-1-full-recovery-nlp9h          Successfully assigned ha/ha-restore-1-full-recovery-nlp9h to ip-10-43-8-157.ap-southeast-2.compute.internal
+20m         Normal    ProvisioningSucceeded         persistentvolumeclaim/ha-restore-1            Successfully provisioned volume pvc-d3ea6a14-6e26-4317-a745-68bc555c11c4
+20m         Normal    SuccessfulAttachVolume        pod/ha-restore-1-full-recovery-nlp9h          AttachVolume.Attach succeeded for volume "pvc-d3ea6a14-6e26-4317-a745-68bc555c11c4"
+20m         Normal    Created                       pod/ha-restore-1-full-recovery-nlp9h          Container created
+20m         Normal    Pulled                        pod/ha-restore-1-full-recovery-nlp9h          Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+20m         Normal    Created                       pod/ha-restore-1-full-recovery-nlp9h          Container created
+20m         Normal    Started                       pod/ha-restore-1-full-recovery-nlp9h          Container started
+20m         Normal    Pulled                        pod/ha-restore-1-full-recovery-nlp9h          Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+20m         Normal    Started                       pod/ha-restore-1-full-recovery-nlp9h          Container started
+20m         Normal    Started                       pod/ha-restore-1-full-recovery-nlp9h          Container started
+20m         Normal    Created                       pod/ha-restore-1-full-recovery-nlp9h          Container created
+20m         Normal    Pulled                        pod/ha-restore-1-full-recovery-nlp9h          Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+20m         Normal    Killing                       pod/ha-restore-1-full-recovery-nlp9h          Stopping container plugin-barman-cloud
+20m         Normal    Scheduled                     pod/ha-restore-1                              Successfully assigned ha/ha-restore-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+20m         Normal    Completed                     job/ha-restore-1-full-recovery                Job completed
+20m         Normal    Started                       pod/ha-restore-1                              Container started
+20m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+20m         Normal    Created                       pod/ha-restore-1                              Container created
+19m         Normal    Created                       pod/ha-restore-1                              Container created
+19m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+19m         Normal    Started                       pod/ha-restore-1                              Container started
+19m         Normal    Started                       pod/ha-restore-1                              Container started
+19m         Normal    Created                       pod/ha-restore-1                              Container created
+19m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+19m         Normal    UpgradingInstance             cluster/ha-restore                            Upgrading instance ha-restore-1
+19m         Normal    Killing                       pod/ha-restore-1                              Stopping container plugin-barman-cloud
+19m         Normal    Killing                       pod/ha-restore-1                              Stopping container postgres
+19m         Normal    NoPods                        poddisruptionbudget/ha-restore-primary        No matching pods found
+19m         Normal    Scheduled                     pod/ha-restore-1                              Successfully assigned ha/ha-restore-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+19m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+19m         Normal    Created                       pod/ha-restore-1                              Container created
+19m         Normal    Pulled                        pod/ha-restore-1                              Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+19m         Normal    Started                       pod/ha-restore-1                              Container started
+19m         Normal    Started                       pod/ha-restore-1                              Container started
+19m         Normal    Created                       pod/ha-restore-1                              Container created
+18m         Normal    Killing                       pod/ha-restore-1                              Stopping container postgres
+18m         Warning   FailedToUpdateEndpoint        endpoints/ha-restore-rw                       Failed to update endpoint ha/ha-restore-rw: Operation cannot be fulfilled on endpoints "ha-restore-rw": StorageError: invalid object, Code: 4, Key: /registry/services/endpoints/ha/ha-restore-rw, ResourceVersion: 0, AdditionalErrorMsg: Precondition failed: UID in precondition: c6839179-f654-4f53-b3d8-16f6e825d7b6, UID in object meta:
+18m         Warning   Unhealthy                     pod/ha-restore-1                              Readiness probe failed: HTTP probe failed with statuscode: 500

@@ -1,0 +1,39 @@
+{
+  "run": "u1-major-upgrade-1",
+  "attempts": 105102,
+  "acked": 94113,
+  "failed": 10845,
+  "ambiguous": 144,
+  "lost_acked": 0,
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {},
+  "ambiguous_present": 144,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "10:27:03.678",
+  "last_event": "10:32:45.421",
+  "outages": [
+    {
+      "from": "10:28:35.561",
+      "to": "10:30:17.319",
+      "seconds": 101.757681,
+      "errors_in_window": 10989,
+      "first_error": "timeout: context deadline exceeded"
+    }
+  ],
+  "error_kinds": {
+    "57P03 the database system is shutting down": 71,
+    "connection refused": 10623,
+    "connection reset by peer": 8,
+    "failed to connect to `user=app database=app`: 172.20.42.49:5432 (upg-rw): dial error: timeout: context deadline exceeded": 105,
+    "i/o timeout": 38,
+    "timeout: context deadline exceeded": 144
+  },
+  "ok_latency_ms": {
+    "p100": 822,
+    "p50": 4,
+    "p95": 7,
+    "p99": 9
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "run": "b3-archive-outage-1",
+  "attempts": 1712560,
+  "acked": 1712560,
+  "failed": 0,
+  "ambiguous": 0,
+  "lost_acked": 0,
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {},
+  "ambiguous_present": 0,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "09:55:45.124",
+  "last_event": "10:13:45.114",
+  "outages": null,
+  "error_kinds": {},
+  "ok_latency_ms": {
+    "p100": 127,
+    "p50": 4,
+    "p95": 5,
+    "p99": 6
+  }
+}

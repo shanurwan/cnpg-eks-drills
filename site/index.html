@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postgres on EKS under failure: measurements with CloudNativePG</title>
+<meta name="description" content="Failure drills for PostgreSQL on Amazon EKS with CloudNativePG: split brain under asynchronous replication, EBS modification limits, disk-full recovery, restores, with every acknowledged write checked.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Postgres on EKS under failure: measurements with CloudNativePG</h1>
+<div class="byline">Wan Nur Shafiqah · December 2026 · EKS 1.35, CloudNativePG 1.30.2, PostgreSQL 18.7, EBS CSI v1.68.1 ·
+  <a href="https://github.com/shanurwan/cnpg-eks-drills">code and raw data</a></div>
+
+<div class="abstract">
+<p>We ran PostgreSQL on Amazon EKS with CloudNativePG through the failures that teams running it will
+meet: lost pods and nodes, network partitions, full disks, volume growth, node drains, restores from
+snapshots and from object storage, a disabled encryption key, plugin upgrades. Every run had a
+writer recording each acknowledged write, and afterwards every acknowledged write was looked up
+again. Three results stand out. <b>A partitioned primary with asynchronous replication, CNPG's
+default, acknowledged 16,892 writes that were then lost</b>; synchronous replication with
+<code>dataDurability: required</code> lost none. <b>EBS allows four modifications per volume per 24 h</b>,
+and growing a volume that is already full can be refused for the rest of the day. <b>On a full disk,
+raising <code>storage.size</code> had no effect</b> until the PVC was patched by hand; an open pull
+request fixes this, and with it the database was writable 80 s after the change.</p>
+</div>
+
+<h2>Results</h2>
+<table>
+<tr><th>Failure</th><th>Outcome</th><th></th></tr>
+<tr><td>Primary partitioned 300 s, client on its node keeps writing</td>
+    <td class="n">async: 16,892 lost · async + <code>smartShutdownTimeout: 0</code>: 2,488 · sync: 0</td>
+    <td><a href="replay.html?d=h3-async">replay</a></td></tr>
+<tr><td>Primary pod force-deleted</td><td class="n">23.7 s outage, 0 of 134,540 lost</td><td><a href="replay.html?d=h1-pod-delete">replay</a></td></tr>
+<tr><td>Primary node force-stopped</td><td class="n">25.1 s outage, 0 of 229,925 lost</td><td><a href="replay.html?d=h2-node-stop">replay</a></td></tr>
+<tr><td>Planned switchover</td><td class="n">8.8 s, 0 lost</td><td><a href="replay.html?d=h4-switchover">replay</a></td></tr>
+<tr><td>Primary lost while the operator is down</td><td class="n">no failover until it returns: 337.7 s</td><td><a href="replay.html?d=h6-operator-down">replay</a></td></tr>
+<tr><td>Rolling restart for a configuration change</td><td class="n">11.3 s in place, 6.5 s with switchover</td><td><a href="replay.html?d=h5-switchover">replay</a></td></tr>
+<tr><td>Major upgrade 17 → 18</td><td class="n">101.8 s offline, data identical</td><td><a href="replay.html?d=u1-major-upgrade">replay</a></td></tr>
+<tr><td>Disk full, <code>storage.size</code> raised (1.30.2)</td><td class="n">21.8 min of failed writes; no effect until the PVC was patched</td><td><a href="replay.html?d=s1-disk-full">replay</a></td></tr>
+<tr><td>Same, with PR #11466</td><td class="n">writable 80 s after the change</td><td><a href="replay.html?d=s1-disk-full-pr11466">replay</a></td></tr>
+<tr><td>Fifth EBS modification in 24 h (the grow a full disk needed)</td><td class="n">refused for 23.5 h; recovered via snapshot to a new volume in 354 s</td><td></td></tr>
+<tr><td>Same fill as the disk-full drill, with a budget-aware grow controller</td><td class="n">0 failed writes of 2,474</td><td><a href="replay.html?d=s8-volumegrow">replay</a></td></tr>
+<tr><td>Read of a volume restored from a snapshot</td><td class="n">814 s first read; 154 s with provisioned initialization</td><td></td></tr>
+<tr><td>Single-instance node drained / stopped / kernel panic</td><td class="n">38 s / 80 s / 50 s</td><td><a href="replay.html?d=s3-drain">drain</a> · <a href="replay.html?d=s4-panic">panic</a></td></tr>
+<tr><td>Point-in-time recovery to before a <code>DELETE</code></td><td class="n">exact: every earlier write present, nothing later</td><td></td></tr>
+<tr><td>Full disk, CNPG chart alerts</td><td class="n">critical alert never fired; "cluster offline" after 6 min</td><td></td></tr>
+<tr><td>24 one-instance clusters, one of two nodes drained</td><td class="n">19 of 24 down until capacity returned</td><td></td></tr>
+<tr><td>Whole cluster lost, restored from S3</td><td class="n">87 s to writable; the last ~73 s of acknowledged writes (not yet archived) lost</td><td></td></tr>
+<tr><td>KMS key disabled</td><td class="n">running database unaffected; a moved pod and new volumes stuck until the key returned, then ~4.5 min to recover</td><td></td></tr>
+<tr><td>Plugin sidecar image change</td><td class="n">every instance restarted; held by <code>cnpg.io/reconcilePodSpec: disabled</code>; 26 s vs 11 s outage (restart vs switchover)</td><td></td></tr>
+</table>
+
+<h2>1. Split brain under asynchronous replication</h2>
+<p>The primary's node lost all traffic on its physical network interfaces for 300 s: no route to
+the other availability zones, the API server or S3. Pods on the same node could still talk to each
+other, so a client in the same zone kept writing to the old primary while a standby was promoted on
+the other side.</p>
+<figure>
+  <img src="figures/split-brain.png" alt="Acknowledged writes lost under partition, by replication setting">
+  <figcaption><b>Figure 1.</b> Acknowledged writes lost by a client next to the isolated primary. Asynchronous
+  replication with the default <code>smartShutdownTimeout</code> (180 s) lost every write acknowledged
+  during the 211 s the primary kept running; with <code>smartShutdownTimeout: 0</code>, 31 s; with
+  synchronous replication no commit could complete, so none was acknowledged.
+  Replays: <a href="replay.html?d=h3-async">async</a>, <a href="replay.html?d=h3-async-smart0">async, 0</a>,
+  <a href="replay.html?d=h3-sync">sync</a>.</figcaption>
+</figure>
+<p>Mechanism: the isolation check (on by default) fails the primary's liveness probe once it can reach
+neither the API server nor the other instances, about 31 s here. The kubelet then stops PostgreSQL
+with a smart shutdown, which refuses new connections but lets open sessions keep committing until
+<code>smartShutdownTimeout</code>. 31 + 180 = 211 s. The CloudNativePG documentation describes both
+pieces; this measures what they add up to for a client that does not go through the Service.</p>
+
+<h2>2. Storage limits that only show when you need them</h2>
+<figure>
+  <img src="figures/s2-grow-budget.png" alt="EBS modification budget">
+  <figcaption><b>Figure 2.</b> EBS allows four modifications per volume in a rolling 24 h, and size and
+  IOPS/throughput changes share them. Each change also waited for the previous one to finish optimizing
+  (292 s, 345 s; 18 min on a 20 GiB volume holding 12 GB). The fifth change, the grow the full database
+  needed, was refused until the next day.</figcaption>
+</figure>
+<figure>
+  <img src="figures/s1-disk-full.png" alt="Disk full breakdown">
+  <figcaption><b>Figure 3.</b> Where 21.8 minutes of failed writes went when a 2 GiB volume filled. The
+  storage work took 85 s. CloudNativePG 1.30.2 stops reconciling PVCs while an instance reports no space,
+  so the Cluster's new size did nothing for 917 s;
+  <a href="https://github.com/cloudnative-pg/cloudnative-pg/pull/11466">PR #11466</a> moves the PVC
+  reconciliation first (<a href="replay.html?d=s1-disk-full-pr11466">replay with the PR</a>).</figcaption>
+</figure>
+<figure>
+  <img src="figures/s1-vs-s8.png" alt="With and without a grow controller">
+  <figcaption><b>Figure 4.</b> The same database and fill, grown by hand after it is full, and grown
+  early by a controller that sizes each grow to outlast the optimizing lock and keeps one of the four
+  daily modifications for an emergency (<a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/operator">operator/</a>).</figcaption>
+</figure>
+<figure>
+  <img src="figures/s5-snapshot-restore.png" alt="First read of a restored volume">
+  <figcaption><b>Figure 5.</b> A volume created from a snapshot is fetched from S3 as blocks are first
+  read: the first full read of 4.3 M rows took 814 s. With <code>volumeInitializationRate: 300</code> in the
+  StorageClass it took 154 s, the same as the source. Same rows and checksum in every copy.</figcaption>
+</figure>
+
+<h2>3. Failover and planned changes</h2>
+<figure>
+  <img src="figures/outages.png" alt="Write outage per fault">
+  <figcaption><b>Figure 6.</b> Seconds without an acknowledged write through the read-write Service, three
+  instances across three zones, synchronous replication. No acknowledged write was lost in any of them.</figcaption>
+</figure>
+
+<p>Losing the primary while the CloudNativePG operator is down is a different failure: failover is the
+operator's job, so the two healthy standbys were never promoted. With the default single operator replica,
+the outage lasted as long as the operator was gone (<a href="replay.html?d=h6-operator-down">replay</a>).
+For changes that restart every instance, a switchover to an already-restarted standby halved the outage
+(<a href="replay.html?d=h5-restart">in place</a>, <a href="replay.html?d=h5-switchover">switchover</a>).</p>
+
+<h2>4. What the alerts say</h2>
+<figure>
+  <img src="figures/o1-disk-alerts.png" alt="Alert timing on a filling disk">
+  <figcaption><b>Figure 7.</b> A 2 GiB volume filling at about 6 GB/h, alerts from the CloudNativePG Helm
+  chart and two trend rules. The trend rules fired 7 and 5 minutes before the disk was full; the chart's
+  warning 1 minute before; its critical alert never fired. Once Postgres crash-looped, the kubelet stopped
+  reporting the volume's metrics, so every disk alert resolved while the disk was still full, and the page
+  that remained was "cluster offline", six minutes in.</figcaption>
+</figure>
+<p>When WAL archiving to S3 was denied for ten minutes, applications saw nothing and the Cluster's
+<code>ContinuousArchiving</code> condition went false after 21 s. Of the alert rules deployed, only
+CloudNativePG's documentation sample (<code>LastFailedArchiveTime</code>) fired, after 105 s; the Helm
+chart's rules did not. 864 MiB of WAL built up on the primary meanwhile.</p>
+
+<h2>5. Backups and many small clusters</h2>
+<p>Restoring the whole cluster from S3 took 87–90 s to a writable database. Writes acknowledged in the
+last ~73 s before the loss were not in the restore: they were still in WAL that had not been archived.
+After a WAL switch, nothing was missing. A point-in-time recovery to just before a <code>DELETE</code> of
+every row brought back all 50,410 earlier writes and none of the later ones.</p>
+<p>With 24 single-instance clusters on two nodes, draining one node was first blocked by 24
+PodDisruptionBudgets; with them removed, 19 of the 24 clusters had nowhere to run, because the other node
+reached its 29-pod limit (from the VPC CNI) before its 31-volume EBS limit.</p>
+
+<h2>Method</h2>
+<p><b>Cluster.</b> EKS 1.35 in ap-southeast-2, m7i-flex.large nodes: two in one zone for the storage
+drills, one per zone for the HA drills (tainted). EBS CSI driver v1.68.1 as an EKS add-on, gp3 volumes,
+snapshot controller, barman-cloud plugin v0.16.0 to S3 with IRSA, a customer-managed KMS key.
+Everything is created by Terraform in the repository and destroyed after use.</p>
+<p><b>Writers.</b> <code>ackcheck</code> inserts uniquely keyed rows from 8 connections through the
+read-write Service and records each outcome: acknowledged, failed before sending, or ambiguous (the
+connection broke after sending). Afterwards every acknowledged key is looked up in the surviving or
+restored cluster; "lost" means acknowledged and not found. The storage drills use a heartbeat writer,
+one insert per second.</p>
+<p><b>Faults.</b> Pod deletion and process kills through the API; node loss with EC2 forced stop;
+partitions with iptables rules on the node's physical interfaces, applied and removed by a script
+on the node, with the dropped-packet counters recorded as proof the fault happened; IAM deny policies
+for object-storage outages; KMS key disable; fills with real inserts.</p>
+<p><b>What went wrong.</b> Runs that did not test what they meant to are kept and marked
+(<code>ABORTED.txt</code>, <code>PARTIAL.txt</code>, <code>CORRECTION.txt</code>): a partition rule that
+matched the wrong interface names, one that also matched the CNI's pod interfaces, a writer pod evicted
+by the taint manager, script timeouts, a restore whose service account the IAM role did not trust.</p>
+
+<h2>Limits</h2>
+<ul>
+<li>One run per configuration unless stated; times depend on data size, instance type and volume size.</li>
+<li>One region, gp3 only; one cluster per drill, so fleet-level behaviour is covered only by the density drill.</li>
+<li>The split-brain numbers scale with the write rate of the client next to the isolated primary.</li>
+</ul>
+
+<h2>Data and code</h2>
+<p class="small">Everything is in <a href="https://github.com/shanurwan/cnpg-eks-drills">github.com/shanurwan/cnpg-eks-drills</a>:
+Terraform, the drill scripts, the raw results of every run (timelines, observer samples, writer
+records, events, operator and driver logs) and the scripts that draw these figures.</p>
+</main>
+</body>
+</html>

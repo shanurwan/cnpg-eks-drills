@@ -1,0 +1,90 @@
+LAST SEEN   TYPE      REASON                        OBJECT                                     MESSAGE
+57m         Warning   VolumeResizeFailed            persistentvolumeclaim/pg-1                 resize volume "pvc-a9fdd126-2e21-4d0b-9b27-61f6539b7d3c" by resizer "ebs.csi.aws.com" failed: rpc error: code = Internal desc = Could not resize volume "<ebs-volume>": rpc error: code = Internal desc = Could not modify volume "<ebs-volume>": operation error EC2: ModifyVolume, https response error StatusCode: 400, RequestID: f7c98bc4-3d3e-4f0b-b019-b0e73947d8dd, api error VolumeModificationRateExceeded: You've reached the maximum modification rate per volume limit. Wait until 2026-12-02T04:18:53.539Z before you can issue the next modification request for this volume.
+44m         Warning   BackOff                       pod/pg-1                                   Back-off restarting failed container postgres in pod pg-1_drill(8895acf7-5585-4876-a789-3393f962b21d)
+43m         Normal    Pulled                        pod/pg-1                                   Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+42m         Normal    Resizing                      persistentvolumeclaim/pg-1                 External resizer is resizing volume pvc-a9fdd126-2e21-4d0b-9b27-61f6539b7d3c
+42m         Warning   VolumeResizeFailed            persistentvolumeclaim/pg-1                 (combined from similar events): resize volume "pvc-a9fdd126-2e21-4d0b-9b27-61f6539b7d3c" by resizer "ebs.csi.aws.com" failed: rpc error: code = Internal desc = Could not resize volume "<ebs-volume>": rpc error: code = Internal desc = Could not modify volume "<ebs-volume>": operation error EC2: ModifyVolume, https response error StatusCode: 400, RequestID: 96e92c76-810f-47bd-80b2-88032055e8f2, api error VolumeModificationRateExceeded: You've reached the maximum modification rate per volume limit. Wait until 2026-12-02T04:18:53.539Z before you can issue the next modification request for this volume.
+42m         Normal    Killing                       pod/writer                                 Stopping container writer
+41m         Normal    Created                       pod/writer                                 Container created
+41m         Normal    Pulled                        pod/writer                                 Container image "ghcr.io/cloudnative-pg/postgresql:17" already present on machine and can be accessed by the pod
+41m         Normal    Scheduled                     pod/writer                                 Successfully assigned drill/writer to ip-10-43-5-179.ap-southeast-2.compute.internal
+41m         Normal    Started                       pod/writer                                 Container started
+41m         Warning   FailedToUpdateEndpoint        endpoints/pg-rw                            Failed to update endpoint drill/pg-rw: Operation cannot be fulfilled on endpoints "pg-rw": StorageError: invalid object, Code: 4, Key: /registry/services/endpoints/drill/pg-rw, ResourceVersion: 0, AdditionalErrorMsg: Precondition failed: UID in precondition: de1ea7e8-3436-4f88-937a-28ee01faa70c, UID in object meta:
+40m         Normal    Pulling                       pod/dropcache-1796106004                   Pulling image "busybox:1.36"
+40m         Normal    Started                       pod/dropcache-1796106004                   Container started
+40m         Normal    Created                       pod/dropcache-1796106004                   Container created
+40m         Normal    Pulled                        pod/dropcache-1796106004                   Successfully pulled image "busybox:1.36" in 3.841s (3.841s including waiting). Image size: 2217006 bytes.
+38m         Normal    CreatingSnapshot              volumesnapshot/snap-r1                     Waiting for a snapshot drill/snap-r1 to be created by the CSI driver.
+38m         Normal    SnapshotCreated               volumesnapshot/snap-r1                     Snapshot drill/snap-r1 was successfully created by the CSI driver.
+38m         Normal    Killing                       pod/writer8                                Stopping container writer8
+37m         Normal    Killing                       pod/pg8r2-1                                Stopping container postgres
+37m         Warning   Unhealthy                     pod/pg8r2-1                                Readiness probe failed: HTTP probe failed with statuscode: 500
+25m         Normal    SnapshotReady                 volumesnapshot/snap-r1                     Snapshot drill/snap-r1 is ready to use.
+24m         Normal    CreatingServiceAccount        cluster/pg-r1-lazy                         Creating ServiceAccount
+24m         Normal    CreatingPodDisruptionBudget   cluster/pg-r1-lazy                         Creating PodDisruptionBudget pg-r1-lazy-primary
+24m         Normal    Provisioning                  persistentvolumeclaim/pg-r1-lazy-1         External provisioner is provisioning volume for claim "drill/pg-r1-lazy-1"
+24m         Normal    ExternalProvisioning          persistentvolumeclaim/pg-r1-lazy-1         Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+24m         Normal    WaitForFirstConsumer          persistentvolumeclaim/pg-r1-lazy-1         waiting for first consumer to be created before binding
+24m         Normal    SuccessfulCreate              job/pg-r1-lazy-1-snapshot-recovery         Created pod: pg-r1-lazy-1-snapshot-recovery-9n8rw
+24m         Normal    CreatingInstance              cluster/pg-r1-lazy                         Primary instance (from volumeSnapshots)
+24m         Normal    CreatingRole                  cluster/pg-r1-lazy                         Creating Cluster Role
+24m         Normal    NoPods                        poddisruptionbudget/pg-r1-lazy-primary     No matching pods found
+24m         Normal    Scheduled                     pod/pg-r1-lazy-1-snapshot-recovery-9n8rw   Successfully assigned drill/pg-r1-lazy-1-snapshot-recovery-9n8rw to ip-10-43-8-157.ap-southeast-2.compute.internal
+24m         Normal    ProvisioningSucceeded         persistentvolumeclaim/pg-r1-lazy-1         Successfully provisioned volume pvc-4c266423-6b79-436c-b30f-ada5c587cd26
+24m         Normal    SuccessfulAttachVolume        pod/pg-r1-lazy-1-snapshot-recovery-9n8rw   AttachVolume.Attach succeeded for volume "pvc-4c266423-6b79-436c-b30f-ada5c587cd26"
+24m         Normal    Pulled                        pod/pg-r1-lazy-1-snapshot-recovery-9n8rw   Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+24m         Normal    Started                       pod/pg-r1-lazy-1-snapshot-recovery-9n8rw   Container started
+24m         Normal    Created                       pod/pg-r1-lazy-1-snapshot-recovery-9n8rw   Container created
+24m         Normal    Pulled                        pod/pg-r1-lazy-1-snapshot-recovery-9n8rw   Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+24m         Normal    Created                       pod/pg-r1-lazy-1-snapshot-recovery-9n8rw   Container created
+24m         Normal    Started                       pod/pg-r1-lazy-1-snapshot-recovery-9n8rw   Container started
+24m         Normal    Completed                     job/pg-r1-lazy-1-snapshot-recovery         Job completed
+24m         Normal    Scheduled                     pod/pg-r1-lazy-1                           Successfully assigned drill/pg-r1-lazy-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+24m         Normal    Created                       pod/pg-r1-lazy-1                           Container created
+24m         Normal    Pulled                        pod/pg-r1-lazy-1                           Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+24m         Normal    Created                       pod/pg-r1-lazy-1                           Container created
+24m         Normal    Started                       pod/pg-r1-lazy-1                           Container started
+24m         Normal    Started                       pod/pg-r1-lazy-1                           Container started
+24m         Normal    Pulled                        pod/pg-r1-lazy-1                           Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+24m         Normal    Created                       pod/dropcache-1796107005                   Container created
+24m         Normal    Pulled                        pod/dropcache-1796107005                   Container image "busybox:1.36" already present on machine and can be accessed by the pod
+24m         Normal    Started                       pod/dropcache-1796107005                   Container started
+10m         Normal    Started                       pod/dropcache-1796107832                   Container started
+10m         Normal    Pulled                        pod/dropcache-1796107832                   Container image "busybox:1.36" already present on machine and can be accessed by the pod
+10m         Normal    Created                       pod/dropcache-1796107832                   Container created
+7m17s       Normal    CreatingPodDisruptionBudget   cluster/pg-r1-init                         Creating PodDisruptionBudget pg-r1-init-primary
+7m17s       Normal    CreatingRole                  cluster/pg-r1-init                         Creating Cluster Role
+7m17s       Normal    CreatingServiceAccount        cluster/pg-r1-init                         Creating ServiceAccount
+7m17s       Normal    NoPods                        poddisruptionbudget/pg-r1-init-primary     No matching pods found
+7m16s       Normal    WaitForFirstConsumer          persistentvolumeclaim/pg-r1-init-1         waiting for first consumer to be created before binding
+7m16s       Normal    SuccessfulCreate              job/pg-r1-init-1-snapshot-recovery         Created pod: pg-r1-init-1-snapshot-recovery-2n2hd
+7m16s       Normal    Provisioning                  persistentvolumeclaim/pg-r1-init-1         External provisioner is provisioning volume for claim "drill/pg-r1-init-1"
+7m16s       Normal    ExternalProvisioning          persistentvolumeclaim/pg-r1-init-1         Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+7m16s       Normal    CreatingInstance              cluster/pg-r1-init                         Primary instance (from volumeSnapshots)
+7m14s       Normal    ProvisioningSucceeded         persistentvolumeclaim/pg-r1-init-1         Successfully provisioned volume pvc-b5ff9444-69e5-4728-b396-e2a420198455
+7m13s       Normal    Scheduled                     pod/pg-r1-init-1-snapshot-recovery-2n2hd   Successfully assigned drill/pg-r1-init-1-snapshot-recovery-2n2hd to ip-10-43-8-157.ap-southeast-2.compute.internal
+7m10s       Normal    SuccessfulAttachVolume        pod/pg-r1-init-1-snapshot-recovery-2n2hd   AttachVolume.Attach succeeded for volume "pvc-b5ff9444-69e5-4728-b396-e2a420198455"
+7m8s        Normal    Started                       pod/pg-r1-init-1-snapshot-recovery-2n2hd   Container started
+7m8s        Normal    Created                       pod/pg-r1-init-1-snapshot-recovery-2n2hd   Container created
+7m8s        Normal    Pulled                        pod/pg-r1-init-1-snapshot-recovery-2n2hd   Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+7m7s        Normal    Pulled                        pod/pg-r1-init-1-snapshot-recovery-2n2hd   Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+7m7s        Normal    Created                       pod/pg-r1-init-1-snapshot-recovery-2n2hd   Container created
+7m7s        Normal    Started                       pod/pg-r1-init-1-snapshot-recovery-2n2hd   Container started
+7m4s        Normal    Completed                     job/pg-r1-init-1-snapshot-recovery         Job completed
+7m3s        Normal    Scheduled                     pod/pg-r1-init-1                           Successfully assigned drill/pg-r1-init-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+6m59s       Normal    Pulled                        pod/pg-r1-init-1                           Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+6m59s       Normal    Started                       pod/pg-r1-init-1                           Container started
+6m59s       Normal    Created                       pod/pg-r1-init-1                           Container created
+6m59s       Normal    Pulled                        pod/pg-r1-init-1                           Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+6m59s       Normal    Created                       pod/pg-r1-init-1                           Container created
+6m59s       Normal    Started                       pod/pg-r1-init-1                           Container started
+6m37s       Normal    Started                       pod/dropcache-1796108066                   Container started
+6m37s       Normal    Created                       pod/dropcache-1796108066                   Container created
+6m37s       Normal    Pulled                        pod/dropcache-1796108066                   Container image "busybox:1.36" already present on machine and can be accessed by the pod
+3m50s       Normal    Started                       pod/dropcache-1796108233                   Container started
+3m50s       Normal    Created                       pod/dropcache-1796108233                   Container created
+3m50s       Normal    Pulled                        pod/dropcache-1796108233                   Container image "busybox:1.36" already present on machine and can be accessed by the pod
+64s         Normal    Killing                       pod/pg-r1-lazy-1                           Stopping container postgres
+63s         Normal    Killing                       pod/pg-r1-init-1                           Stopping container postgres
+59s         Warning   Unhealthy                     pod/pg-r1-lazy-1                           Readiness probe failed: HTTP probe failed with statuscode: 500
+59s         Warning   Unhealthy                     pod/pg-r1-init-1                           Readiness probe failed: HTTP probe failed with statuscode: 500

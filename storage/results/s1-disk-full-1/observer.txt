@@ -1,0 +1,48 @@
+# epoch | pvc spec | pvc status | allocated | resize status | pvc conditions | ebs size | ebs modification (state progress target) | df used/avail MiB | pod node | pod ready | cnpg phase
+1796097640 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none |  570 1361 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796097674 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | 1551 379 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796097706 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796097737 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796097769 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796097800 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796097832 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796097864 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796097896 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796097928 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796097960 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796097992 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098024 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098056 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098087 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098119 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098151 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098183 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098215 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098247 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098278 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098309 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098341 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098373 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098404 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098435 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098466 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098498 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098530 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098564 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098596 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098628 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098659 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098692 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098725 | 2Gi | 2Gi |  |  |  | 2 in-use attached | none | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098758 | 3Gi | 2Gi | 3Gi | NodeResizePending | Resizing=True FileSystemResizePending=True  | 3 in-use attached | optimizing 1 3 | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098790 | 3Gi | 3Gi | 3Gi |  |  | 3 in-use attached | optimizing 1 3 | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098822 | 3Gi | 3Gi | 3Gi |  |  | 3 in-use attached | optimizing 1 3 | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098854 | 3Gi | 3Gi | 3Gi |  |  | 3 in-use attached | completed 100 3 | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098886 | 3Gi | 3Gi | 3Gi |  |  | 3 in-use attached | completed 100 3 | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098917 | 3Gi | 3Gi | 3Gi |  |  | 3 in-use attached | completed 100 3 | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098949 | 3Gi | 3Gi | 3Gi |  |  | 3 in-use attached | completed 100 3 | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796098982 | 3Gi | 3Gi | 3Gi |  |  | 3 in-use attached | completed 100 3 | ? | ip-10-43-8-157.ap-southeast-2.compute.internal | False | Not enough disk space
+1796099014 | 3Gi | 3Gi | 3Gi |  |  | 3 in-use attached | completed 100 3 | 1946 992 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796099045 | 3Gi | 3Gi | 3Gi |  |  | 3 in-use attached | completed 100 3 | 1946 992 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796099077 | 3Gi | 3Gi | 3Gi |  |  | 3 in-use attached | completed 100 3 | 1946 992 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796099110 | 3Gi | 3Gi | 3Gi |  |  | 3 in-use attached | completed 100 3 | 1946 992 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state

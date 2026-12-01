@@ -1,0 +1,8 @@
+# result | check | evidence
+PASS | backup objects encrypted with the backup KMS key | 25 of 214 objects sampled, 0 not encrypted with that key
+PASS | bucket versioning on (a deleted or overwritten backup can be recovered) | Status=Enabled
+PASS | public access blocked | True True True True
+PASS | backup KMS key rotation on | KeyRotationEnabled=True
+PASS | backup role scoped to one bucket prefix and one key, no wildcard actions or resources | backup-role-policy.json
+FAIL | database volumes encrypted at rest | 8 unencrypted (volumes.txt)
+PASS | a restore was tested and verified (B1/B2) | b2-pitr-1

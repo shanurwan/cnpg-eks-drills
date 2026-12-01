@@ -1,0 +1,134 @@
+# epoch | ebs size state attachment | ebs modification (state progress target)
+1796103576 | 2 in-use attached | none
+1796103597 | 2 in-use attached | none
+1796103617 | 2 in-use attached | none
+1796103636 | 2 in-use attached | none
+1796103656 | 2 in-use attached | none
+1796103677 | 2 in-use attached | none
+1796103697 | 2 in-use attached | none
+1796103717 | 2 in-use attached | none
+1796103737 | 2 in-use attached | none
+1796103757 | 2 in-use attached | none
+1796103777 | 2 in-use attached | none
+1796103796 | 2 in-use attached | none
+1796103816 | 2 in-use attached | none
+1796103836 | 2 in-use attached | none
+1796103855 | 2 in-use attached | none
+1796103875 | 2 in-use attached | none
+1796103894 | 2 in-use attached | none
+1796103915 | 2 in-use attached | none
+1796103935 | 2 in-use attached | none
+1796103955 | 4 in-use attached | optimizing 2 4
+1796103976 | 4 in-use attached | optimizing 2 4
+1796103995 | 4 in-use attached | optimizing 2 4
+1796104017 | 4 in-use attached | optimizing 2 4
+1796104038 | 4 in-use attached | optimizing 2 4
+1796104058 | 4 in-use attached | optimizing 2 4
+1796104078 | 4 in-use attached | optimizing 2 4
+1796104097 | 4 in-use attached | optimizing 2 4
+1796104118 | 4 in-use attached | optimizing 2 4
+1796104138 | 4 in-use attached | optimizing 2 4
+1796104158 | 4 in-use attached | optimizing 2 4
+1796104178 | 4 in-use attached | optimizing 2 4
+1796104198 | 4 in-use attached | optimizing 2 4
+1796104218 | 4 in-use attached | optimizing 2 4
+1796104237 | 4 in-use attached | optimizing 2 4
+1796104257 | 4 in-use attached | completed 100 4
+1796104277 | 4 in-use attached | completed 100 4
+1796104297 | 11 in-use attached | optimizing 0 11
+1796104317 | 11 in-use attached | optimizing 0 11
+1796104336 | 11 in-use attached | optimizing 0 11
+1796104356 | 11 in-use attached | optimizing 0 11
+1796104376 | 11 in-use attached | optimizing 0 11
+1796104396 | 11 in-use attached | optimizing 0 11
+1796104415 | 11 in-use attached | optimizing 0 11
+1796104436 | 11 in-use attached | optimizing 0 11
+1796104456 | 11 in-use attached | optimizing 0 11
+1796104475 | 11 in-use attached | optimizing 0 11
+1796104495 | 11 in-use attached | optimizing 0 11
+1796104515 | 11 in-use attached | optimizing 0 11
+1796104535 | 11 in-use attached | optimizing 0 11
+1796104554 | 11 in-use attached | optimizing 0 11
+1796104574 | 11 in-use attached | optimizing 0 11
+1796104594 | 11 in-use attached | completed 100 11
+1796104613 | 11 in-use attached | completed 100 11
+1796104632 | 11 in-use attached | completed 100 11
+1796104651 | 11 in-use attached | completed 100 11
+1796104672 | 11 in-use attached | completed 100 11
+1796104691 | 11 in-use attached | completed 100 11
+1796104712 | 11 in-use attached | completed 100 11
+1796104730 | 11 in-use attached | completed 100 11
+1796104750 | 11 in-use attached | completed 100 11
+1796104769 | 11 in-use attached | completed 100 11
+1796104788 | 11 in-use attached | completed 100 11
+1796104807 | 11 in-use attached | completed 100 11
+1796104826 | 11 in-use attached | completed 100 11
+1796104845 | 11 in-use attached | completed 100 11
+1796104865 | 11 in-use attached | completed 100 11
+1796104884 | 11 in-use attached | completed 100 11
+1796104903 | 11 in-use attached | completed 100 11
+1796104922 | 11 in-use attached | completed 100 11
+1796104942 | 11 in-use attached | completed 100 11
+1796104961 | 11 in-use attached | completed 100 11
+1796104980 | 11 in-use attached | completed 100 11
+1796104999 | 11 in-use attached | completed 100 11
+1796105018 | 11 in-use attached | completed 100 11
+1796105038 | 11 in-use attached | completed 100 11
+1796105057 | 11 in-use attached | completed 100 11
+1796105076 | 11 in-use attached | completed 100 11
+1796105095 | 11 in-use attached | completed 100 11
+1796105114 | 11 in-use attached | completed 100 11
+1796105133 | 11 in-use attached | completed 100 11
+1796105152 | 11 in-use attached | completed 100 11
+1796105172 | 11 in-use attached | completed 100 11
+1796105191 | 11 in-use attached | completed 100 11
+1796105210 | 11 in-use attached | completed 100 11
+1796105229 | 11 in-use attached | completed 100 11
+1796105248 | 11 in-use attached | completed 100 11
+1796105267 | 11 in-use attached | completed 100 11
+1796105287 | 11 in-use attached | completed 100 11
+1796105306 | 11 in-use attached | completed 100 11
+1796105326 | 11 in-use attached | completed 100 11
+1796105345 | 11 in-use attached | completed 100 11
+1796105364 | 11 in-use attached | completed 100 11
+1796105383 | 11 in-use attached | completed 100 11
+1796105403 | 11 in-use attached | completed 100 11
+1796105422 | 11 in-use attached | completed 100 11
+1796105441 | 11 in-use attached | completed 100 11
+1796105461 | 11 in-use attached | completed 100 11
+1796105480 | 11 in-use attached | completed 100 11
+1796105499 | 11 in-use attached | completed 100 11
+1796105518 | 11 in-use attached | completed 100 11
+1796105537 | 11 in-use attached | completed 100 11
+1796105556 | 11 in-use attached | completed 100 11
+1796105575 | 11 in-use attached | completed 100 11
+1796105595 | 11 in-use attached | completed 100 11
+1796105614 | 11 in-use attached | completed 100 11
+1796105633 | 11 in-use attached | completed 100 11
+1796105652 | 11 in-use attached | completed 100 11
+1796105671 | 11 in-use attached | completed 100 11
+1796105690 | 11 in-use attached | completed 100 11
+1796105710 | 11 in-use attached | completed 100 11
+1796105729 | 11 in-use attached | completed 100 11
+1796105749 | 11 in-use attached | completed 100 11
+1796105769 | 11 in-use attached | completed 100 11
+1796105788 | 11 in-use attached | completed 100 11
+1796105808 | 11 in-use attached | completed 100 11
+1796105827 | 11 in-use attached | completed 100 11
+1796105846 | 11 in-use attached | completed 100 11
+1796105865 | 11 in-use attached | completed 100 11
+1796105884 | 11 in-use attached | completed 100 11
+1796105904 | 11 in-use attached | completed 100 11
+1796105925 | 11 in-use attached | completed 100 11
+1796105944 | 11 in-use attached | completed 100 11
+1796105963 | 11 in-use attached | completed 100 11
+1796105984 | 11 in-use attached | completed 100 11
+1796106005 | 11 in-use attached | completed 100 11
+1796106026 | 11 in-use attached | completed 100 11
+1796106046 | 11 in-use attached | completed 100 11
+1796106068 | 11 in-use attached | completed 100 11
+1796106089 | 11 in-use attached | completed 100 11
+1796106109 | 11 in-use attached | completed 100 11
+1796106130 | 11 in-use attached | completed 100 11
+1796106151 | 11 in-use attached | completed 100 11
+1796106171 | 11 in-use attached | completed 100 11

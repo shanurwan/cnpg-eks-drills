@@ -1,0 +1,115 @@
+LAST SEEN   TYPE      REASON                   OBJECT                                         MESSAGE
+60m         Normal    Pulling                  pod/nodeshell-ip-10-43-29-112                  Pulling image "public.ecr.aws/docker/library/busybox:1.36"
+60m         Normal    Started                  pod/nodeshell-ip-10-43-29-112                  Container started
+60m         Normal    Created                  pod/nodeshell-ip-10-43-29-112                  Container created
+60m         Normal    Pulled                   pod/nodeshell-ip-10-43-29-112                  Successfully pulled image "public.ecr.aws/docker/library/busybox:1.36" in 2.598s (2.598s including waiting). Image size: 2217006 bytes.
+59m         Normal    Pulling                  pod/ackcheck-local                             Pulling image "<ecr>/pg-storage-lab/ackcheck:v1-20261201045141@sha256:6deefcf96e7dd543b8fb3de0e425f35869b37fd89842f6243b50b705a08ea6b4"
+59m         Normal    Pulled                   pod/ackcheck-local                             Successfully pulled image "<ecr>/pg-storage-lab/ackcheck:v1-20261201045141@sha256:6deefcf96e7dd543b8fb3de0e425f35869b37fd89842f6243b50b705a08ea6b4" in 497ms (497ms including waiting). Image size: 8884612 bytes.
+59m         Normal    Created                  pod/ackcheck-local                             Container created
+59m         Normal    Started                  pod/ackcheck-local                             Container started
+57m         Warning   Unhealthy                pod/ha-2                                       Liveness probe failed: Get "https://10.43.28.11:8000/healthz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+57m         Warning   Unhealthy                pod/ha-2                                       Liveness probe failed: Get "https://10.43.28.11:8000/healthz": net/http: request canceled while waiting for connection (Client.Timeout exceeded while awaiting headers)
+57m         Normal    Killing                  pod/ha-2                                       Container postgres failed liveness probe, will be restarted
+57m         Warning   NodeNotReady             pod/nodeshell-ip-10-43-29-112                  Node is not ready
+57m         Warning   NodeNotReady             pod/ha-2                                       Node is not ready
+57m         Warning   NodeNotReady             pod/ackcheck-local                             Node is not ready
+57m         Normal    FailingOver              cluster/ha                                     Current primary isn't healthy, initiating a failover from ha-2
+57m         Normal    FailoverTarget           cluster/ha                                     Failing over from ha-2 to ha-1
+55m         Warning   Unhealthy                pod/ha-2                                       Readiness probe failed: Get "https://10.43.28.11:8000/readyz": context deadline exceeded
+54m         Warning   Unhealthy                pod/ha-2                                       Readiness probe failed: Get "https://10.43.28.11:8000/readyz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+54m         Warning   Unhealthy                pod/ha-2                                       Readiness probe failed: Get "https://10.43.28.11:8000/readyz": net/http: request canceled while waiting for connection (Client.Timeout exceeded while awaiting headers)
+52m         Normal    TaintManagerEviction     pod/ackcheck-local                             Cancelling deletion of Pod ha/ackcheck-local
+52m         Normal    TaintManagerEviction     pod/ha-2                                       Cancelling deletion of Pod ha/ha-2
+52m         Normal    Pulled                   pod/ha-2                                       Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+52m         Normal    Started                  pod/ha-2                                       Container started
+52m         Normal    Created                  pod/ha-2                                       Container created
+30m         Normal    Killing                  pod/ackcheck-local                             Stopping container ackcheck
+27m         Normal    Killing                  pod/nodeshell-ip-10-43-29-112                  Stopping container sh
+26m         Normal    Killing                  pod/ha-2                                       Stopping container postgres
+26m         Normal    Killing                  pod/ha-2                                       Stopping container plugin-barman-cloud
+26m         Normal    Scheduled                pod/ha-2                                       Successfully assigned ha/ha-2 to ip-10-43-29-112.ap-southeast-2.compute.internal
+26m         Normal    Pulled                   pod/ha-2                                       Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+26m         Normal    Started                  pod/ha-2                                       Container started
+26m         Normal    Created                  pod/ha-2                                       Container created
+26m         Normal    Pulling                  pod/ha-2                                       Pulling image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.15.1"
+26m         Normal    Pulled                   pod/ha-2                                       Successfully pulled image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.15.1" in 12.379s (12.379s including waiting). Image size: 109428281 bytes.
+26m         Normal    Created                  pod/ha-2                                       Container created
+26m         Normal    Started                  pod/ha-2                                       Container started
+26m         Normal    Pulled                   pod/ha-2                                       Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+26m         Normal    Created                  pod/ha-2                                       Container created
+26m         Normal    Started                  pod/ha-2                                       Container started
+26m         Normal    Killing                  pod/ha-3                                       Stopping container plugin-barman-cloud
+26m         Normal    Killing                  pod/ha-3                                       Stopping container postgres
+26m         Normal    Scheduled                pod/ha-3                                       Successfully assigned ha/ha-3 to ip-10-43-32-235.ap-southeast-2.compute.internal
+25m         Normal    Pulled                   pod/ha-3                                       Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+25m         Normal    Created                  pod/ha-3                                       Container created
+25m         Normal    Started                  pod/ha-3                                       Container started
+25m         Normal    Pulling                  pod/ha-3                                       Pulling image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.15.1"
+25m         Normal    Pulled                   pod/ha-3                                       Successfully pulled image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.15.1" in 12.914s (12.914s including waiting). Image size: 109428281 bytes.
+25m         Normal    Created                  pod/ha-3                                       Container created
+25m         Normal    Started                  pod/ha-3                                       Container started
+25m         Normal    Pulled                   pod/ha-3                                       Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+25m         Normal    Created                  pod/ha-3                                       Container created
+25m         Normal    Started                  pod/ha-3                                       Container started
+25m         Warning   Unhealthy                pod/ha-3                                       Readiness probe failed: HTTP probe failed with statuscode: 500
+25m         Normal    Killing                  pod/ha-1                                       Stopping container plugin-barman-cloud
+25m         Normal    Killing                  pod/ha-1                                       Stopping container postgres
+22m         Warning   Unhealthy                pod/ha-1                                       Readiness probe failed: HTTP probe failed with statuscode: 500
+22m         Normal    NoPods                   poddisruptionbudget/ha-primary                 No matching pods found
+22m         Normal    Scheduled                pod/ha-1                                       Successfully assigned ha/ha-1 to ip-10-43-13-205.ap-southeast-2.compute.internal
+22m         Normal    Pulled                   pod/ha-1                                       Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Started                  pod/ha-1                                       Container started
+22m         Normal    Created                  pod/ha-1                                       Container created
+22m         Normal    Pulling                  pod/ha-1                                       Pulling image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.15.1"
+22m         Normal    Created                  pod/ha-1                                       Container created
+22m         Normal    Started                  pod/ha-1                                       Container started
+22m         Normal    Pulled                   pod/ha-1                                       Successfully pulled image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.15.1" in 7.948s (7.948s including waiting). Image size: 109428281 bytes.
+15m         Normal    Starting                 backup/h7-plugin-sidecar-change-1-1796106655   Starting backup for cluster ha
+15m         Normal    Starting                 backup/h7-plugin-sidecar-change-1-1796106655   Backup started
+14m         Normal    Completed                backup/h7-plugin-sidecar-change-1-1796106655   Backup completed
+14m         Normal    Killing                  pod/ha-2                                       Stopping container postgres
+14m         Normal    Killing                  pod/ha-2                                       Stopping container plugin-barman-cloud
+14m         Normal    UpgradingInstance        cluster/ha                                     Upgrading instance ha-2
+14m         Normal    Scheduled                pod/ha-2                                       Successfully assigned ha/ha-2 to ip-10-43-29-112.ap-southeast-2.compute.internal
+14m         Normal    SuccessfulAttachVolume   pod/ha-2                                       AttachVolume.Attach succeeded for volume "pvc-1d16aa3c-0d80-47b6-a7d0-33bc886c5b49"
+14m         Normal    Pulled                   pod/ha-2                                       Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+14m         Normal    Created                  pod/ha-2                                       Container created
+14m         Normal    Started                  pod/ha-2                                       Container started
+14m         Normal    Started                  pod/ha-2                                       Container started
+14m         Normal    Pulled                   pod/ha-2                                       Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+14m         Normal    Created                  pod/ha-2                                       Container created
+14m         Normal    Created                  pod/ha-2                                       Container created
+14m         Normal    Pulled                   pod/ha-2                                       Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+14m         Normal    Started                  pod/ha-2                                       Container started
+13m         Normal    Killing                  pod/ha-3                                       Stopping container postgres
+13m         Normal    Killing                  pod/ha-3                                       Stopping container plugin-barman-cloud
+13m         Normal    UpgradingInstance        cluster/ha                                     Upgrading instance ha-3
+13m         Normal    Scheduled                pod/ha-3                                       Successfully assigned ha/ha-3 to ip-10-43-32-235.ap-southeast-2.compute.internal
+13m         Normal    Created                  pod/ha-3                                       Container created
+13m         Normal    Pulled                   pod/ha-3                                       Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+13m         Normal    Started                  pod/ha-3                                       Container started
+13m         Normal    Started                  pod/ha-3                                       Container started
+13m         Normal    Pulled                   pod/ha-3                                       Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+13m         Normal    Created                  pod/ha-3                                       Container created
+13m         Normal    Started                  pod/ha-3                                       Container started
+13m         Normal    Created                  pod/ha-3                                       Container created
+13m         Normal    Pulled                   pod/ha-3                                       Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+13m         Normal    Switchover               cluster/ha                                     Initiating switchover to ha-3 to upgrade ha-1
+13m         Warning   Unhealthy                pod/ha-1                                       Readiness probe failed: HTTP probe failed with statuscode: 500
+13m         Normal    Started                  pod/ha-1                                       Container started
+13m         Normal    Created                  pod/ha-1                                       Container created
+13m         Normal    Pulled                   pod/ha-1                                       Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+13m         Warning   Unhealthy                pod/ha-1                                       Startup probe failed: HTTP probe failed with statuscode: 500
+13m         Normal    UpgradingInstance        cluster/ha                                     Upgrading instance ha-1
+13m         Normal    Killing                  pod/ha-1                                       Stopping container plugin-barman-cloud
+13m         Normal    Killing                  pod/ha-1                                       Stopping container postgres
+13m         Normal    Scheduled                pod/ha-1                                       Successfully assigned ha/ha-1 to ip-10-43-13-205.ap-southeast-2.compute.internal
+13m         Normal    Created                  pod/ha-1                                       Container created
+13m         Normal    Created                  pod/ha-1                                       Container created
+13m         Normal    Pulled                   pod/ha-1                                       Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+13m         Normal    Started                  pod/ha-1                                       Container started
+13m         Normal    Pulled                   pod/ha-1                                       Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+13m         Normal    Started                  pod/ha-1                                       Container started
+13m         Normal    Started                  pod/ha-1                                       Container started
+13m         Normal    Pulled                   pod/ha-1                                       Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+13m         Normal    Created                  pod/ha-1                                       Container created

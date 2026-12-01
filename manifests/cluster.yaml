@@ -1,0 +1,19 @@
+# One Postgres instance on a small gp3 volume, so it fills in minutes.
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: pg
+  namespace: drill
+spec:
+  instances: 1
+  storage:
+    storageClass: gp3-expand
+    size: 2Gi
+  postgresql:
+    parameters:
+      max_wal_size: 256MB
+      min_wal_size: 80MB
+  bootstrap:
+    initdb:
+      database: app
+      owner: app

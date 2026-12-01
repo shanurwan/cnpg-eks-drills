@@ -1,0 +1,15 @@
+# epoch | ebs size state attachment | ebs modification (state progress target)
+1796108563 | 10 in-use attached | none
+1796108585 | 10 in-use attached | none
+1796108606 | 10 in-use attached | none
+1796108627 | 10 in-use attached | none
+1796108647 | 10 in-use attached | none
+1796108667 | 10 in-use attached | none
+1796108688 | 10 in-use attached | none
+1796108708 | 10 in-use attached | none
+1796108727 | 10 in-use attached | none
+1796108751 | 10 in-use attached | none
+1796108772 | 10 in-use attached | none
+1796108791 | 10 available None | none
+1796108812 | 10 available None | none
+1796108833 | 10 available None | none

@@ -1,0 +1,44 @@
+# kube-prometheus-stack for the drills: Prometheus, Alertmanager, kube-state-metrics and the kubelet
+# metrics (volume stats). No Grafana, no node exporter. Rules are evaluated every 15 s so alert
+# timings are measured at that resolution. Every PodMonitor and PrometheusRule in the cluster is
+# picked up, not only the chart's own.
+grafana:
+  enabled: false
+nodeExporter:
+  enabled: false
+kubeControllerManager:
+  enabled: false
+kubeEtcd:
+  enabled: false
+kubeScheduler:
+  enabled: false
+kubeProxy:
+  enabled: false
+defaultRules:
+  create: true
+  rules:
+    etcd: false
+    kubeApiserverAvailability: false
+    kubeApiserverSlos: false
+    kubeSchedulerAlerting: false
+    kubeSchedulerRecording: false
+    kubeControllerManager: false
+    kubeProxy: false
+    node: false
+    nodeExporterAlerting: false
+    nodeExporterRecording: false
+prometheus:
+  prometheusSpec:
+    evaluationInterval: 15s
+    scrapeInterval: 15s
+    retention: 3d
+    podMonitorSelectorNilUsesHelmValues: false
+    serviceMonitorSelectorNilUsesHelmValues: false
+    ruleSelectorNilUsesHelmValues: false
+    resources:
+      requests: {cpu: 200m, memory: 1Gi}
+      limits: {memory: 2Gi}
+alertmanager:
+  alertmanagerSpec:
+    resources:
+      requests: {cpu: 10m, memory: 64Mi}

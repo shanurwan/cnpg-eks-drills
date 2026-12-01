@@ -1,0 +1,22 @@
+Events:
+  Type     Reason                  Age                From                     Message
+  ----     ------                  ----               ----                     -------
+  Normal   Scheduled               5m21s              default-scheduler        Successfully assigned drill/pg-new1-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+  Warning  FailedAttachVolume      5m21s              attachdetach-controller  Waiting for detach for volume "pvc-d7420567-6c30-4859-884b-ea5523902b16" Volume is already exclusively attached to one node, waiting on detach before it can be attached to another node
+  Normal   SuccessfulAttachVolume  5m                 attachdetach-controller  AttachVolume.Attach succeeded for volume "pvc-d7420567-6c30-4859-884b-ea5523902b16"
+  Normal   Pulling                 4m59s              kubelet                  Pulling image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2"
+  Normal   Pulled                  4m54s              kubelet                  Successfully pulled image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" in 5.694s (5.694s including waiting). Image size: 39127520 bytes.
+  Normal   Created                 4m54s              kubelet                  Container created
+  Normal   Started                 4m54s              kubelet                  Container started
+  Normal   Pulling                 4m53s              kubelet                  Pulling image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie"
+  Normal   Pulled                  4m37s              kubelet                  Successfully pulled image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" in 15.839s (15.839s including waiting). Image size: 274382578 bytes.
+  Normal   Created                 4m37s              kubelet                  Container created
+  Normal   Started                 4m37s              kubelet                  Container started
+  Warning  FailedMount             34s (x5 over 41s)  kubelet                  MountVolume.MountDevice failed for volume "pvc-d7420567-6c30-4859-884b-ea5523902b16" : kubernetes.io/csi: attacher.MountDevice failed to create newCsiDriverClient: driver name ebs.csi.aws.com not found in the list of registered CSI drivers
+  Normal   SandboxChanged          25s                kubelet                  Pod sandbox changed, it will be killed and re-created.
+  Normal   Pulled                  25s                kubelet                  Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+  Normal   Created                 25s                kubelet                  Container created
+  Normal   Started                 25s                kubelet                  Container started
+  Normal   Pulled                  23s                kubelet                  Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+  Normal   Created                 23s                kubelet                  Container created
+  Normal   Started                 23s                kubelet                  Container started

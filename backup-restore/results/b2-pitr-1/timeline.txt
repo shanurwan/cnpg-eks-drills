@@ -1,0 +1,9 @@
+2026-12-01T09:48:44.567Z writer started in ackcheck: 8 workers, 50/s total, 4m 
+2026-12-01T09:51:05.822Z mistake at T=2026-12-01T09:50:52.189087Z: deleted DELETE 53648 rows of this run (DELETE 2832 left)
+2026-12-01T09:54:54.474Z restored to T in 85 s
+2026-12-01T09:55:07.140Z acknowledged before T-1s: 50410, missing from the restore: 0
+2026-12-01T09:55:07.271Z rows committed after T+1s present in the restore: 0
+2026-12-01T09:55:07.392Z acknowledged within 1 s of T (not judged): 798, of which present: 406
+2026-12-01T09:55:07.538Z validation: PASS
+2026-12-01T09:55:25.527Z collected
+2026-12-01T09:55:25.637Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/backup-restore/results/b2-pitr-1

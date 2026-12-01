@@ -1,0 +1,578 @@
+apiVersion: v1
+items:
+- apiVersion: postgresql.cnpg.io/v1
+  kind: Cluster
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"postgresql.cnpg.io/v1","kind":"Cluster","metadata":{"annotations":{},"name":"pg-enc","namespace":"drill"},"spec":{"bootstrap":{"recovery":{"volumeSnapshots":{"storage":{"apiGroup":"snapshot.storage.k8s.io","kind":"VolumeSnapshot","name":"snap-e2"}}}},"instances":1,"storage":{"size":"10Gi","storageClass":"gp3-kms"}}}
+    creationTimestamp: "2026-12-01T08:18:36Z"
+    generation: 1
+    name: pg-enc
+    namespace: drill
+    resourceVersion: "165339"
+    uid: 85268fbe-d7ae-45c0-8bc0-6490f5165427
+  spec:
+    affinity:
+      podAntiAffinityType: preferred
+    bootstrap:
+      recovery:
+        database: app
+        owner: app
+        volumeSnapshots:
+          storage:
+            apiGroup: snapshot.storage.k8s.io
+            kind: VolumeSnapshot
+            name: snap-e2
+    enablePDB: true
+    enableSuperuserAccess: false
+    failoverDelay: 0
+    imageName: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+    instances: 1
+    logLevel: info
+    maxSyncReplicas: 0
+    minSyncReplicas: 0
+    monitoring:
+      customQueriesConfigMap:
+      - key: queries
+        name: cnpg-default-monitoring
+      disableDefaultQueries: false
+      enablePodMonitor: false
+    postgresGID: 26
+    postgresUID: 26
+    postgresql:
+      parameters:
+        archive_mode: "on"
+        archive_timeout: 5min
+        dynamic_shared_memory_type: posix
+        full_page_writes: "on"
+        log_destination: csvlog
+        log_directory: /controller/log
+        log_filename: postgres
+        log_rotation_age: "0"
+        log_rotation_size: "0"
+        log_truncate_on_rotation: "false"
+        logging_collector: "on"
+        max_parallel_workers: "32"
+        max_replication_slots: "32"
+        max_worker_processes: "32"
+        shared_memory_type: mmap
+        shared_preload_libraries: ""
+        ssl_max_protocol_version: TLSv1.3
+        ssl_min_protocol_version: TLSv1.3
+        wal_keep_size: 512MB
+        wal_level: logical
+        wal_log_hints: "on"
+        wal_receiver_timeout: 5s
+        wal_sender_timeout: 5s
+      syncReplicaElectionConstraint:
+        enabled: false
+    primaryUpdateMethod: restart
+    primaryUpdateStrategy: unsupervised
+    probes:
+      liveness:
+        isolationCheck:
+          connectionTimeout: 1000
+          enabled: true
+          requestTimeout: 1000
+    replicationSlots:
+      highAvailability:
+        enabled: true
+        slotPrefix: _cnpg_
+      synchronizeReplicas:
+        enabled: true
+      updateInterval: 30
+    resources: {}
+    smartShutdownTimeout: 180
+    startDelay: 3600
+    stopDelay: 1800
+    storage:
+      resizeInUseVolumes: true
+      size: 10Gi
+      storageClass: gp3-kms
+    switchoverDelay: 3600
+  status:
+    availableArchitectures:
+    - goArch: amd64
+      hash: a6dfa13db51ac4fe2cbab24dd170add4be10fcab472e3fc0eb24ed8684365733
+    - goArch: arm64
+      hash: 2d4f91dee3c2b9ee303969f2876b8c56f5690f436ffb68cf4e794c04530fdf26
+    certificates:
+      clientCASecret: pg-enc-ca
+      expirations:
+        pg-enc-ca: 2027-03-01 08:13:36 +0000 UTC
+        pg-enc-replication: 2027-03-01 08:13:36 +0000 UTC
+        pg-enc-server: 2027-03-01 08:13:36 +0000 UTC
+      replicationTLSSecret: pg-enc-replication
+      serverAltDNSNames:
+      - pg-enc-rw
+      - pg-enc-rw.drill
+      - pg-enc-rw.drill.svc
+      - pg-enc-rw.drill.svc.cluster.local
+      - pg-enc-r
+      - pg-enc-r.drill
+      - pg-enc-r.drill.svc
+      - pg-enc-r.drill.svc.cluster.local
+      - pg-enc-ro
+      - pg-enc-ro.drill
+      - pg-enc-ro.drill.svc
+      - pg-enc-ro.drill.svc.cluster.local
+      serverCASecret: pg-enc-ca
+      serverTLSSecret: pg-enc-server
+    cloudNativePGCommitHash: 30cca36d3
+    cloudNativePGOperatorHash: a6dfa13db51ac4fe2cbab24dd170add4be10fcab472e3fc0eb24ed8684365733
+    conditions:
+    - lastTransitionTime: "2026-12-01T08:18:37Z"
+      message: Cluster has been bootstrapped
+      reason: BootstrapCompleted
+      status: "True"
+      type: Initialized
+    - lastTransitionTime: "2026-12-01T10:16:36Z"
+      message: A single, unique system ID was found across reporting instances.
+      reason: Unique
+      status: "True"
+      type: ConsistentSystemID
+    - lastTransitionTime: "2026-12-01T10:16:44Z"
+      message: Cluster is Ready
+      reason: ClusterIsReady
+      status: "True"
+      type: Ready
+    - lastTransitionTime: "2026-12-01T08:23:56Z"
+      message: Continuous archiving is working
+      reason: ContinuousArchivingSuccess
+      status: "True"
+      type: ContinuousArchiving
+    configMapResourceVersion:
+      metrics:
+        cnpg-default-monitoring: "2501"
+    currentPrimary: pg-enc-1
+    currentPrimaryTimestamp: "2026-12-01T08:18:54.957324Z"
+    healthyPVC:
+    - pg-enc-1
+    image: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+    instanceNames:
+    - pg-enc-1
+    instances: 1
+    instancesReportedState:
+      pg-enc-1:
+        ip: 10.43.0.209
+        isPrimary: true
+        timeLineID: 1
+    instancesStatus:
+      healthy:
+      - pg-enc-1
+    managedRolesStatus: {}
+    operatorCertificateFingerprint: 22544a3d7f43842d0dfac8a713c2619f0577fae3eb27eb3638870a282af279b2
+    pgDataImageInfo:
+      image: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+      majorVersion: 18
+    phase: Cluster in healthy state
+    poolerIntegrations:
+      pgBouncerIntegration: {}
+    pvcCount: 1
+    readService: pg-enc-r
+    readyInstances: 1
+    secretsResourceVersion:
+      applicationSecretVersion: "108818"
+      clientCaSecretVersion: "108815"
+      replicationSecretVersion: "108817"
+      serverCaSecretVersion: "108815"
+      serverSecretVersion: "108816"
+    selector: cnpg.io/cluster=pg-enc,cnpg.io/podRole=instance
+    switchReplicaClusterStatus: {}
+    systemID: "7714178586411098132"
+    targetPrimary: pg-enc-1
+    targetPrimaryTimestamp: "2026-12-01T08:18:37.266999Z"
+    timelineID: 1
+    topology:
+      instances:
+        pg-enc-1: {}
+      nodesUsed: 1
+      successfullyExtracted: true
+    writeService: pg-enc-rw
+- apiVersion: postgresql.cnpg.io/v1
+  kind: Cluster
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"postgresql.cnpg.io/v1","kind":"Cluster","metadata":{"annotations":{},"name":"pg-new1","namespace":"drill"},"spec":{"bootstrap":{"recovery":{"volumeSnapshots":{"storage":{"apiGroup":"snapshot.storage.k8s.io","kind":"VolumeSnapshot","name":"snap-lock1"}}}},"instances":1,"storage":{"size":"10Gi","storageClass":"gp3-expand"}}}
+    creationTimestamp: "2026-12-01T05:11:20Z"
+    generation: 5
+    name: pg-new1
+    namespace: drill
+    resourceVersion: "165365"
+    uid: 023d7523-a05d-4558-ae34-caa3bd8bde01
+  spec:
+    affinity:
+      podAntiAffinityType: preferred
+    bootstrap:
+      recovery:
+        database: app
+        owner: app
+        volumeSnapshots:
+          storage:
+            apiGroup: snapshot.storage.k8s.io
+            kind: VolumeSnapshot
+            name: snap-lock1
+    enablePDB: true
+    enableSuperuserAccess: false
+    failoverDelay: 0
+    imageName: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+    instances: 1
+    logLevel: info
+    maxSyncReplicas: 0
+    minSyncReplicas: 0
+    monitoring:
+      customQueriesConfigMap:
+      - key: queries
+        name: cnpg-default-monitoring
+      disableDefaultQueries: false
+      enablePodMonitor: false
+    nodeMaintenanceWindow:
+      inProgress: false
+      reusePVC: true
+    postgresGID: 26
+    postgresUID: 26
+    postgresql:
+      parameters:
+        archive_mode: "on"
+        archive_timeout: 5min
+        dynamic_shared_memory_type: posix
+        full_page_writes: "on"
+        log_destination: csvlog
+        log_directory: /controller/log
+        log_filename: postgres
+        log_rotation_age: "0"
+        log_rotation_size: "0"
+        log_truncate_on_rotation: "false"
+        logging_collector: "on"
+        max_parallel_workers: "32"
+        max_replication_slots: "32"
+        max_worker_processes: "32"
+        shared_memory_type: mmap
+        shared_preload_libraries: ""
+        ssl_max_protocol_version: TLSv1.3
+        ssl_min_protocol_version: TLSv1.3
+        wal_keep_size: 512MB
+        wal_level: logical
+        wal_log_hints: "on"
+        wal_receiver_timeout: 5s
+        wal_sender_timeout: 5s
+      syncReplicaElectionConstraint:
+        enabled: false
+    primaryUpdateMethod: restart
+    primaryUpdateStrategy: unsupervised
+    probes:
+      liveness:
+        isolationCheck:
+          connectionTimeout: 1000
+          enabled: true
+          requestTimeout: 1000
+    replicationSlots:
+      highAvailability:
+        enabled: true
+        slotPrefix: _cnpg_
+      synchronizeReplicas:
+        enabled: true
+      updateInterval: 30
+    resources: {}
+    smartShutdownTimeout: 180
+    startDelay: 3600
+    stopDelay: 1800
+    storage:
+      resizeInUseVolumes: true
+      size: 10Gi
+      storageClass: gp3-expand
+    switchoverDelay: 3600
+  status:
+    availableArchitectures:
+    - goArch: amd64
+      hash: a6dfa13db51ac4fe2cbab24dd170add4be10fcab472e3fc0eb24ed8684365733
+    - goArch: arm64
+      hash: 2d4f91dee3c2b9ee303969f2876b8c56f5690f436ffb68cf4e794c04530fdf26
+    certificates:
+      clientCASecret: pg-new1-ca
+      expirations:
+        pg-new1-ca: 2027-03-01 05:06:20 +0000 UTC
+        pg-new1-replication: 2027-03-01 05:06:20 +0000 UTC
+        pg-new1-server: 2027-03-01 05:06:20 +0000 UTC
+      replicationTLSSecret: pg-new1-replication
+      serverAltDNSNames:
+      - pg-new1-rw
+      - pg-new1-rw.drill
+      - pg-new1-rw.drill.svc
+      - pg-new1-rw.drill.svc.cluster.local
+      - pg-new1-r
+      - pg-new1-r.drill
+      - pg-new1-r.drill.svc
+      - pg-new1-r.drill.svc.cluster.local
+      - pg-new1-ro
+      - pg-new1-ro.drill
+      - pg-new1-ro.drill.svc
+      - pg-new1-ro.drill.svc.cluster.local
+      serverCASecret: pg-new1-ca
+      serverTLSSecret: pg-new1-server
+    cloudNativePGCommitHash: 30cca36d3
+    cloudNativePGOperatorHash: a6dfa13db51ac4fe2cbab24dd170add4be10fcab472e3fc0eb24ed8684365733
+    conditions:
+    - lastTransitionTime: "2026-12-01T05:11:21Z"
+      message: Cluster has been bootstrapped
+      reason: BootstrapCompleted
+      status: "True"
+      type: Initialized
+    - lastTransitionTime: "2026-12-01T10:16:37Z"
+      message: A single, unique system ID was found across reporting instances.
+      reason: Unique
+      status: "True"
+      type: ConsistentSystemID
+    - lastTransitionTime: "2026-12-01T10:16:46Z"
+      message: Cluster is Ready
+      reason: ClusterIsReady
+      status: "True"
+      type: Ready
+    - lastTransitionTime: "2026-12-01T05:15:01Z"
+      message: Continuous archiving is working
+      reason: ContinuousArchivingSuccess
+      status: "True"
+      type: ContinuousArchiving
+    configMapResourceVersion:
+      metrics:
+        cnpg-default-monitoring: "2501"
+    currentPrimary: pg-new1-1
+    currentPrimaryTimestamp: "2026-12-01T05:11:41.874728Z"
+    healthyPVC:
+    - pg-new1-1
+    image: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+    instanceNames:
+    - pg-new1-1
+    instances: 1
+    instancesReportedState:
+      pg-new1-1:
+        ip: 10.43.3.204
+        isPrimary: true
+        timeLineID: 1
+    instancesStatus:
+      healthy:
+      - pg-new1-1
+    managedRolesStatus: {}
+    operatorCertificateFingerprint: 22544a3d7f43842d0dfac8a713c2619f0577fae3eb27eb3638870a282af279b2
+    pgDataImageInfo:
+      image: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+      majorVersion: 18
+    phase: Cluster in healthy state
+    poolerIntegrations:
+      pgBouncerIntegration: {}
+    pvcCount: 1
+    readService: pg-new1-r
+    readyInstances: 1
+    secretsResourceVersion:
+      applicationSecretVersion: "27588"
+      clientCaSecretVersion: "27585"
+      replicationSecretVersion: "27587"
+      serverCaSecretVersion: "27585"
+      serverSecretVersion: "27586"
+    selector: cnpg.io/cluster=pg-new1,cnpg.io/podRole=instance
+    switchReplicaClusterStatus: {}
+    systemID: "7714178586411098132"
+    targetPrimary: pg-new1-1
+    targetPrimaryTimestamp: "2026-12-01T05:11:21.671810Z"
+    timelineID: 1
+    topology:
+      instances:
+        pg-new1-1: {}
+      nodesUsed: 1
+      successfullyExtracted: true
+    writeService: pg-new1-rw
+- apiVersion: postgresql.cnpg.io/v1
+  kind: Cluster
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"postgresql.cnpg.io/v1","kind":"Cluster","metadata":{"annotations":{},"name":"pg11","namespace":"drill"},"spec":{"bootstrap":{"initdb":{"database":"app","owner":"app"}},"instances":1,"postgresql":{"parameters":{"max_wal_size":"256MB","min_wal_size":"80MB"}},"storage":{"size":"2Gi","storageClass":"gp3-expand"}}}
+    creationTimestamp: "2026-12-01T09:09:33Z"
+    generation: 2
+    name: pg11
+    namespace: drill
+    resourceVersion: "142158"
+    uid: 8108189f-7e05-4700-bbcf-1f626349a6d8
+  spec:
+    affinity:
+      podAntiAffinityType: preferred
+    bootstrap:
+      initdb:
+        database: app
+        encoding: UTF8
+        localeCType: C
+        localeCollate: C
+        owner: app
+    enablePDB: true
+    enableSuperuserAccess: false
+    failoverDelay: 0
+    imageName: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+    instances: 1
+    logLevel: info
+    maxSyncReplicas: 0
+    minSyncReplicas: 0
+    monitoring:
+      customQueriesConfigMap:
+      - key: queries
+        name: cnpg-default-monitoring
+      disableDefaultQueries: false
+      enablePodMonitor: false
+    postgresGID: 26
+    postgresUID: 26
+    postgresql:
+      parameters:
+        archive_mode: "on"
+        archive_timeout: 5min
+        dynamic_shared_memory_type: posix
+        full_page_writes: "on"
+        log_destination: csvlog
+        log_directory: /controller/log
+        log_filename: postgres
+        log_rotation_age: "0"
+        log_rotation_size: "0"
+        log_truncate_on_rotation: "false"
+        logging_collector: "on"
+        max_parallel_workers: "32"
+        max_replication_slots: "32"
+        max_wal_size: 256MB
+        max_worker_processes: "32"
+        min_wal_size: 80MB
+        shared_memory_type: mmap
+        shared_preload_libraries: ""
+        ssl_max_protocol_version: TLSv1.3
+        ssl_min_protocol_version: TLSv1.3
+        wal_keep_size: 512MB
+        wal_level: logical
+        wal_log_hints: "on"
+        wal_receiver_timeout: 5s
+        wal_sender_timeout: 5s
+      syncReplicaElectionConstraint:
+        enabled: false
+    primaryUpdateMethod: restart
+    primaryUpdateStrategy: unsupervised
+    probes:
+      liveness:
+        isolationCheck:
+          connectionTimeout: 1000
+          enabled: true
+          requestTimeout: 1000
+    replicationSlots:
+      highAvailability:
+        enabled: true
+        slotPrefix: _cnpg_
+      synchronizeReplicas:
+        enabled: true
+      updateInterval: 30
+    resources: {}
+    smartShutdownTimeout: 180
+    startDelay: 3600
+    stopDelay: 1800
+    storage:
+      resizeInUseVolumes: true
+      size: 3Gi
+      storageClass: gp3-expand
+    switchoverDelay: 3600
+  status:
+    availableArchitectures:
+    - goArch: amd64
+      hash: a6dfa13db51ac4fe2cbab24dd170add4be10fcab472e3fc0eb24ed8684365733
+    - goArch: arm64
+      hash: 2d4f91dee3c2b9ee303969f2876b8c56f5690f436ffb68cf4e794c04530fdf26
+    certificates:
+      clientCASecret: pg11-ca
+      expirations:
+        pg11-ca: 2027-03-01 09:04:33 +0000 UTC
+        pg11-replication: 2027-03-01 09:04:33 +0000 UTC
+        pg11-server: 2027-03-01 09:04:33 +0000 UTC
+      replicationTLSSecret: pg11-replication
+      serverAltDNSNames:
+      - pg11-rw
+      - pg11-rw.drill
+      - pg11-rw.drill.svc
+      - pg11-rw.drill.svc.cluster.local
+      - pg11-r
+      - pg11-r.drill
+      - pg11-r.drill.svc
+      - pg11-r.drill.svc.cluster.local
+      - pg11-ro
+      - pg11-ro.drill
+      - pg11-ro.drill.svc
+      - pg11-ro.drill.svc.cluster.local
+      serverCASecret: pg11-ca
+      serverTLSSecret: pg11-server
+    cloudNativePGCommitHash: 30cca36d3
+    cloudNativePGOperatorHash: a6dfa13db51ac4fe2cbab24dd170add4be10fcab472e3fc0eb24ed8684365733
+    conditions:
+    - lastTransitionTime: "2026-12-01T09:09:34Z"
+      message: Cluster has been bootstrapped
+      reason: BootstrapCompleted
+      status: "True"
+      type: Initialized
+    - lastTransitionTime: "2026-12-01T09:15:31Z"
+      message: A single, unique system ID was found across reporting instances.
+      reason: Unique
+      status: "True"
+      type: ConsistentSystemID
+    - lastTransitionTime: "2026-12-01T09:15:33Z"
+      message: Cluster is Ready
+      reason: ClusterIsReady
+      status: "True"
+      type: Ready
+    - lastTransitionTime: "2026-12-01T09:09:55Z"
+      message: Continuous archiving is working
+      reason: ContinuousArchivingSuccess
+      status: "True"
+      type: ContinuousArchiving
+    configMapResourceVersion:
+      metrics:
+        cnpg-default-monitoring: "2501"
+    currentPrimary: pg11-1
+    currentPrimaryTimestamp: "2026-12-01T09:09:55.119567Z"
+    healthyPVC:
+    - pg11-1
+    image: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+    instanceNames:
+    - pg11-1
+    instances: 1
+    instancesReportedState:
+      pg11-1:
+        ip: 10.43.8.236
+        isPrimary: true
+        timeLineID: 1
+    instancesStatus:
+      healthy:
+      - pg11-1
+    managedRolesStatus: {}
+    operatorCertificateFingerprint: 22544a3d7f43842d0dfac8a713c2619f0577fae3eb27eb3638870a282af279b2
+    pgDataImageInfo:
+      image: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie
+      majorVersion: 18
+    phase: Cluster in healthy state
+    poolerIntegrations:
+      pgBouncerIntegration: {}
+    pvcCount: 1
+    readService: pg11-r
+    readyInstances: 1
+    secretsResourceVersion:
+      applicationSecretVersion: "131185"
+      clientCaSecretVersion: "131182"
+      replicationSecretVersion: "131184"
+      serverCaSecretVersion: "131182"
+      serverSecretVersion: "131183"
+    selector: cnpg.io/cluster=pg11,cnpg.io/podRole=instance
+    switchReplicaClusterStatus: {}
+    systemID: "7714260268219777045"
+    targetPrimary: pg11-1
+    targetPrimaryTimestamp: "2026-12-01T09:09:34.268668Z"
+    timelineID: 1
+    topology:
+      instances:
+        pg11-1: {}
+      nodesUsed: 1
+      successfullyExtracted: true
+    writeService: pg11-rw
+kind: List
+metadata:
+  resourceVersion: ""

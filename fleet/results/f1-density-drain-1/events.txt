@@ -1,0 +1,952 @@
+LAST SEEN   TYPE      REASON                        OBJECT                            MESSAGE
+22m         Normal    CreatingRole                  cluster/t01                       Creating Cluster Role
+22m         Normal    NoPods                        poddisruptionbudget/t01-primary   No matching pods found
+22m         Normal    CreatingPodDisruptionBudget   cluster/t01                       Creating PodDisruptionBudget t01-primary
+22m         Normal    CreatingServiceAccount        cluster/t01                       Creating ServiceAccount
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t01-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    CreatingPodDisruptionBudget   cluster/t02                       Creating PodDisruptionBudget t02-primary
+22m         Normal    CreatingInstance              cluster/t01                       Primary instance (initdb)
+22m         Normal    SuccessfulCreate              job/t01-1-initdb                  Created pod: t01-1-initdb-g578w
+22m         Normal    NoPods                        poddisruptionbudget/t02-primary   No matching pods found
+22m         Normal    CreatingRole                  cluster/t02                       Creating Cluster Role
+22m         Normal    Provisioning                  persistentvolumeclaim/t01-1       External provisioner is provisioning volume for claim "fleet/t01-1"
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t01-1       waiting for first consumer to be created before binding
+22m         Normal    CreatingServiceAccount        cluster/t02                       Creating ServiceAccount
+22m         Normal    Provisioning                  persistentvolumeclaim/t03-1       External provisioner is provisioning volume for claim "fleet/t03-1"
+22m         Normal    CreatingInstance              cluster/t02                       Primary instance (initdb)
+22m         Normal    Provisioning                  persistentvolumeclaim/t02-1       External provisioner is provisioning volume for claim "fleet/t02-1"
+22m         Normal    SuccessfulCreate              job/t02-1-initdb                  Created pod: t02-1-initdb-86hw5
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t02-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    CreatingPodDisruptionBudget   cluster/t03                       Creating PodDisruptionBudget t03-primary
+22m         Normal    NoPods                        poddisruptionbudget/t03-primary   No matching pods found
+22m         Normal    CreatingServiceAccount        cluster/t03                       Creating ServiceAccount
+22m         Normal    CreatingRole                  cluster/t03                       Creating Cluster Role
+22m         Normal    CreatingInstance              cluster/t03                       Primary instance (initdb)
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t03-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t02-1       waiting for first consumer to be created before binding
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t03-1       waiting for first consumer to be created before binding
+22m         Normal    SuccessfulCreate              job/t03-1-initdb                  Created pod: t03-1-initdb-trhzl
+22m         Normal    Provisioning                  persistentvolumeclaim/t04-1       External provisioner is provisioning volume for claim "fleet/t04-1"
+22m         Normal    CreatingPodDisruptionBudget   cluster/t05                       Creating PodDisruptionBudget t05-primary
+22m         Normal    CreatingServiceAccount        cluster/t05                       Creating ServiceAccount
+22m         Normal    CreatingRole                  cluster/t05                       Creating Cluster Role
+22m         Normal    CreatingPodDisruptionBudget   cluster/t04                       Creating PodDisruptionBudget t04-primary
+22m         Normal    NoPods                        poddisruptionbudget/t04-primary   No matching pods found
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t01-1       Successfully provisioned volume pvc-cd38cc37-fbf4-47a4-9866-f9a57401bab4
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t04-1       waiting for first consumer to be created before binding
+22m         Normal    SuccessfulCreate              job/t04-1-initdb                  Created pod: t04-1-initdb-bpn6s
+22m         Normal    CreatingServiceAccount        cluster/t04                       Creating ServiceAccount
+22m         Normal    CreatingRole                  cluster/t04                       Creating Cluster Role
+22m         Normal    CreatingInstance              cluster/t04                       Primary instance (initdb)
+22m         Normal    NoPods                        poddisruptionbudget/t05-primary   No matching pods found
+22m         Normal    SuccessfulCreate              job/t05-1-initdb                  Created pod: t05-1-initdb-x6nbc
+22m         Normal    Scheduled                     pod/t01-1-initdb-g578w            Successfully assigned fleet/t01-1-initdb-g578w to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    NoPods                        poddisruptionbudget/t06-primary   No matching pods found
+22m         Normal    CreatingPodDisruptionBudget   cluster/t06                       Creating PodDisruptionBudget t06-primary
+22m         Normal    CreatingServiceAccount        cluster/t06                       Creating ServiceAccount
+22m         Normal    CreatingRole                  cluster/t06                       Creating Cluster Role
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t05-1       waiting for first consumer to be created before binding
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t02-1       Successfully provisioned volume pvc-5c686176-5fc3-46d1-802e-4a54b6153278
+22m         Normal    Provisioning                  persistentvolumeclaim/t05-1       External provisioner is provisioning volume for claim "fleet/t05-1"
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t03-1       Successfully provisioned volume pvc-7dd1733b-fada-4e8c-9e69-fddb81067400
+22m         Normal    CreatingInstance              cluster/t05                       Primary instance (initdb)
+22m         Normal    CreatingServiceAccount        cluster/t07                       Creating ServiceAccount
+22m         Normal    CreatingRole                  cluster/t07                       Creating Cluster Role
+22m         Normal    Scheduled                     pod/t02-1-initdb-86hw5            Successfully assigned fleet/t02-1-initdb-86hw5 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t04-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t06-1       waiting for first consumer to be created before binding
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t04-1       Successfully provisioned volume pvc-67b9102e-4167-40af-8aa2-39bc9ac1a235
+22m         Normal    Provisioning                  persistentvolumeclaim/t06-1       External provisioner is provisioning volume for claim "fleet/t06-1"
+22m         Normal    CreatingInstance              cluster/t06                       Primary instance (initdb)
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t06-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    CreatingPodDisruptionBudget   cluster/t07                       Creating PodDisruptionBudget t07-primary
+22m         Normal    NoPods                        poddisruptionbudget/t07-primary   No matching pods found
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t05-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    Scheduled                     pod/t03-1-initdb-trhzl            Successfully assigned fleet/t03-1-initdb-trhzl to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    SuccessfulCreate              job/t06-1-initdb                  Created pod: t06-1-initdb-7kzhs
+22m         Normal    Provisioning                  persistentvolumeclaim/t07-1       External provisioner is provisioning volume for claim "fleet/t07-1"
+22m         Normal    SuccessfulCreate              job/t07-1-initdb                  Created pod: t07-1-initdb-mv95n
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t07-1       waiting for first consumer to be created before binding
+22m         Normal    CreatingPodDisruptionBudget   cluster/t08                       Creating PodDisruptionBudget t08-primary
+22m         Normal    CreatingServiceAccount        cluster/t08                       Creating ServiceAccount
+22m         Normal    CreatingRole                  cluster/t08                       Creating Cluster Role
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t05-1       Successfully provisioned volume pvc-d5dab3da-d0df-4b83-b2a8-67df9cae6e28
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t07-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    NoPods                        poddisruptionbudget/t08-primary   No matching pods found
+22m         Normal    CreatingInstance              cluster/t07                       Primary instance (initdb)
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t08-1       waiting for first consumer to be created before binding
+22m         Normal    Scheduled                     pod/t04-1-initdb-bpn6s            Successfully assigned fleet/t04-1-initdb-bpn6s to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    CreatingInstance              cluster/t08                       Primary instance (initdb)
+22m         Normal    Scheduled                     pod/t05-1-initdb-x6nbc            Successfully assigned fleet/t05-1-initdb-x6nbc to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    NoPods                        poddisruptionbudget/t10-primary   No matching pods found
+22m         Normal    Provisioning                  persistentvolumeclaim/t09-1       External provisioner is provisioning volume for claim "fleet/t09-1"
+22m         Normal    SuccessfulCreate              job/t09-1-initdb                  Created pod: t09-1-initdb-js27f
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t08-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    SuccessfulCreate              job/t08-1-initdb                  Created pod: t08-1-initdb-6548w
+22m         Normal    CreatingRole                  cluster/t10                       Creating Cluster Role
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t09-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    NoPods                        poddisruptionbudget/t09-primary   No matching pods found
+22m         Normal    CreatingPodDisruptionBudget   cluster/t09                       Creating PodDisruptionBudget t09-primary
+22m         Normal    CreatingServiceAccount        cluster/t09                       Creating ServiceAccount
+22m         Normal    CreatingRole                  cluster/t09                       Creating Cluster Role
+22m         Normal    CreatingInstance              cluster/t09                       Primary instance (initdb)
+22m         Normal    SuccessfulAttachVolume        pod/t02-1-initdb-86hw5            AttachVolume.Attach succeeded for volume "pvc-5c686176-5fc3-46d1-802e-4a54b6153278"
+22m         Normal    Provisioning                  persistentvolumeclaim/t08-1       External provisioner is provisioning volume for claim "fleet/t08-1"
+22m         Normal    CreatingServiceAccount        cluster/t10                       Creating ServiceAccount
+22m         Normal    CreatingPodDisruptionBudget   cluster/t10                       Creating PodDisruptionBudget t10-primary
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t09-1       waiting for first consumer to be created before binding
+22m         Normal    SuccessfulAttachVolume        pod/t03-1-initdb-trhzl            AttachVolume.Attach succeeded for volume "pvc-7dd1733b-fada-4e8c-9e69-fddb81067400"
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t08-1       Successfully provisioned volume pvc-9f888493-718c-4a19-b42b-a712fe0e2bfa
+22m         Normal    Provisioning                  persistentvolumeclaim/t10-1       External provisioner is provisioning volume for claim "fleet/t10-1"
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t10-1       waiting for first consumer to be created before binding
+22m         Normal    SuccessfulCreate              job/t10-1-initdb                  Created pod: t10-1-initdb-g8sfv
+22m         Normal    Scheduled                     pod/t06-1-initdb-7kzhs            Successfully assigned fleet/t06-1-initdb-7kzhs to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    CreatingInstance              cluster/t10                       Primary instance (initdb)
+22m         Normal    SuccessfulCreate              job/t11-1-initdb                  Created pod: t11-1-initdb-vktzq
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t11-1       waiting for first consumer to be created before binding
+22m         Normal    NoPods                        poddisruptionbudget/t11-primary   No matching pods found
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t10-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    CreatingPodDisruptionBudget   cluster/t11                       Creating PodDisruptionBudget t11-primary
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t07-1       Successfully provisioned volume pvc-2c1c48ab-a961-4481-b62a-f867efa9e1d8
+22m         Normal    CreatingServiceAccount        cluster/t11                       Creating ServiceAccount
+22m         Normal    CreatingRole                  cluster/t11                       Creating Cluster Role
+22m         Normal    SuccessfulAttachVolume        pod/t04-1-initdb-bpn6s            AttachVolume.Attach succeeded for volume "pvc-67b9102e-4167-40af-8aa2-39bc9ac1a235"
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t06-1       Successfully provisioned volume pvc-3e431ca9-8bd1-4b33-9b71-301fdec016b5
+22m         Normal    CreatingInstance              cluster/t11                       Primary instance (initdb)
+22m         Normal    NoPods                        poddisruptionbudget/t12-primary   No matching pods found
+22m         Normal    CreatingPodDisruptionBudget   cluster/t12                       Creating PodDisruptionBudget t12-primary
+22m         Normal    SuccessfulAttachVolume        pod/t01-1-initdb-g578w            AttachVolume.Attach succeeded for volume "pvc-cd38cc37-fbf4-47a4-9866-f9a57401bab4"
+22m         Normal    CreatingRole                  cluster/t12                       Creating Cluster Role
+22m         Normal    CreatingPodDisruptionBudget   cluster/t13                       Creating PodDisruptionBudget t13-primary
+22m         Normal    CreatingServiceAccount        cluster/t13                       Creating ServiceAccount
+22m         Normal    Scheduled                     pod/t07-1-initdb-mv95n            Successfully assigned fleet/t07-1-initdb-mv95n to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    CreatingInstance              cluster/t12                       Primary instance (initdb)
+22m         Normal    CreatingServiceAccount        cluster/t12                       Creating ServiceAccount
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t11-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    Provisioning                  persistentvolumeclaim/t12-1       External provisioner is provisioning volume for claim "fleet/t12-1"
+22m         Normal    Provisioning                  persistentvolumeclaim/t11-1       External provisioner is provisioning volume for claim "fleet/t11-1"
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t12-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    Scheduled                     pod/t08-1-initdb-6548w            Successfully assigned fleet/t08-1-initdb-6548w to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    SuccessfulCreate              job/t12-1-initdb                  Created pod: t12-1-initdb-xpvt7
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t12-1       waiting for first consumer to be created before binding
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t09-1       Successfully provisioned volume pvc-0e670381-7bfb-4083-9f49-cd14f86f0509
+22m         Normal    SuccessfulAttachVolume        pod/t05-1-initdb-x6nbc            AttachVolume.Attach succeeded for volume "pvc-d5dab3da-d0df-4b83-b2a8-67df9cae6e28"
+22m         Normal    CreatingRole                  cluster/t14                       Creating Cluster Role
+22m         Normal    CreatingServiceAccount        cluster/t14                       Creating ServiceAccount
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t10-1       Successfully provisioned volume pvc-1cfd773a-5251-4195-965d-030e659830bb
+22m         Normal    CreatingPodDisruptionBudget   cluster/t14                       Creating PodDisruptionBudget t14-primary
+22m         Normal    Scheduled                     pod/t10-1-initdb-g8sfv            Successfully assigned fleet/t10-1-initdb-g8sfv to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    SuccessfulCreate              job/t13-1-initdb                  Created pod: t13-1-initdb-8j7h4
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t13-1       waiting for first consumer to be created before binding
+22m         Normal    NoPods                        poddisruptionbudget/t14-primary   No matching pods found
+22m         Normal    CreatingInstance              cluster/t13                       Primary instance (initdb)
+22m         Normal    Scheduled                     pod/t09-1-initdb-js27f            Successfully assigned fleet/t09-1-initdb-js27f to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    NoPods                        poddisruptionbudget/t13-primary   No matching pods found
+22m         Normal    CreatingRole                  cluster/t13                       Creating Cluster Role
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t14-1       waiting for first consumer to be created before binding
+22m         Normal    CreatingInstance              cluster/t14                       Primary instance (initdb)
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t13-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    SuccessfulCreate              job/t14-1-initdb                  Created pod: t14-1-initdb-pj52q
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t11-1       Successfully provisioned volume pvc-f08f519c-b91b-4aa5-8722-9031a6410207
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t14-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    Provisioning                  persistentvolumeclaim/t14-1       External provisioner is provisioning volume for claim "fleet/t14-1"
+22m         Normal    Provisioning                  persistentvolumeclaim/t13-1       External provisioner is provisioning volume for claim "fleet/t13-1"
+22m         Normal    Pulled                        pod/t01-1-initdb-g578w            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t01-1-initdb-g578w            Container created
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t12-1       Successfully provisioned volume pvc-6ea4be99-0ace-42ae-91c1-055392483735
+22m         Normal    NoPods                        poddisruptionbudget/t16-primary   No matching pods found
+22m         Normal    Pulled                        pod/t03-1-initdb-trhzl            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t03-1-initdb-trhzl            Container created
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t15-1       waiting for first consumer to be created before binding
+22m         Normal    CreatingRole                  cluster/t16                       Creating Cluster Role
+22m         Normal    CreatingServiceAccount        cluster/t16                       Creating ServiceAccount
+22m         Normal    CreatingPodDisruptionBudget   cluster/t16                       Creating PodDisruptionBudget t16-primary
+22m         Normal    Pulled                        pod/t04-1-initdb-bpn6s            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    NoPods                        poddisruptionbudget/t15-primary   No matching pods found
+22m         Normal    CreatingPodDisruptionBudget   cluster/t15                       Creating PodDisruptionBudget t15-primary
+22m         Normal    CreatingServiceAccount        cluster/t15                       Creating ServiceAccount
+22m         Normal    CreatingRole                  cluster/t15                       Creating Cluster Role
+22m         Normal    CreatingInstance              cluster/t15                       Primary instance (initdb)
+22m         Normal    Scheduled                     pod/t12-1-initdb-xpvt7            Successfully assigned fleet/t12-1-initdb-xpvt7 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Started                       pod/t02-1-initdb-86hw5            Container started
+22m         Normal    Started                       pod/t01-1-initdb-g578w            Container started
+22m         Normal    SuccessfulAttachVolume        pod/t08-1-initdb-6548w            AttachVolume.Attach succeeded for volume "pvc-9f888493-718c-4a19-b42b-a712fe0e2bfa"
+22m         Normal    SuccessfulAttachVolume        pod/t07-1-initdb-mv95n            AttachVolume.Attach succeeded for volume "pvc-2c1c48ab-a961-4481-b62a-f867efa9e1d8"
+22m         Normal    CreatingRole                  cluster/t17                       Creating Cluster Role
+22m         Normal    CreatingServiceAccount        cluster/t17                       Creating ServiceAccount
+22m         Normal    CreatingPodDisruptionBudget   cluster/t17                       Creating PodDisruptionBudget t17-primary
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t16-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    Provisioning                  persistentvolumeclaim/t16-1       External provisioner is provisioning volume for claim "fleet/t16-1"
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t16-1       waiting for first consumer to be created before binding
+22m         Normal    SuccessfulCreate              job/t16-1-initdb                  Created pod: t16-1-initdb-dmlj5
+22m         Normal    NoPods                        poddisruptionbudget/t17-primary   No matching pods found
+22m         Normal    Started                       pod/t04-1-initdb-bpn6s            Container started
+22m         Normal    Created                       pod/t04-1-initdb-bpn6s            Container created
+22m         Normal    Started                       pod/t05-1-initdb-x6nbc            Container started
+22m         Normal    Created                       pod/t05-1-initdb-x6nbc            Container created
+22m         Normal    Pulled                        pod/t05-1-initdb-x6nbc            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Scheduled                     pod/t11-1-initdb-vktzq            Successfully assigned fleet/t11-1-initdb-vktzq to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    SuccessfulAttachVolume        pod/t06-1-initdb-7kzhs            AttachVolume.Attach succeeded for volume "pvc-3e431ca9-8bd1-4b33-9b71-301fdec016b5"
+22m         Normal    Pulled                        pod/t02-1-initdb-86hw5            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t02-1-initdb-86hw5            Container created
+22m         Normal    SuccessfulAttachVolume        pod/t10-1-initdb-g8sfv            AttachVolume.Attach succeeded for volume "pvc-1cfd773a-5251-4195-965d-030e659830bb"
+22m         Normal    Started                       pod/t03-1-initdb-trhzl            Container started
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t15-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    Provisioning                  persistentvolumeclaim/t15-1       External provisioner is provisioning volume for claim "fleet/t15-1"
+22m         Normal    CreatingInstance              cluster/t16                       Primary instance (initdb)
+22m         Normal    SuccessfulCreate              job/t15-1-initdb                  Created pod: t15-1-initdb-mzf6v
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t15-1       Successfully provisioned volume pvc-585bf180-b0ba-43b6-b6d5-05c9da13f5e6
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t14-1       Successfully provisioned volume pvc-d828d366-0012-4b55-93a8-59ca1fddfc34
+22m         Normal    Scheduled                     pod/t13-1-initdb-8j7h4            Successfully assigned fleet/t13-1-initdb-8j7h4 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    CreatingInstance              cluster/t18                       Primary instance (initdb)
+22m         Normal    CreatingPodDisruptionBudget   cluster/t18                       Creating PodDisruptionBudget t18-primary
+22m         Normal    CreatingRole                  cluster/t18                       Creating Cluster Role
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t18-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    Provisioning                  persistentvolumeclaim/t18-1       External provisioner is provisioning volume for claim "fleet/t18-1"
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t18-1       waiting for first consumer to be created before binding
+22m         Normal    SuccessfulCreate              job/t18-1-initdb                  Created pod: t18-1-initdb-4rqnf
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t13-1       Successfully provisioned volume pvc-c9fa58f5-c8bd-4fae-941e-44af77eafa28
+22m         Normal    NoPods                        poddisruptionbudget/t18-primary   No matching pods found
+22m         Normal    CreatingInstance              cluster/t17                       Primary instance (initdb)
+22m         Normal    CreatingServiceAccount        cluster/t18                       Creating ServiceAccount
+22m         Normal    SuccessfulAttachVolume        pod/t09-1-initdb-js27f            AttachVolume.Attach succeeded for volume "pvc-0e670381-7bfb-4083-9f49-cd14f86f0509"
+22m         Normal    SuccessfulCreate              job/t17-1-initdb                  Created pod: t17-1-initdb-znrcg
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t17-1       waiting for first consumer to be created before binding
+22m         Normal    Provisioning                  persistentvolumeclaim/t17-1       External provisioner is provisioning volume for claim "fleet/t17-1"
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t17-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    Pulled                        pod/t05-1-initdb-x6nbc            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    CreatingPodDisruptionBudget   cluster/t20                       Creating PodDisruptionBudget t20-primary
+22m         Normal    NoPods                        poddisruptionbudget/t19-primary   No matching pods found
+22m         Normal    Pulled                        pod/t03-1-initdb-trhzl            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t10-1-initdb-g8sfv            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t06-1-initdb-7kzhs            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t06-1-initdb-7kzhs            Container created
+22m         Normal    Started                       pod/t06-1-initdb-7kzhs            Container started
+22m         Normal    Created                       pod/t10-1-initdb-g8sfv            Container created
+22m         Normal    CreatingRole                  cluster/t20                       Creating Cluster Role
+22m         Normal    Scheduled                     pod/t15-1-initdb-mzf6v            Successfully assigned fleet/t15-1-initdb-mzf6v to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Pulled                        pod/t01-1-initdb-g578w            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t02-1-initdb-86hw5            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t04-1-initdb-bpn6s            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Started                       pod/t08-1-initdb-6548w            Container started
+22m         Normal    Created                       pod/t08-1-initdb-6548w            Container created
+22m         Normal    Scheduled                     pod/t14-1-initdb-pj52q            Successfully assigned fleet/t14-1-initdb-pj52q to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    CreatingPodDisruptionBudget   cluster/t19                       Creating PodDisruptionBudget t19-primary
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t16-1       Successfully provisioned volume pvc-80757295-945f-4257-8f1e-aaf715238bf0
+22m         Normal    Started                       pod/t07-1-initdb-mv95n            Container started
+22m         Normal    CreatingRole                  cluster/t19                       Creating Cluster Role
+22m         Normal    Started                       pod/t10-1-initdb-g8sfv            Container started
+22m         Normal    NoPods                        poddisruptionbudget/t20-primary   No matching pods found
+22m         Normal    Created                       pod/t07-1-initdb-mv95n            Container created
+22m         Normal    CreatingServiceAccount        cluster/t20                       Creating ServiceAccount
+22m         Normal    Pulled                        pod/t08-1-initdb-6548w            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    CreatingServiceAccount        cluster/t19                       Creating ServiceAccount
+22m         Normal    Pulled                        pod/t07-1-initdb-mv95n            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t19-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    NoPods                        poddisruptionbudget/t21-primary   No matching pods found
+22m         Normal    Scheduled                     pod/t16-1-initdb-dmlj5            Successfully assigned fleet/t16-1-initdb-dmlj5 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    CreatingRole                  cluster/t21                       Creating Cluster Role
+22m         Normal    SuccessfulAttachVolume        pod/t11-1-initdb-vktzq            AttachVolume.Attach succeeded for volume "pvc-f08f519c-b91b-4aa5-8722-9031a6410207"
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t19-1       waiting for first consumer to be created before binding
+22m         Normal    CreatingInstance              cluster/t20                       Primary instance (initdb)
+22m         Normal    Provisioning                  persistentvolumeclaim/t19-1       External provisioner is provisioning volume for claim "fleet/t19-1"
+22m         Normal    CreatingInstance              cluster/t19                       Primary instance (initdb)
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t17-1       Successfully provisioned volume pvc-699bb50d-67de-46db-a1fd-91fd07ede049
+22m         Normal    Provisioning                  persistentvolumeclaim/t20-1       External provisioner is provisioning volume for claim "fleet/t20-1"
+22m         Normal    SuccessfulCreate              job/t20-1-initdb                  Created pod: t20-1-initdb-5pdmm
+22m         Normal    CreatingPodDisruptionBudget   cluster/t21                       Creating PodDisruptionBudget t21-primary
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t20-1       waiting for first consumer to be created before binding
+22m         Normal    CreatingServiceAccount        cluster/t21                       Creating ServiceAccount
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t20-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    SuccessfulCreate              job/t19-1-initdb                  Created pod: t19-1-initdb-rjgj5
+22m         Normal    Pulled                        pod/t08-1-initdb-6548w            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t02-1-initdb-86hw5            Container created
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t18-1       Successfully provisioned volume pvc-472ceaf4-9352-4423-a1a4-50b837198d0a
+22m         Normal    SuccessfulCreate              job/t21-1-initdb                  Created pod: t21-1-initdb-jrtlm
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t21-1       waiting for first consumer to be created before binding
+22m         Normal    Created                       pod/t05-1-initdb-x6nbc            Container created
+22m         Normal    Started                       pod/t03-1-initdb-trhzl            Container started
+22m         Normal    Created                       pod/t03-1-initdb-trhzl            Container created
+22m         Normal    CreatingPodDisruptionBudget   cluster/t22                       Creating PodDisruptionBudget t22-primary
+22m         Normal    CreatingServiceAccount        cluster/t22                       Creating ServiceAccount
+22m         Normal    CreatingRole                  cluster/t22                       Creating Cluster Role
+22m         Normal    Scheduled                     pod/t17-1-initdb-znrcg            Successfully assigned fleet/t17-1-initdb-znrcg to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Started                       pod/t04-1-initdb-bpn6s            Container started
+22m         Normal    Created                       pod/t04-1-initdb-bpn6s            Container created
+22m         Normal    SuccessfulAttachVolume        pod/t12-1-initdb-xpvt7            AttachVolume.Attach succeeded for volume "pvc-6ea4be99-0ace-42ae-91c1-055392483735"
+22m         Normal    NoPods                        poddisruptionbudget/t22-primary   No matching pods found
+22m         Normal    Pulled                        pod/t06-1-initdb-7kzhs            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t01-1-initdb-g578w            Container created
+22m         Normal    Started                       pod/t01-1-initdb-g578w            Container started
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t21-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    Provisioning                  persistentvolumeclaim/t21-1       External provisioner is provisioning volume for claim "fleet/t21-1"
+22m         Normal    Created                       pod/t06-1-initdb-7kzhs            Container created
+22m         Normal    Pulled                        pod/t07-1-initdb-mv95n            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Scheduled                     pod/t18-1-initdb-4rqnf            Successfully assigned fleet/t18-1-initdb-4rqnf to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    SuccessfulAttachVolume        pod/t14-1-initdb-pj52q            AttachVolume.Attach succeeded for volume "pvc-d828d366-0012-4b55-93a8-59ca1fddfc34"
+22m         Normal    Pulled                        pod/t10-1-initdb-g8sfv            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Started                       pod/t05-1-initdb-x6nbc            Container started
+22m         Normal    CreatingInstance              cluster/t21                       Primary instance (initdb)
+22m         Normal    Started                       pod/t02-1-initdb-86hw5            Container started
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t20-1       Successfully provisioned volume pvc-843e5475-acd5-4eb5-a42d-38b65f65be0d
+22m         Normal    CreatingPodDisruptionBudget   cluster/t23                       Creating PodDisruptionBudget t23-primary
+22m         Normal    CreatingServiceAccount        cluster/t23                       Creating ServiceAccount
+22m         Normal    SuccessfulAttachVolume        pod/t13-1-initdb-8j7h4            AttachVolume.Attach succeeded for volume "pvc-c9fa58f5-c8bd-4fae-941e-44af77eafa28"
+22m         Normal    Started                       pod/t08-1-initdb-6548w            Container started
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t22-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    CreatingRole                  cluster/t23                       Creating Cluster Role
+22m         Normal    Provisioning                  persistentvolumeclaim/t22-1       External provisioner is provisioning volume for claim "fleet/t22-1"
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t22-1       waiting for first consumer to be created before binding
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t19-1       Successfully provisioned volume pvc-36ecf69a-68fc-4eb5-82f6-52eb8fa6ee3c
+22m         Normal    Created                       pod/t08-1-initdb-6548w            Container created
+22m         Normal    Started                       pod/t06-1-initdb-7kzhs            Container started
+22m         Normal    SuccessfulAttachVolume        pod/t15-1-initdb-mzf6v            AttachVolume.Attach succeeded for volume "pvc-585bf180-b0ba-43b6-b6d5-05c9da13f5e6"
+22m         Normal    SuccessfulCreate              job/t22-1-initdb                  Created pod: t22-1-initdb-fg52g
+22m         Normal    Started                       pod/t10-1-initdb-g8sfv            Container started
+22m         Normal    Created                       pod/t10-1-initdb-g8sfv            Container created
+22m         Normal    NoPods                        poddisruptionbudget/t23-primary   No matching pods found
+22m         Normal    Created                       pod/t07-1-initdb-mv95n            Container created
+22m         Normal    Started                       pod/t07-1-initdb-mv95n            Container started
+22m         Normal    CreatingInstance              cluster/t22                       Primary instance (initdb)
+22m         Normal    NoPods                        poddisruptionbudget/t24-primary   No matching pods found
+22m         Normal    Scheduled                     pod/t20-1-initdb-5pdmm            Successfully assigned fleet/t20-1-initdb-5pdmm to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    CreatingServiceAccount        cluster/t24                       Creating ServiceAccount
+22m         Normal    SuccessfulCreate              job/t23-1-initdb                  Created pod: t23-1-initdb-zgn4d
+22m         Normal    Scheduled                     pod/t19-1-initdb-rjgj5            Successfully assigned fleet/t19-1-initdb-rjgj5 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t23-1       waiting for first consumer to be created before binding
+22m         Normal    Provisioning                  persistentvolumeclaim/t23-1       External provisioner is provisioning volume for claim "fleet/t23-1"
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t21-1       Successfully provisioned volume pvc-591dda83-090c-48cb-82de-8ce8af270577
+22m         Normal    CreatingInstance              cluster/t23                       Primary instance (initdb)
+22m         Normal    CreatingPodDisruptionBudget   cluster/t24                       Creating PodDisruptionBudget t24-primary
+22m         Normal    CreatingRole                  cluster/t24                       Creating Cluster Role
+22m         Normal    SuccessfulCreate              job/t24-1-initdb                  Created pod: t24-1-initdb-624vn
+22m         Normal    CreatingInstance              cluster/t24                       Primary instance (initdb)
+22m         Normal    Provisioning                  persistentvolumeclaim/t24-1       External provisioner is provisioning volume for claim "fleet/t24-1"
+22m         Normal    WaitForFirstConsumer          persistentvolumeclaim/t24-1       waiting for first consumer to be created before binding
+22m         Normal    Scheduled                     pod/t21-1-initdb-jrtlm            Successfully assigned fleet/t21-1-initdb-jrtlm to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t22-1       Successfully provisioned volume pvc-c9cc5f4b-a825-4437-81bc-099784d57db0
+22m         Normal    SuccessfulAttachVolume        pod/t17-1-initdb-znrcg            AttachVolume.Attach succeeded for volume "pvc-699bb50d-67de-46db-a1fd-91fd07ede049"
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t23-1       Successfully provisioned volume pvc-add5fb02-f8c5-4ac5-9190-8fcebedb8c67
+22m         Normal    Scheduled                     pod/t22-1-initdb-fg52g            Successfully assigned fleet/t22-1-initdb-fg52g to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t24-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    SuccessfulAttachVolume        pod/t16-1-initdb-dmlj5            AttachVolume.Attach succeeded for volume "pvc-80757295-945f-4257-8f1e-aaf715238bf0"
+22m         Normal    ExternalProvisioning          persistentvolumeclaim/t23-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+22m         Normal    SuccessfulAttachVolume        pod/t18-1-initdb-4rqnf            AttachVolume.Attach succeeded for volume "pvc-472ceaf4-9352-4423-a1a4-50b837198d0a"
+22m         Normal    Scheduled                     pod/t23-1-initdb-zgn4d            Successfully assigned fleet/t23-1-initdb-zgn4d to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    ProvisioningSucceeded         persistentvolumeclaim/t24-1       Successfully provisioned volume pvc-4899b9de-0712-4afc-b967-2a5150798dbf
+22m         Normal    SuccessfulAttachVolume        pod/t21-1-initdb-jrtlm            AttachVolume.Attach succeeded for volume "pvc-591dda83-090c-48cb-82de-8ce8af270577"
+22m         Normal    SuccessfulAttachVolume        pod/t19-1-initdb-rjgj5            AttachVolume.Attach succeeded for volume "pvc-36ecf69a-68fc-4eb5-82f6-52eb8fa6ee3c"
+22m         Normal    SuccessfulAttachVolume        pod/t20-1-initdb-5pdmm            AttachVolume.Attach succeeded for volume "pvc-843e5475-acd5-4eb5-a42d-38b65f65be0d"
+22m         Normal    Scheduled                     pod/t24-1-initdb-624vn            Successfully assigned fleet/t24-1-initdb-624vn to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    SuccessfulAttachVolume        pod/t22-1-initdb-fg52g            AttachVolume.Attach succeeded for volume "pvc-c9cc5f4b-a825-4437-81bc-099784d57db0"
+22m         Normal    Pulled                        pod/t12-1-initdb-xpvt7            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t14-1-initdb-pj52q            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t17-1-initdb-znrcg            Container created
+22m         Normal    Created                       pod/t09-1-initdb-js27f            Container created
+22m         Normal    Pulled                        pod/t16-1-initdb-dmlj5            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t17-1-initdb-znrcg            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t15-1-initdb-mzf6v            Container created
+22m         Normal    Pulled                        pod/t15-1-initdb-mzf6v            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t09-1-initdb-js27f            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t13-1-initdb-8j7h4            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Started                       pod/t16-1-initdb-dmlj5            Container started
+22m         Normal    Created                       pod/t18-1-initdb-4rqnf            Container created
+22m         Normal    Started                       pod/t12-1-initdb-xpvt7            Container started
+22m         Normal    Created                       pod/t21-1-initdb-jrtlm            Container created
+22m         Normal    Started                       pod/t14-1-initdb-pj52q            Container started
+22m         Normal    Pulled                        pod/t18-1-initdb-4rqnf            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t11-1-initdb-vktzq            Container created
+22m         Normal    Pulled                        pod/t11-1-initdb-vktzq            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t14-1-initdb-pj52q            Container created
+22m         Normal    Pulled                        pod/t20-1-initdb-5pdmm            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t12-1-initdb-xpvt7            Container created
+22m         Normal    Created                       pod/t16-1-initdb-dmlj5            Container created
+22m         Normal    Started                       pod/t17-1-initdb-znrcg            Container started
+22m         Normal    Pulled                        pod/t21-1-initdb-jrtlm            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Started                       pod/t15-1-initdb-mzf6v            Container started
+22m         Normal    Started                       pod/t09-1-initdb-js27f            Container started
+22m         Normal    Started                       pod/t18-1-initdb-4rqnf            Container started
+22m         Normal    Pulled                        pod/t22-1-initdb-fg52g            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t13-1-initdb-8j7h4            Container created
+22m         Normal    SuccessfulAttachVolume        pod/t23-1-initdb-zgn4d            AttachVolume.Attach succeeded for volume "pvc-add5fb02-f8c5-4ac5-9190-8fcebedb8c67"
+22m         Normal    SuccessfulAttachVolume        pod/t24-1-initdb-624vn            AttachVolume.Attach succeeded for volume "pvc-4899b9de-0712-4afc-b967-2a5150798dbf"
+22m         Normal    Started                       pod/t11-1-initdb-vktzq            Container started
+22m         Normal    Started                       pod/t13-1-initdb-8j7h4            Container started
+22m         Normal    Pulled                        pod/t19-1-initdb-rjgj5            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Started                       pod/t21-1-initdb-jrtlm            Container started
+22m         Normal    Created                       pod/t20-1-initdb-5pdmm            Container created
+22m         Normal    Started                       pod/t20-1-initdb-5pdmm            Container started
+22m         Normal    Created                       pod/t19-1-initdb-rjgj5            Container created
+22m         Normal    Created                       pod/t22-1-initdb-fg52g            Container created
+22m         Normal    Started                       pod/t19-1-initdb-rjgj5            Container started
+22m         Normal    Started                       pod/t22-1-initdb-fg52g            Container started
+22m         Normal    Pulled                        pod/t13-1-initdb-8j7h4            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t18-1-initdb-4rqnf            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t17-1-initdb-znrcg            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t11-1-initdb-vktzq            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t21-1-initdb-jrtlm            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t16-1-initdb-dmlj5            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t15-1-initdb-mzf6v            Container created
+22m         Normal    Created                       pod/t14-1-initdb-pj52q            Container created
+22m         Normal    Pulled                        pod/t14-1-initdb-pj52q            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t15-1-initdb-mzf6v            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t12-1-initdb-xpvt7            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t09-1-initdb-js27f            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t12-1-initdb-xpvt7            Container created
+22m         Normal    Pulled                        pod/t24-1-initdb-624vn            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Started                       pod/t17-1-initdb-znrcg            Container started
+22m         Normal    Created                       pod/t17-1-initdb-znrcg            Container created
+22m         Normal    Created                       pod/t18-1-initdb-4rqnf            Container created
+22m         Normal    Started                       pod/t18-1-initdb-4rqnf            Container started
+22m         Normal    Completed                     job/t05-1-initdb                  Job completed
+22m         Normal    Created                       pod/t20-1-initdb-5pdmm            Container created
+22m         Normal    Created                       pod/t16-1-initdb-dmlj5            Container created
+22m         Normal    Pulled                        pod/t20-1-initdb-5pdmm            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Pulled                        pod/t19-1-initdb-rjgj5            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Started                       pod/t21-1-initdb-jrtlm            Container started
+22m         Normal    Created                       pod/t21-1-initdb-jrtlm            Container created
+22m         Normal    Created                       pod/t19-1-initdb-rjgj5            Container created
+22m         Normal    Created                       pod/t11-1-initdb-vktzq            Container created
+22m         Normal    Created                       pod/t13-1-initdb-8j7h4            Container created
+22m         Normal    Started                       pod/t13-1-initdb-8j7h4            Container started
+22m         Normal    Created                       pod/t09-1-initdb-js27f            Container created
+22m         Normal    Scheduled                     pod/t08-1                         Successfully assigned fleet/t08-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Completed                     job/t01-1-initdb                  Job completed
+22m         Normal    Pulled                        pod/t23-1-initdb-zgn4d            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Completed                     job/t08-1-initdb                  Job completed
+22m         Normal    Completed                     job/t10-1-initdb                  Job completed
+22m         Normal    Scheduled                     pod/t04-1                         Successfully assigned fleet/t04-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Pulled                        pod/t22-1-initdb-fg52g            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Started                       pod/t12-1-initdb-xpvt7            Container started
+22m         Normal    Completed                     job/t02-1-initdb                  Job completed
+22m         Normal    Started                       pod/t14-1-initdb-pj52q            Container started
+22m         Normal    Completed                     job/t03-1-initdb                  Job completed
+22m         Normal    Completed                     job/t07-1-initdb                  Job completed
+22m         Normal    Started                       pod/t09-1-initdb-js27f            Container started
+22m         Normal    Completed                     job/t04-1-initdb                  Job completed
+22m         Normal    Scheduled                     pod/t06-1                         Successfully assigned fleet/t06-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Started                       pod/t20-1-initdb-5pdmm            Container started
+22m         Normal    Started                       pod/t15-1-initdb-mzf6v            Container started
+22m         Normal    Created                       pod/t24-1-initdb-624vn            Container created
+22m         Normal    Completed                     job/t06-1-initdb                  Job completed
+22m         Normal    Started                       pod/t19-1-initdb-rjgj5            Container started
+22m         Normal    Scheduled                     pod/t05-1                         Successfully assigned fleet/t05-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Started                       pod/t23-1-initdb-zgn4d            Container started
+22m         Normal    Started                       pod/t16-1-initdb-dmlj5            Container started
+22m         Normal    Created                       pod/t23-1-initdb-zgn4d            Container created
+22m         Normal    Started                       pod/t11-1-initdb-vktzq            Container started
+22m         Normal    Started                       pod/t24-1-initdb-624vn            Container started
+22m         Normal    Started                       pod/t22-1-initdb-fg52g            Container started
+22m         Normal    Scheduled                     pod/t01-1                         Successfully assigned fleet/t01-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Scheduled                     pod/t02-1                         Successfully assigned fleet/t02-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Scheduled                     pod/t10-1                         Successfully assigned fleet/t10-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Created                       pod/t22-1-initdb-fg52g            Container created
+22m         Normal    Scheduled                     pod/t07-1                         Successfully assigned fleet/t07-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Scheduled                     pod/t03-1                         Successfully assigned fleet/t03-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Pulled                        pod/t23-1-initdb-zgn4d            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Started                       pod/t23-1-initdb-zgn4d            Container started
+22m         Normal    Started                       pod/t24-1-initdb-624vn            Container started
+22m         Normal    Pulled                        pod/t24-1-initdb-624vn            Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Created                       pod/t24-1-initdb-624vn            Container created
+22m         Normal    Created                       pod/t23-1-initdb-zgn4d            Container created
+22m         Warning   FailedCreatePodSandBox        pod/t01-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "698228b1f350df54f58bd10ffff5b4b3a17b1e62c6bb2bde1da8ddec6863bf1f": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+22m         Warning   FailedCreatePodSandBox        pod/t03-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "c5ea8e7797cef3f197088b2da7c21787afa4305459a684bba3adfd163e7743b6": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+22m         Warning   FailedCreatePodSandBox        pod/t10-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "73530b2b653ee8112cad91aa8fb04e8a26693f85454a2f6e904435b46787b07f": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+22m         Warning   FailedCreatePodSandBox        pod/t02-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "8620bc5ec923e75a8c6ede7eb76780fa7a06d50b5ebda91fbaa596a02037b9a1": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+22m         Warning   FailedCreatePodSandBox        pod/t07-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "0ec93adb0f3a5a2c7bf3cf8ba1bb61f1da248f2a5e79608ca38e0575603a0133": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+22m         Warning   FailedCreatePodSandBox        pod/t05-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "686acf1eb6034c37bb29b9b44d0dc630f8768eb7d134a87afc01f722474b1474": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+22m         Warning   FailedCreatePodSandBox        pod/t08-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "d4c4a8db2ed523072d82ad792ae006540d6bacf9c117e7b4f43264ac7f6c7b2e": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+22m         Warning   FailedCreatePodSandBox        pod/t04-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "6f1b1427eee54e1305071e75b59a8e486370cc3d153191db0c32c53938a1423e": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+22m         Normal    Created                       pod/t06-1                         Container created
+22m         Normal    Started                       pod/t06-1                         Container started
+22m         Normal    Created                       pod/t06-1                         Container created
+22m         Normal    Pulled                        pod/t06-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+22m         Normal    Completed                     job/t18-1-initdb                  Job completed
+22m         Normal    Pulled                        pod/t06-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+22m         Normal    Completed                     job/t12-1-initdb                  Job completed
+22m         Normal    Started                       pod/t06-1                         Container started
+22m         Normal    Completed                     job/t17-1-initdb                  Job completed
+22m         Normal    Completed                     job/t21-1-initdb                  Job completed
+22m         Normal    Scheduled                     pod/t21-1                         Successfully assigned fleet/t21-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Completed                     job/t13-1-initdb                  Job completed
+22m         Normal    Completed                     job/t11-1-initdb                  Job completed
+22m         Normal    Scheduled                     pod/t18-1                         Successfully assigned fleet/t18-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Scheduled                     pod/t12-1                         Successfully assigned fleet/t12-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Scheduled                     pod/t09-1                         Successfully assigned fleet/t09-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Scheduled                     pod/t13-1                         Successfully assigned fleet/t13-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Completed                     job/t09-1-initdb                  Job completed
+22m         Normal    Completed                     job/t19-1-initdb                  Job completed
+22m         Normal    Completed                     job/t14-1-initdb                  Job completed
+22m         Normal    Scheduled                     pod/t11-1                         Successfully assigned fleet/t11-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Scheduled                     pod/t17-1                         Successfully assigned fleet/t17-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Completed                     job/t16-1-initdb                  Job completed
+22m         Normal    Completed                     job/t22-1-initdb                  Job completed
+22m         Normal    Completed                     job/t23-1-initdb                  Job completed
+22m         Normal    Scheduled                     pod/t14-1                         Successfully assigned fleet/t14-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+22m         Normal    Completed                     job/t24-1-initdb                  Job completed
+22m         Normal    Completed                     job/t15-1-initdb                  Job completed
+22m         Normal    Completed                     job/t20-1-initdb                  Job completed
+21m         Normal    Scheduled                     pod/t15-1                         Successfully assigned fleet/t15-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+21m         Normal    Scheduled                     pod/t20-1                         Successfully assigned fleet/t20-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+21m         Normal    Scheduled                     pod/t19-1                         Successfully assigned fleet/t19-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+21m         Normal    Scheduled                     pod/t22-1                         Successfully assigned fleet/t22-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+21m         Normal    Scheduled                     pod/t16-1                         Successfully assigned fleet/t16-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+21m         Normal    Scheduled                     pod/t24-1                         Successfully assigned fleet/t24-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+21m         Normal    Scheduled                     pod/t23-1                         Successfully assigned fleet/t23-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+21m         Warning   FailedCreatePodSandBox        pod/t17-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "ea656f58cea89153bdcbb212d5b7baa4bcc37a21c9a5736c631879ffbd8c847a": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t22-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "5f16f80b8f2b66d10e9e3ab971591efe72a5096eec874daf7dc69f472715fad8": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t24-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "9efeeda6af72c9b82cb1b57e44c45049dccf428f856f52f8cd2863e2ba8d36f0": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t13-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "4b93de27cbaf526069cae876d0397f5570f82d23c1245615dc3593a532c0d591": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t19-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "184e160c91f42f07ce347087dc60d3fdf9fd01c9b7655e20841fe038d2de668f": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t21-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "b4ca225aca734b928654955838b924b3da455e411bf16b8e45845132cb3eaf08": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t20-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "09bbb85cbf92f1c8eaced595c8102b7742e42c32dac6185b56db1a7bc9f2da7a": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t11-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "01cd5a716384edb36b3b817ba480a7896c96c928fe438c17e4e9844fad0d2e03": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t23-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "7104c6de118f360a9f99d852bc81c3bd0554cc494b220ac59ef3d0552e650a02": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t15-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "8c551d5a6cb6f3acea7a151e11f9f7a6c7f8ae28b9e98738433e3f2485ae2393": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t12-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "9cc860c02c76041794750856ab38679cc44ceb24ebd8151b4c9951fd39fc93b2": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t16-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "91bcfdd3102646b7d4ae67f9046caf832e86fe01b4f6391367fd4e2d3d0489ba": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t14-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "035859ac04679daa3fcb8d4628be73c0eddab9ca1d47ed721d0bc767b4ce1f69": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t09-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "c8b9b0c4586414c486c24d21a1d3baa4bb2329ed5e8af0562feba015ec1e2003": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t18-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "bf4203d8057f71f18b3e6ceb9048b124b852acc47c3eacb173289190be62e92b": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t08-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "e561f2250d2eb139fad386d23ba29beef08dbee6ce216f89e8900e90e68e2769": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t10-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "8fee10dad5b6da7b6df0b26676ad30b977d59b1950ec333f809a332569639aec": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t02-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "0b8320c8d4b6b5eaa06bdd1851b3503e1d6681eb05f9931ecf68f2a35e8b06ef": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t07-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "b2829d1c2ea6b19d42d09d3d852160f93abf2aff75254cb2553ff8dd84e5ec73": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t03-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "030b150e91d504f08fdbb2f53c893a7b10245f6a99164335a31e98a3ba087758": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t04-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "d284dd1ea7af0ca7f41a4e14aecb6b0ed5f78c39bf1a27fe2c878f729503ab89": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t01-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "ce7be69a823cfea1914a431db32b0666ebb7c0cdc5cf5fa07c9325e08d500bfa": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t05-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "4d326817fe41aeb68b4cd9d602c76313bcbff91b0884529039155a2150f706b0": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Normal    Started                       pod/t09-1                         Container started
+21m         Normal    Created                       pod/t09-1                         Container created
+21m         Normal    Pulled                        pod/t09-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t09-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t09-1                         Container created
+21m         Normal    Started                       pod/t09-1                         Container started
+21m         Normal    Pulled                        pod/t13-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t13-1                         Container created
+21m         Normal    Started                       pod/t13-1                         Container started
+21m         Normal    Pulled                        pod/t15-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t15-1                         Container created
+21m         Normal    Started                       pod/t15-1                         Container started
+21m         Normal    Pulled                        pod/t12-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t13-1                         Container created
+21m         Normal    Created                       pod/t15-1                         Container created
+21m         Normal    Started                       pod/t15-1                         Container started
+21m         Normal    Started                       pod/t13-1                         Container started
+21m         Normal    Pulled                        pod/t15-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t12-1                         Container created
+21m         Normal    Created                       pod/t17-1                         Container created
+21m         Normal    Pulled                        pod/t17-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t13-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t21-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Started                       pod/t17-1                         Container started
+21m         Normal    Started                       pod/t21-1                         Container started
+21m         Normal    Created                       pod/t21-1                         Container created
+21m         Normal    Started                       pod/t12-1                         Container started
+21m         Normal    Created                       pod/t21-1                         Container created
+21m         Normal    Pulled                        pod/t12-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t11-1                         Container created
+21m         Normal    Started                       pod/t19-1                         Container started
+21m         Normal    Created                       pod/t12-1                         Container created
+21m         Normal    Started                       pod/t22-1                         Container started
+21m         Normal    Created                       pod/t22-1                         Container created
+21m         Normal    Pulled                        pod/t22-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Warning   FailedCreatePodSandBox        pod/t18-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "a29c6558335926bc7848fdeab452a401978ab395fb70442a98b12ba0d22f8f43": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t20-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "8d623c444769797c289f32a64692417fc69c2f6c61318cea2fa055d3a2fca7cc": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Normal    Pulled                        pod/t21-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t19-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t19-1                         Container created
+21m         Normal    Pulled                        pod/t11-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t17-1                         Container created
+21m         Warning   FailedCreatePodSandBox        pod/t14-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "2dfb734c49ad2616db6b2dda798de7ec9c27728bc709ceb3d9e2d7c431b06043": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Normal    Pulled                        pod/t17-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Warning   FailedCreatePodSandBox        pod/t24-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "894d2c435e127760acb3545d890b621abfd61ce1ca04c275b9b406979da4787a": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Normal    Started                       pod/t17-1                         Container started
+21m         Normal    Started                       pod/t21-1                         Container started
+21m         Warning   FailedCreatePodSandBox        pod/t16-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "8ef2d7add7e3cbd83fe86481488cdb73a1766626c405261ad2eb7b2f1a2c3b67": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t23-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "3646216a3003daacefce60ba908647dc2241acfec152b6e9430f9556e25f8f06": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t07-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "00bbe430e03e05af3f205e39403c074e4020e1022ce52763baec5835f3249bf4": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Normal    Started                       pod/t11-1                         Container started
+21m         Normal    Started                       pod/t12-1                         Container started
+21m         Normal    Created                       pod/t11-1                         Container created
+21m         Normal    Pulled                        pod/t19-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t11-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t22-1                         Container created
+21m         Normal    Pulled                        pod/t22-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Warning   FailedCreatePodSandBox        pod/t04-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "8ac30b0f2fa4638e7e77287fe2b4f2bc1c1df346c64c15a92a7b19273e274b5e": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Normal    Created                       pod/t19-1                         Container created
+21m         Normal    Started                       pod/t22-1                         Container started
+21m         Warning   FailedCreatePodSandBox        pod/t08-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "5c8bba85762027579996211a35969fc064ef30907af0d3fba8a8903196a76db9": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Normal    Started                       pod/t11-1                         Container started
+21m         Normal    Started                       pod/t19-1                         Container started
+21m         Warning   FailedCreatePodSandBox        pod/t05-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "85d1df3669f4c49b693793c1b7803b3899ab6e113008bdc085290075d7926646": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t02-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "182166ec71068a7299cc2ebf14f9ad745bd032c2d81328571074572af2c9dfd9": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t10-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "f6ba29f0908b972fcd1b88a0014be618530d6dadd962f3c7cfcd5ee56bee7bb0": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t03-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "fa1b0643491b0e579da836a1a87c1ac22ba6877d9baff99f2cc24a30a45414b0": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Warning   FailedCreatePodSandBox        pod/t01-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "5a5f93ec7e110c195b77b3bd35b3c0740d9a3b0b85ba16eba506b0b024dac93b": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+21m         Normal    Started                       pod/t07-1                         Container started
+21m         Normal    Pulled                        pod/t24-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t07-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Started                       pod/t24-1                         Container started
+21m         Normal    Created                       pod/t24-1                         Container created
+21m         Normal    Created                       pod/t07-1                         Container created
+21m         Normal    Created                       pod/t24-1                         Container created
+21m         Normal    Started                       pod/t24-1                         Container started
+21m         Normal    Started                       pod/t14-1                         Container started
+21m         Normal    Pulled                        pod/t24-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t07-1                         Container created
+21m         Normal    Pulled                        pod/t07-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t14-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Started                       pod/t07-1                         Container started
+21m         Normal    Created                       pod/t14-1                         Container created
+21m         Normal    Started                       pod/t20-1                         Container started
+21m         Normal    Created                       pod/t20-1                         Container created
+21m         Normal    Started                       pod/t14-1                         Container started
+21m         Normal    Pulled                        pod/t14-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t20-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t04-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t14-1                         Container created
+21m         Normal    Created                       pod/t04-1                         Container created
+21m         Normal    Started                       pod/t04-1                         Container started
+21m         Normal    Started                       pod/t16-1                         Container started
+21m         Normal    Pulled                        pod/t16-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t16-1                         Container created
+21m         Normal    Pulled                        pod/t04-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t04-1                         Container created
+21m         Normal    Pulled                        pod/t20-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Started                       pod/t04-1                         Container started
+21m         Normal    Created                       pod/t20-1                         Container created
+21m         Normal    Pulled                        pod/t16-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t16-1                         Container created
+21m         Normal    Started                       pod/t16-1                         Container started
+21m         Normal    Started                       pod/t20-1                         Container started
+21m         Normal    Created                       pod/t03-1                         Container created
+21m         Normal    Created                       pod/t02-1                         Container created
+21m         Normal    Started                       pod/t10-1                         Container started
+21m         Normal    Pulled                        pod/t10-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t23-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t18-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t23-1                         Container created
+21m         Normal    Created                       pod/t18-1                         Container created
+21m         Normal    Created                       pod/t10-1                         Container created
+21m         Normal    Started                       pod/t02-1                         Container started
+21m         Normal    Started                       pod/t18-1                         Container started
+21m         Normal    Pulled                        pod/t03-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t02-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Started                       pod/t23-1                         Container started
+21m         Normal    Started                       pod/t03-1                         Container started
+21m         Normal    Started                       pod/t02-1                         Container started
+21m         Normal    Pulled                        pod/t02-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t02-1                         Container created
+21m         Normal    Pulled                        pod/t23-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t10-1                         Container created
+21m         Normal    Pulled                        pod/t10-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t23-1                         Container created
+21m         Normal    Started                       pod/t08-1                         Container started
+21m         Normal    Created                       pod/t03-1                         Container created
+21m         Normal    Pulled                        pod/t03-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t05-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Pulled                        pod/t18-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t18-1                         Container created
+21m         Normal    Created                       pod/t05-1                         Container created
+21m         Normal    Started                       pod/t05-1                         Container started
+21m         Normal    Pulled                        pod/t08-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t08-1                         Container created
+21m         Normal    Pulled                        pod/t08-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Created                       pod/t08-1                         Container created
+21m         Normal    Started                       pod/t03-1                         Container started
+21m         Normal    Created                       pod/t05-1                         Container created
+21m         Normal    Pulled                        pod/t05-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Started                       pod/t18-1                         Container started
+21m         Normal    Started                       pod/t23-1                         Container started
+21m         Normal    Started                       pod/t10-1                         Container started
+21m         Normal    Pulled                        pod/t01-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+21m         Normal    Started                       pod/t08-1                         Container started
+21m         Normal    Started                       pod/t05-1                         Container started
+21m         Normal    Created                       pod/t01-1                         Container created
+21m         Normal    Created                       pod/t01-1                         Container created
+21m         Normal    Pulled                        pod/t01-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+21m         Normal    Started                       pod/t01-1                         Container started
+21m         Normal    Started                       pod/t01-1                         Container started
+18m         Normal    DeletingPodDisruptionBudget   cluster/t01                       Deleting Pod Disruption Budget t01-primary
+18m         Normal    DeletingPodDisruptionBudget   cluster/t02                       Deleting Pod Disruption Budget t02-primary
+18m         Normal    DeletingPodDisruptionBudget   cluster/t03                       Deleting Pod Disruption Budget t03-primary
+18m         Normal    DeletingPodDisruptionBudget   cluster/t04                       Deleting Pod Disruption Budget t04-primary
+18m         Normal    DeletingPodDisruptionBudget   cluster/t05                       Deleting Pod Disruption Budget t05-primary
+18m         Normal    DeletingPodDisruptionBudget   cluster/t06                       Deleting Pod Disruption Budget t06-primary
+18m         Normal    DeletingPodDisruptionBudget   cluster/t07                       Deleting Pod Disruption Budget t07-primary
+18m         Normal    DeletingPodDisruptionBudget   cluster/t08                       Deleting Pod Disruption Budget t08-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t09                       Deleting Pod Disruption Budget t09-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t10                       Deleting Pod Disruption Budget t10-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t11                       Deleting Pod Disruption Budget t11-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t12                       Deleting Pod Disruption Budget t12-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t13                       Deleting Pod Disruption Budget t13-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t14                       Deleting Pod Disruption Budget t14-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t15                       Deleting Pod Disruption Budget t15-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t16                       Deleting Pod Disruption Budget t16-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t17                       Deleting Pod Disruption Budget t17-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t18                       Deleting Pod Disruption Budget t18-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t19                       Deleting Pod Disruption Budget t19-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t20                       Deleting Pod Disruption Budget t20-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t21                       Deleting Pod Disruption Budget t21-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t22                       Deleting Pod Disruption Budget t22-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t23                       Deleting Pod Disruption Budget t23-primary
+17m         Normal    DeletingPodDisruptionBudget   cluster/t24                       Deleting Pod Disruption Budget t24-primary
+16m         Normal    Killing                       pod/t17-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t15-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t19-1                         Stopping container postgres
+16m         Warning   Unhealthy                     pod/t15-1                         Readiness probe failed: HTTP probe failed with statuscode: 500
+16m         Normal    Killing                       pod/t02-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t18-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t03-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t20-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t13-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t14-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t16-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t04-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t21-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t08-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t05-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t10-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t06-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t22-1                         Stopping container postgres
+16m         Warning   Unhealthy                     pod/t14-1                         Readiness probe failed: HTTP probe failed with statuscode: 500
+16m         Normal    Killing                       pod/t07-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t23-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t09-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t24-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t12-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t11-1                         Stopping container postgres
+16m         Normal    Killing                       pod/t01-1                         Stopping container postgres
+16m         Normal    Scheduled                     pod/t04-1                         Successfully assigned fleet/t04-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+16m         Normal    Scheduled                     pod/t19-1                         Successfully assigned fleet/t19-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+16m         Warning   FailedAttachVolume            pod/t19-1                         Waiting for detach for volume "pvc-36ecf69a-68fc-4eb5-82f6-52eb8fa6ee3c" Volume is already exclusively attached to one node, waiting on detach before it can be attached to another node
+16m         Warning   FailedAttachVolume            pod/t20-1                         Waiting for detach for volume "pvc-843e5475-acd5-4eb5-a42d-38b65f65be0d" Volume is already exclusively attached to one node, waiting on detach before it can be attached to another node
+16m         Warning   FailedAttachVolume            pod/t03-1                         Waiting for detach for volume "pvc-7dd1733b-fada-4e8c-9e69-fddb81067400" Volume is already exclusively attached to one node, waiting on detach before it can be attached to another node
+16m         Normal    Scheduled                     pod/t03-1                         Successfully assigned fleet/t03-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+16m         Normal    Scheduled                     pod/t20-1                         Successfully assigned fleet/t20-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+16m         Warning   FailedAttachVolume            pod/t17-1                         Waiting for detach for volume "pvc-699bb50d-67de-46db-a1fd-91fd07ede049" Volume is already exclusively attached to one node, waiting on detach before it can be attached to another node
+16m         Normal    Scheduled                     pod/t17-1                         Successfully assigned fleet/t17-1 to ip-10-43-8-157.ap-southeast-2.compute.internal
+16m         Normal    SuccessfulAttachVolume        pod/t04-1                         AttachVolume.Attach succeeded for volume "pvc-67b9102e-4167-40af-8aa2-39bc9ac1a235"
+16m         Normal    Started                       pod/t04-1                         Container started
+16m         Normal    Created                       pod/t04-1                         Container created
+16m         Normal    Pulled                        pod/t04-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+16m         Normal    Created                       pod/t04-1                         Container created
+16m         Normal    Pulled                        pod/t04-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+16m         Normal    Started                       pod/t04-1                         Container started
+16m         Normal    SuccessfulAttachVolume        pod/t19-1                         AttachVolume.Attach succeeded for volume "pvc-36ecf69a-68fc-4eb5-82f6-52eb8fa6ee3c"
+16m         Normal    SuccessfulAttachVolume        pod/t17-1                         AttachVolume.Attach succeeded for volume "pvc-699bb50d-67de-46db-a1fd-91fd07ede049"
+16m         Normal    SuccessfulAttachVolume        pod/t03-1                         AttachVolume.Attach succeeded for volume "pvc-7dd1733b-fada-4e8c-9e69-fddb81067400"
+16m         Normal    Pulled                        pod/t19-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+16m         Normal    Pulled                        pod/t03-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+16m         Normal    Created                       pod/t03-1                         Container created
+16m         Normal    Created                       pod/t17-1                         Container created
+16m         Normal    Started                       pod/t03-1                         Container started
+16m         Normal    Created                       pod/t19-1                         Container created
+16m         Normal    Started                       pod/t19-1                         Container started
+16m         Normal    Pulled                        pod/t19-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+16m         Normal    Created                       pod/t19-1                         Container created
+16m         Normal    Started                       pod/t19-1                         Container started
+16m         Normal    Pulled                        pod/t17-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+16m         Normal    Started                       pod/t17-1                         Container started
+16m         Normal    SuccessfulAttachVolume        pod/t20-1                         AttachVolume.Attach succeeded for volume "pvc-843e5475-acd5-4eb5-a42d-38b65f65be0d"
+16m         Normal    Pulled                        pod/t17-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+16m         Normal    Started                       pod/t17-1                         Container started
+16m         Normal    Started                       pod/t03-1                         Container started
+16m         Normal    Created                       pod/t03-1                         Container created
+16m         Normal    Pulled                        pod/t03-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+16m         Normal    Created                       pod/t17-1                         Container created
+16m         Normal    Started                       pod/t20-1                         Container started
+16m         Normal    Pulled                        pod/t20-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+16m         Normal    Created                       pod/t20-1                         Container created
+16m         Normal    Pulled                        pod/t20-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+16m         Normal    Created                       pod/t20-1                         Container created
+16m         Normal    Started                       pod/t20-1                         Container started
+5m37s       Warning   FailedScheduling              pod/t10-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t01-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t11-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t21-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t24-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t16-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t12-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t18-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t05-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t23-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t14-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t09-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t15-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t22-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t02-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t06-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t08-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+5m37s       Warning   FailedScheduling              pod/t07-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+67s         Warning   FailedScheduling              pod/t13-1                         0/5 nodes are available: 1 Too many pods, 1 node(s) were unschedulable, 3 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+63s         Normal    Scheduled                     pod/t15-1                         Successfully assigned fleet/t15-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Warning   FailedScheduling              pod/t05-1                         0/5 nodes are available: 1 Too many pods, 4 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+63s         Warning   FailedScheduling              pod/t02-1                         0/5 nodes are available: 1 Too many pods, 4 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+63s         Normal    Scheduled                     pod/t23-1                         Successfully assigned fleet/t23-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Normal    Scheduled                     pod/t06-1                         Successfully assigned fleet/t06-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Warning   FailedScheduling              pod/t07-1                         0/5 nodes are available: 1 Too many pods, 4 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+63s         Normal    Scheduled                     pod/t07-1                         Successfully assigned fleet/t07-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Warning   FailedScheduling              pod/t06-1                         0/5 nodes are available: 1 Too many pods, 4 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+63s         Normal    Scheduled                     pod/t08-1                         Successfully assigned fleet/t08-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Normal    Scheduled                     pod/t22-1                         Successfully assigned fleet/t22-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Normal    Scheduled                     pod/t13-1                         Successfully assigned fleet/t13-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Normal    Scheduled                     pod/t05-1                         Successfully assigned fleet/t05-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Warning   FailedScheduling              pod/t22-1                         0/5 nodes are available: 1 Too many pods, 4 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+63s         Normal    Scheduled                     pod/t02-1                         Successfully assigned fleet/t02-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Warning   FailedScheduling              pod/t15-1                         0/5 nodes are available: 1 Too many pods, 4 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+63s         Normal    Scheduled                     pod/t09-1                         Successfully assigned fleet/t09-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Normal    Scheduled                     pod/t01-1                         Successfully assigned fleet/t01-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Warning   FailedScheduling              pod/t01-1                         0/5 nodes are available: 1 Too many pods, 4 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+63s         Normal    Scheduled                     pod/t14-1                         Successfully assigned fleet/t14-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Normal    Scheduled                     pod/t12-1                         Successfully assigned fleet/t12-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Warning   FailedScheduling              pod/t18-1                         0/5 nodes are available: 1 Too many pods, 4 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+63s         Normal    Scheduled                     pod/t18-1                         Successfully assigned fleet/t18-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Normal    Scheduled                     pod/t10-1                         Successfully assigned fleet/t10-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Normal    Scheduled                     pod/t21-1                         Successfully assigned fleet/t21-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Warning   FailedScheduling              pod/t24-1                         0/5 nodes are available: 1 Too many pods, 4 node(s) had untolerated taint(s). no new claims to deallocate, preemption: 0/5 nodes are available: 1 No preemption victims found for incoming pod, 4 Preemption is not helpful for scheduling.
+63s         Normal    Scheduled                     pod/t16-1                         Successfully assigned fleet/t16-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Normal    Scheduled                     pod/t24-1                         Successfully assigned fleet/t24-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+63s         Normal    Scheduled                     pod/t11-1                         Successfully assigned fleet/t11-1 to ip-10-43-0-138.ap-southeast-2.compute.internal
+59s         Normal    SuccessfulAttachVolume        pod/t11-1                         AttachVolume.Attach succeeded for volume "pvc-f08f519c-b91b-4aa5-8722-9031a6410207"
+59s         Normal    SuccessfulAttachVolume        pod/t14-1                         AttachVolume.Attach succeeded for volume "pvc-d828d366-0012-4b55-93a8-59ca1fddfc34"
+59s         Normal    SuccessfulAttachVolume        pod/t12-1                         AttachVolume.Attach succeeded for volume "pvc-6ea4be99-0ace-42ae-91c1-055392483735"
+59s         Normal    SuccessfulAttachVolume        pod/t08-1                         AttachVolume.Attach succeeded for volume "pvc-9f888493-718c-4a19-b42b-a712fe0e2bfa"
+59s         Normal    SuccessfulAttachVolume        pod/t21-1                         AttachVolume.Attach succeeded for volume "pvc-591dda83-090c-48cb-82de-8ce8af270577"
+59s         Normal    SuccessfulAttachVolume        pod/t13-1                         AttachVolume.Attach succeeded for volume "pvc-c9fa58f5-c8bd-4fae-941e-44af77eafa28"
+59s         Normal    SuccessfulAttachVolume        pod/t24-1                         AttachVolume.Attach succeeded for volume "pvc-4899b9de-0712-4afc-b967-2a5150798dbf"
+58s         Normal    SuccessfulAttachVolume        pod/t06-1                         AttachVolume.Attach succeeded for volume "pvc-3e431ca9-8bd1-4b33-9b71-301fdec016b5"
+58s         Normal    Created                       pod/t12-1                         Container created
+58s         Normal    Pulled                        pod/t12-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+58s         Normal    Pulled                        pod/t08-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+58s         Normal    Pulled                        pod/t21-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+58s         Normal    Created                       pod/t21-1                         Container created
+57s         Normal    Started                       pod/t24-1                         Container started
+57s         Normal    Pulled                        pod/t11-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+57s         Normal    Created                       pod/t13-1                         Container created
+57s         Normal    Created                       pod/t24-1                         Container created
+57s         Normal    Pulled                        pod/t24-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+57s         Normal    Pulled                        pod/t13-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+57s         Normal    Started                       pod/t21-1                         Container started
+57s         Normal    Started                       pod/t06-1                         Container started
+57s         Normal    Started                       pod/t12-1                         Container started
+57s         Normal    Started                       pod/t13-1                         Container started
+57s         Normal    Created                       pod/t08-1                         Container created
+57s         Normal    Started                       pod/t08-1                         Container started
+57s         Normal    Started                       pod/t11-1                         Container started
+57s         Normal    Started                       pod/t14-1                         Container started
+57s         Normal    Created                       pod/t14-1                         Container created
+57s         Normal    Pulled                        pod/t14-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+57s         Normal    Created                       pod/t11-1                         Container created
+57s         Normal    Created                       pod/t06-1                         Container created
+57s         Normal    Pulled                        pod/t06-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+56s         Normal    Pulled                        pod/t12-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+56s         Normal    Pulled                        pod/t21-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+55s         Normal    Created                       pod/t12-1                         Container created
+55s         Normal    Created                       pod/t21-1                         Container created
+54s         Normal    Started                       pod/t21-1                         Container started
+54s         Normal    Started                       pod/t12-1                         Container started
+53s         Normal    SuccessfulAttachVolume        pod/t18-1                         AttachVolume.Attach succeeded for volume "pvc-472ceaf4-9352-4423-a1a4-50b837198d0a"
+53s         Normal    Pulled                        pod/t13-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+53s         Normal    Pulled                        pod/t14-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+53s         Normal    Pulled                        pod/t06-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+53s         Normal    Created                       pod/t06-1                         Container created
+53s         Normal    Started                       pod/t06-1                         Container started
+53s         Normal    SuccessfulAttachVolume        pod/t15-1                         AttachVolume.Attach succeeded for volume "pvc-585bf180-b0ba-43b6-b6d5-05c9da13f5e6"
+53s         Normal    SuccessfulAttachVolume        pod/t09-1                         AttachVolume.Attach succeeded for volume "pvc-0e670381-7bfb-4083-9f49-cd14f86f0509"
+53s         Normal    Created                       pod/t14-1                         Container created
+53s         Normal    Created                       pod/t08-1                         Container created
+53s         Normal    SuccessfulAttachVolume        pod/t16-1                         AttachVolume.Attach succeeded for volume "pvc-80757295-945f-4257-8f1e-aaf715238bf0"
+53s         Normal    SuccessfulAttachVolume        pod/t23-1                         AttachVolume.Attach succeeded for volume "pvc-add5fb02-f8c5-4ac5-9190-8fcebedb8c67"
+53s         Normal    Created                       pod/t13-1                         Container created
+53s         Normal    Created                       pod/t11-1                         Container created
+53s         Normal    Pulled                        pod/t11-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+53s         Normal    Pulled                        pod/t24-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+53s         Normal    Created                       pod/t24-1                         Container created
+53s         Normal    Pulled                        pod/t08-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+52s         Warning   FailedMount                   pod/t09-1                         MountVolume.MountDevice failed for volume "pvc-0e670381-7bfb-4083-9f49-cd14f86f0509" : rpc error: code = NotFound desc = Failed to find device path /dev/xvdas. no device path for device "/dev/xvdas" volume "<ebs-volume>" found
+52s         Normal    SuccessfulAttachVolume        pod/t05-1                         AttachVolume.Attach succeeded for volume "pvc-d5dab3da-d0df-4b83-b2a8-67df9cae6e28"
+52s         Warning   FailedMount                   pod/t18-1                         MountVolume.MountDevice failed for volume "pvc-472ceaf4-9352-4423-a1a4-50b837198d0a" : rpc error: code = NotFound desc = Failed to find device path /dev/xvdab. no device path for device "/dev/xvdab" volume "<ebs-volume>" found
+52s         Normal    Started                       pod/t24-1                         Container started
+52s         Normal    Started                       pod/t14-1                         Container started
+52s         Normal    SuccessfulAttachVolume        pod/t10-1                         AttachVolume.Attach succeeded for volume "pvc-1cfd773a-5251-4195-965d-030e659830bb"
+52s         Normal    Started                       pod/t11-1                         Container started
+52s         Normal    SuccessfulAttachVolume        pod/t01-1                         AttachVolume.Attach succeeded for volume "pvc-cd38cc37-fbf4-47a4-9866-f9a57401bab4"
+52s         Normal    Started                       pod/t13-1                         Container started
+52s         Normal    SuccessfulAttachVolume        pod/t02-1                         AttachVolume.Attach succeeded for volume "pvc-5c686176-5fc3-46d1-802e-4a54b6153278"
+52s         Warning   FailedMount                   pod/t15-1                         MountVolume.MountDevice failed for volume "pvc-585bf180-b0ba-43b6-b6d5-05c9da13f5e6" : rpc error: code = NotFound desc = Failed to find device path /dev/xvdaq. no device path for device "/dev/xvdaq" volume "<ebs-volume>" found
+52s         Normal    Started                       pod/t08-1                         Container started
+52s         Warning   FailedMount                   pod/t16-1                         MountVolume.MountDevice failed for volume "pvc-80757295-945f-4257-8f1e-aaf715238bf0" : rpc error: code = NotFound desc = Failed to find device path /dev/xvdac. no device path for device "/dev/xvdac" volume "<ebs-volume>" found
+52s         Warning   FailedMount                   pod/t23-1                         MountVolume.MountDevice failed for volume "pvc-add5fb02-f8c5-4ac5-9190-8fcebedb8c67" : rpc error: code = NotFound desc = Failed to find device path /dev/xvdam. no device path for device "/dev/xvdam" volume "<ebs-volume>" found
+52s         Normal    SuccessfulAttachVolume        pod/t07-1                         AttachVolume.Attach succeeded for volume "pvc-2c1c48ab-a961-4481-b62a-f867efa9e1d8"
+52s         Normal    SuccessfulAttachVolume        pod/t22-1                         AttachVolume.Attach succeeded for volume "pvc-c9cc5f4b-a825-4437-81bc-099784d57db0"
+50s         Warning   FailedCreatePodSandBox        pod/t09-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "57af7358901005b2ef495cbb1511ffb13fdd27b8475ce7336058a00e6e591b83": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+50s         Warning   FailedCreatePodSandBox        pod/t23-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "beb29ae2fa6ab436553604cc1fe2f45c6e19b0c71f87544e0f009873e76a52cc": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+50s         Warning   FailedCreatePodSandBox        pod/t15-1                         Failed to create pod sandbox: rpc error: code = Unknown desc = failed to setup network for sandbox "aeaa8cebcd56d07bdaa8fcd15327a0908fdff90fdd5ce715c3bade7bf26e4d05": plugin type="aws-cni" name="aws-cni" failed (add): add cmd: failed to assign an IP address to container
+49s         Normal    Pulled                        pod/t02-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+49s         Normal    Started                       pod/t22-1                         Container started
+49s         Normal    Created                       pod/t18-1                         Container created
+49s         Normal    Pulled                        pod/t18-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+49s         Normal    Created                       pod/t02-1                         Container created
+49s         Normal    Created                       pod/t10-1                         Container created
+49s         Normal    Pulled                        pod/t10-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+49s         Normal    Created                       pod/t22-1                         Container created
+49s         Normal    Pulled                        pod/t01-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+49s         Normal    Created                       pod/t01-1                         Container created
+49s         Normal    Created                       pod/t16-1                         Container created
+49s         Normal    Pulled                        pod/t22-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+49s         Normal    Pulled                        pod/t07-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+49s         Normal    Created                       pod/t07-1                         Container created
+49s         Normal    Pulled                        pod/t16-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+49s         Normal    Pulled                        pod/t05-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+49s         Normal    Created                       pod/t05-1                         Container created
+49s         Normal    Started                       pod/t05-1                         Container started
+49s         Normal    Started                       pod/t02-1                         Container started
+49s         Normal    Started                       pod/t07-1                         Container started
+48s         Normal    Started                       pod/t16-1                         Container started
+48s         Normal    Started                       pod/t18-1                         Container started
+48s         Normal    Started                       pod/t10-1                         Container started
+48s         Normal    Started                       pod/t01-1                         Container started
+45s         Normal    Pulled                        pod/t01-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+45s         Normal    Created                       pod/t16-1                         Container created
+45s         Normal    Created                       pod/t01-1                         Container created
+45s         Normal    Pulled                        pod/t02-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+45s         Normal    Pulled                        pod/t10-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+45s         Normal    Pulled                        pod/t16-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+45s         Normal    Pulled                        pod/t07-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+45s         Normal    Pulled                        pod/t22-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+45s         Normal    Pulled                        pod/t05-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+45s         Normal    Created                       pod/t18-1                         Container created
+45s         Normal    Pulled                        pod/t18-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+44s         Normal    Created                       pod/t05-1                         Container created
+44s         Normal    Started                       pod/t05-1                         Container started
+44s         Normal    Started                       pod/t01-1                         Container started
+44s         Normal    Started                       pod/t07-1                         Container started
+44s         Normal    Started                       pod/t22-1                         Container started
+44s         Normal    Started                       pod/t10-1                         Container started
+44s         Normal    Started                       pod/t18-1                         Container started
+44s         Normal    Created                       pod/t07-1                         Container created
+44s         Normal    Started                       pod/t02-1                         Container started
+44s         Normal    Created                       pod/t10-1                         Container created
+44s         Normal    Started                       pod/t16-1                         Container started
+44s         Normal    Created                       pod/t02-1                         Container created
+44s         Normal    Created                       pod/t22-1                         Container created
+39s         Normal    Created                       pod/t15-1                         Container created
+39s         Normal    Pulled                        pod/t15-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+39s         Normal    Started                       pod/t15-1                         Container started
+38s         Normal    Created                       pod/t23-1                         Container created
+38s         Normal    Pulled                        pod/t23-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+38s         Normal    Started                       pod/t23-1                         Container started
+37s         Normal    Created                       pod/t15-1                         Container created
+37s         Normal    Created                       pod/t23-1                         Container created
+37s         Normal    Started                       pod/t15-1                         Container started
+37s         Normal    Started                       pod/t23-1                         Container started
+37s         Normal    Pulled                        pod/t15-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+37s         Normal    Pulled                        pod/t23-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+36s         Normal    Started                       pod/t09-1                         Container started
+36s         Normal    Created                       pod/t09-1                         Container created
+36s         Normal    Pulled                        pod/t09-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+35s         Normal    Pulled                        pod/t09-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+35s         Normal    Started                       pod/t09-1                         Container started
+35s         Normal    Created                       pod/t09-1                         Container created

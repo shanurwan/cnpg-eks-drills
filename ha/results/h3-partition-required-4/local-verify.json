@@ -1,0 +1,34 @@
+{
+  "run": "h3-partition-required-4-local",
+  "attempts": 31505,
+  "acked": 5108,
+  "failed": 26353,
+  "ambiguous": 44,
+  "lost_acked": 0,
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {},
+  "ambiguous_present": 0,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "07:53:28.284",
+  "last_event": "08:01:29.921",
+  "outages": null,
+  "error_kinds": {
+    "57P03 the database system is not yet accepting connections": 248,
+    "57P03 the database system is shutting down": 22534,
+    "57P03 the database system is starting up": 336,
+    "connection refused": 3028,
+    "connection reset by peer": 4,
+    "context deadline exceeded": 120,
+    "i/o timeout": 10,
+    "no route to host": 73,
+    "timeout: context deadline exceeded": 44
+  },
+  "ok_latency_ms": {
+    "p100": 15,
+    "p50": 3,
+    "p95": 4,
+    "p99": 5
+  }
+}

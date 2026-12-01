@@ -1,0 +1,173 @@
+LAST SEEN   TYPE      REASON                        OBJECT                            MESSAGE
+46m         Normal    Killing                       pod/ackcheck                      Stopping container ackcheck
+41m         Normal    TaintManagerEviction          pod/ackcheck                      Cancelling deletion of Pod ha/ackcheck
+40m         Normal    Scheduled                     pod/ackcheck                      Successfully assigned ha/ackcheck to ip-10-43-0-138.ap-southeast-2.compute.internal
+40m         Normal    Pulling                       pod/ackcheck                      Pulling image "<ecr>/pg-storage-lab/ackcheck@sha256:6deefcf96e7dd543b8fb3de0e425f35869b37fd89842f6243b50b705a08ea6b4"
+40m         Normal    Pulled                        pod/ackcheck                      Successfully pulled image "<ecr>/pg-storage-lab/ackcheck@sha256:6deefcf96e7dd543b8fb3de0e425f35869b37fd89842f6243b50b705a08ea6b4" in 619ms (619ms including waiting). Image size: 8884612 bytes.
+40m         Normal    Created                       pod/ackcheck                      Container created
+40m         Normal    Started                       pod/ackcheck                      Container started
+39m         Normal    Killing                       pod/ackcheck                      Stopping container ackcheck
+38m         Normal    Pulling                       pod/ackcheck                      Pulling image "<ecr>/pg-storage-lab/ackcheck@sha256:6deefcf96e7dd543b8fb3de0e425f35869b37fd89842f6243b50b705a08ea6b4"
+38m         Normal    Pulled                        pod/ackcheck                      Successfully pulled image "<ecr>/pg-storage-lab/ackcheck@sha256:6deefcf96e7dd543b8fb3de0e425f35869b37fd89842f6243b50b705a08ea6b4" in 458ms (458ms including waiting). Image size: 8884612 bytes.
+38m         Normal    Created                       pod/ackcheck                      Container created
+38m         Normal    Started                       pod/ackcheck                      Container started
+38m         Normal    Provisioning                  persistentvolumeclaim/upg-1       External provisioner is provisioning volume for claim "ha/upg-1"
+38m         Normal    CreatingPodDisruptionBudget   cluster/upg                       Creating PodDisruptionBudget upg-primary
+38m         Normal    CreatingInstance              cluster/upg                       Primary instance (initdb)
+38m         Normal    CreatingRole                  cluster/upg                       Creating Cluster Role
+38m         Normal    WaitForFirstConsumer          persistentvolumeclaim/upg-1       waiting for first consumer to be created before binding
+38m         Normal    CreatingServiceAccount        cluster/upg                       Creating ServiceAccount
+38m         Normal    CreatingPodDisruptionBudget   cluster/upg                       Creating PodDisruptionBudget upg
+38m         Normal    SuccessfulCreate              job/upg-1-initdb                  Created pod: upg-1-initdb-xhtvq
+38m         Normal    ExternalProvisioning          persistentvolumeclaim/upg-1       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+38m         Normal    ProvisioningSucceeded         persistentvolumeclaim/upg-1       Successfully provisioned volume pvc-5cfdc193-dfaf-46c4-9cfb-0429e9e7a5ac
+38m         Normal    Scheduled                     pod/upg-1-initdb-xhtvq            Successfully assigned ha/upg-1-initdb-xhtvq to ip-10-43-13-205.ap-southeast-2.compute.internal
+37m         Normal    SuccessfulAttachVolume        pod/upg-1-initdb-xhtvq            AttachVolume.Attach succeeded for volume "pvc-5cfdc193-dfaf-46c4-9cfb-0429e9e7a5ac"
+37m         Normal    Pulling                       pod/upg-1-initdb-xhtvq            Pulling image "ghcr.io/cloudnative-pg/postgresql:17.12-system-trixie"
+37m         Normal    Started                       pod/upg-1-initdb-xhtvq            Container started
+37m         Normal    Created                       pod/upg-1-initdb-xhtvq            Container created
+37m         Normal    Pulled                        pod/upg-1-initdb-xhtvq            Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+37m         Normal    Started                       pod/upg-1-initdb-xhtvq            Container started
+37m         Normal    Pulled                        pod/upg-1-initdb-xhtvq            Successfully pulled image "ghcr.io/cloudnative-pg/postgresql:17.12-system-trixie" in 15.11s (15.11s including waiting). Image size: 273469967 bytes.
+37m         Normal    Created                       pod/upg-1-initdb-xhtvq            Container created
+37m         Normal    Completed                     job/upg-1-initdb                  Job completed
+37m         Normal    Scheduled                     pod/upg-1                         Successfully assigned ha/upg-1 to ip-10-43-13-205.ap-southeast-2.compute.internal
+37m         Normal    Pulled                        pod/upg-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+37m         Normal    Created                       pod/upg-1                         Container created
+37m         Normal    Started                       pod/upg-1                         Container started
+37m         Normal    Pulled                        pod/upg-1                         Container image "ghcr.io/cloudnative-pg/postgresql:17.12-system-trixie" already present on machine and can be accessed by the pod
+37m         Normal    Started                       pod/upg-1                         Container started
+37m         Normal    Created                       pod/upg-1                         Container created
+37m         Normal    WaitForFirstConsumer          persistentvolumeclaim/upg-2       waiting for first consumer to be created before binding
+37m         Normal    SuccessfulCreate              job/upg-2-join                    Created pod: upg-2-join-tscnk
+37m         Normal    Provisioning                  persistentvolumeclaim/upg-2       External provisioner is provisioning volume for claim "ha/upg-2"
+37m         Normal    ExternalProvisioning          persistentvolumeclaim/upg-2       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+37m         Normal    ProvisioningSucceeded         persistentvolumeclaim/upg-2       Successfully provisioned volume pvc-cfa55828-c276-4713-96e8-ab6a31402618
+37m         Normal    Scheduled                     pod/upg-2-join-tscnk              Successfully assigned ha/upg-2-join-tscnk to ip-10-43-32-235.ap-southeast-2.compute.internal
+37m         Normal    SuccessfulAttachVolume        pod/upg-2-join-tscnk              AttachVolume.Attach succeeded for volume "pvc-cfa55828-c276-4713-96e8-ab6a31402618"
+37m         Normal    Pulled                        pod/upg-2-join-tscnk              Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+37m         Normal    Created                       pod/upg-2-join-tscnk              Container created
+37m         Normal    Started                       pod/upg-2-join-tscnk              Container started
+37m         Normal    Pulling                       pod/upg-2-join-tscnk              Pulling image "ghcr.io/cloudnative-pg/postgresql:17.12-system-trixie"
+37m         Normal    Started                       pod/upg-2-join-tscnk              Container started
+37m         Normal    Created                       pod/upg-2-join-tscnk              Container created
+37m         Normal    Pulled                        pod/upg-2-join-tscnk              Successfully pulled image "ghcr.io/cloudnative-pg/postgresql:17.12-system-trixie" in 6.948s (6.948s including waiting). Image size: 273469967 bytes.
+36m         Normal    Scheduled                     pod/upg-2                         Successfully assigned ha/upg-2 to ip-10-43-32-235.ap-southeast-2.compute.internal
+36m         Normal    Completed                     job/upg-2-join                    Job completed
+36m         Normal    SuccessfulAttachVolume        pod/upg-2                         AttachVolume.Attach succeeded for volume "pvc-cfa55828-c276-4713-96e8-ab6a31402618"
+36m         Normal    Pulled                        pod/upg-2                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+36m         Normal    Started                       pod/upg-2                         Container started
+36m         Normal    Created                       pod/upg-2                         Container created
+36m         Normal    Started                       pod/upg-2                         Container started
+36m         Normal    Created                       pod/upg-2                         Container created
+36m         Normal    Pulled                        pod/upg-2                         Container image "ghcr.io/cloudnative-pg/postgresql:17.12-system-trixie" already present on machine and can be accessed by the pod
+36m         Normal    ExternalProvisioning          persistentvolumeclaim/upg-3       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+36m         Normal    SuccessfulCreate              job/upg-3-join                    Created pod: upg-3-join-5cqq4
+36m         Normal    Provisioning                  persistentvolumeclaim/upg-3       External provisioner is provisioning volume for claim "ha/upg-3"
+36m         Normal    WaitForFirstConsumer          persistentvolumeclaim/upg-3       waiting for first consumer to be created before binding
+36m         Normal    ProvisioningSucceeded         persistentvolumeclaim/upg-3       Successfully provisioned volume pvc-aff6e646-fc16-4c44-b34c-ec4b848e1470
+36m         Normal    Scheduled                     pod/upg-3-join-5cqq4              Successfully assigned ha/upg-3-join-5cqq4 to ip-10-43-29-112.ap-southeast-2.compute.internal
+36m         Normal    SuccessfulAttachVolume        pod/upg-3-join-5cqq4              AttachVolume.Attach succeeded for volume "pvc-aff6e646-fc16-4c44-b34c-ec4b848e1470"
+36m         Normal    Started                       pod/upg-3-join-5cqq4              Container started
+36m         Normal    Created                       pod/upg-3-join-5cqq4              Container created
+36m         Normal    Pulled                        pod/upg-3-join-5cqq4              Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+36m         Normal    Pulling                       pod/upg-3-join-5cqq4              Pulling image "ghcr.io/cloudnative-pg/postgresql:17.12-system-trixie"
+36m         Normal    Started                       pod/upg-3-join-5cqq4              Container started
+36m         Normal    Created                       pod/upg-3-join-5cqq4              Container created
+36m         Normal    Pulled                        pod/upg-3-join-5cqq4              Successfully pulled image "ghcr.io/cloudnative-pg/postgresql:17.12-system-trixie" in 13.663s (13.663s including waiting). Image size: 273469967 bytes.
+35m         Normal    Scheduled                     pod/upg-3                         Successfully assigned ha/upg-3 to ip-10-43-29-112.ap-southeast-2.compute.internal
+35m         Normal    Completed                     job/upg-3-join                    Job completed
+35m         Normal    Pulled                        pod/upg-3                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+35m         Normal    Started                       pod/upg-3                         Container started
+35m         Normal    Created                       pod/upg-3                         Container created
+35m         Normal    Started                       pod/upg-3                         Container started
+35m         Normal    Created                       pod/upg-3                         Container created
+35m         Normal    Pulled                        pod/upg-3                         Container image "ghcr.io/cloudnative-pg/postgresql:17.12-system-trixie" already present on machine and can be accessed by the pod
+32m         Normal    Killing                       pod/upg-2                         Stopping container postgres
+32m         Normal    Killing                       pod/upg-1                         Stopping container postgres
+32m         Normal    Killing                       pod/upg-3                         Stopping container postgres
+32m         Normal    UpdatingPodDisruptionBudget   cluster/upg                       Updating PodDisruptionBudget upg-primary
+32m         Normal    UpdatingPodDisruptionBudget   cluster/upg                       Updating PodDisruptionBudget upg
+32m         Normal    NoPods                        poddisruptionbudget/upg           No matching pods found
+32m         Normal    SuccessfulCreate              job/upg-1-major-upgrade           Created pod: upg-1-major-upgrade-t64nc
+32m         Normal    Scheduled                     pod/upg-1-major-upgrade-t64nc     Successfully assigned ha/upg-1-major-upgrade-t64nc to ip-10-43-13-205.ap-southeast-2.compute.internal
+32m         Normal    Started                       pod/upg-1-major-upgrade-t64nc     Container started
+32m         Normal    Pulled                        pod/upg-1-major-upgrade-t64nc     Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+32m         Normal    Created                       pod/upg-1-major-upgrade-t64nc     Container created
+32m         Normal    Started                       pod/upg-1-major-upgrade-t64nc     Container started
+32m         Normal    Created                       pod/upg-1-major-upgrade-t64nc     Container created
+32m         Normal    Pulled                        pod/upg-1-major-upgrade-t64nc     Container image "ghcr.io/cloudnative-pg/postgresql:17.12-system-trixie" already present on machine and can be accessed by the pod
+32m         Normal    Created                       pod/upg-1-major-upgrade-t64nc     Container created
+32m         Normal    Started                       pod/upg-1-major-upgrade-t64nc     Container started
+32m         Normal    Pulled                        pod/upg-1-major-upgrade-t64nc     Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+32m         Normal    NoPods                        poddisruptionbudget/upg-primary   No matching pods found
+32m         Normal    Completed                     job/upg-1-major-upgrade           Job completed
+32m         Normal    Scheduled                     pod/upg-1                         Successfully assigned ha/upg-1 to ip-10-43-13-205.ap-southeast-2.compute.internal
+32m         Normal    Started                       pod/upg-1                         Container started
+32m         Normal    Created                       pod/upg-1                         Container created
+32m         Normal    Pulled                        pod/upg-1                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+32m         Normal    Started                       pod/upg-1                         Container started
+32m         Normal    Pulled                        pod/upg-1                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+32m         Normal    Created                       pod/upg-1                         Container created
+31m         Normal    Provisioning                  persistentvolumeclaim/upg-2       External provisioner is provisioning volume for claim "ha/upg-2"
+31m         Normal    WaitForFirstConsumer          persistentvolumeclaim/upg-2       waiting for first consumer to be created before binding
+31m         Normal    SuccessfulCreate              job/upg-2-join                    Created pod: upg-2-join-cqftb
+31m         Normal    CreatingInstance              cluster/upg                       Creating instance upg-2
+31m         Normal    ExternalProvisioning          persistentvolumeclaim/upg-2       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+31m         Normal    Scheduled                     pod/upg-2-join-cqftb              Successfully assigned ha/upg-2-join-cqftb to ip-10-43-32-235.ap-southeast-2.compute.internal
+31m         Normal    ProvisioningSucceeded         persistentvolumeclaim/upg-2       Successfully provisioned volume pvc-7430e031-c94a-4064-b637-997b148dc956
+31m         Normal    SuccessfulAttachVolume        pod/upg-2-join-cqftb              AttachVolume.Attach succeeded for volume "pvc-7430e031-c94a-4064-b637-997b148dc956"
+31m         Normal    Started                       pod/upg-2-join-cqftb              Container started
+31m         Normal    Pulled                        pod/upg-2-join-cqftb              Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+31m         Normal    Started                       pod/upg-2-join-cqftb              Container started
+31m         Normal    Created                       pod/upg-2-join-cqftb              Container created
+31m         Normal    Pulled                        pod/upg-2-join-cqftb              Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+31m         Normal    Created                       pod/upg-2-join-cqftb              Container created
+31m         Normal    Scheduled                     pod/upg-2                         Successfully assigned ha/upg-2 to ip-10-43-32-235.ap-southeast-2.compute.internal
+31m         Normal    Completed                     job/upg-2-join                    Job completed
+31m         Normal    Created                       pod/upg-2                         Container created
+31m         Normal    Pulled                        pod/upg-2                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+31m         Normal    Started                       pod/upg-2                         Container started
+31m         Normal    Pulled                        pod/upg-2                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+31m         Normal    Created                       pod/upg-2                         Container created
+31m         Normal    Started                       pod/upg-2                         Container started
+31m         Warning   ProvisioningFailed            persistentvolumeclaim/upg-3       Error saving claim: Operation cannot be fulfilled on persistentvolumeclaims "upg-3": the object has been modified; please apply your changes to the latest version and try again
+31m         Normal    CreatingInstance              cluster/upg                       Creating instance upg-3
+31m         Normal    SuccessfulCreate              job/upg-3-join                    Created pod: upg-3-join-glhl5
+31m         Normal    WaitForFirstConsumer          persistentvolumeclaim/upg-3       waiting for first consumer to be created before binding
+31m         Normal    ExternalProvisioning          persistentvolumeclaim/upg-3       Waiting for a volume to be created either by the external provisioner 'ebs.csi.aws.com' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+31m         Normal    Provisioning                  persistentvolumeclaim/upg-3       External provisioner is provisioning volume for claim "ha/upg-3"
+30m         Normal    ProvisioningSucceeded         persistentvolumeclaim/upg-3       Successfully provisioned volume pvc-6a6c69e5-ca6b-446c-94b9-3c62d2dc3fd9
+30m         Normal    Scheduled                     pod/upg-3-join-glhl5              Successfully assigned ha/upg-3-join-glhl5 to ip-10-43-29-112.ap-southeast-2.compute.internal
+30m         Normal    SuccessfulAttachVolume        pod/upg-3-join-glhl5              AttachVolume.Attach succeeded for volume "pvc-6a6c69e5-ca6b-446c-94b9-3c62d2dc3fd9"
+30m         Normal    Created                       pod/upg-3-join-glhl5              Container created
+30m         Normal    Started                       pod/upg-3-join-glhl5              Container started
+30m         Normal    Started                       pod/upg-3-join-glhl5              Container started
+30m         Normal    Pulled                        pod/upg-3-join-glhl5              Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+30m         Normal    Created                       pod/upg-3-join-glhl5              Container created
+30m         Normal    Pulled                        pod/upg-3-join-glhl5              Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+30m         Normal    Completed                     job/upg-3-join                    Job completed
+30m         Normal    Scheduled                     pod/upg-3                         Successfully assigned ha/upg-3 to ip-10-43-29-112.ap-southeast-2.compute.internal
+30m         Normal    Started                       pod/upg-3                         Container started
+30m         Normal    Pulled                        pod/upg-3                         Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+30m         Normal    Created                       pod/upg-3                         Container created
+30m         Normal    Started                       pod/upg-3                         Container started
+30m         Normal    Pulled                        pod/upg-3                         Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+30m         Normal    Created                       pod/upg-3                         Container created
+10m         Normal    Killing                       pod/ha-3                          Stopping container plugin-barman-cloud
+10m         Normal    Killing                       pod/ha-3                          Stopping container postgres
+10m         Normal    NoPods                        poddisruptionbudget/ha-primary    No matching pods found
+4m54s       Normal    FailoverTarget                cluster/ha                        Failing over from ha-3 to ha-1
+4m54s       Normal    FailingOver                   cluster/ha                        Current primary isn't healthy, initiating a failover from ha-3
+4m34s       Normal    Scheduled                     pod/ha-3                          Successfully assigned ha/ha-3 to ip-10-43-32-235.ap-southeast-2.compute.internal
+4m32s       Normal    SuccessfulAttachVolume        pod/ha-3                          AttachVolume.Attach succeeded for volume "pvc-ec271b74-a542-4594-b91e-d07a5b68ff4d"
+4m26s       Normal    Pulled                        pod/ha-3                          Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+4m26s       Normal    Started                       pod/ha-3                          Container started
+4m26s       Normal    Created                       pod/ha-3                          Container created
+4m25s       Normal    Created                       pod/ha-3                          Container created
+4m25s       Normal    Pulled                        pod/ha-3                          Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+4m25s       Normal    Started                       pod/ha-3                          Container started
+4m23s       Normal    Started                       pod/ha-3                          Container started
+4m23s       Normal    Created                       pod/ha-3                          Container created
+4m23s       Normal    Pulled                        pod/ha-3                          Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+4m14s       Warning   Unhealthy                     pod/ha-3                          Readiness probe failed: HTTP probe failed with statuscode: 500

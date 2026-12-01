@@ -1,0 +1,8 @@
+# epoch | pvc spec | pvc status | allocated | resize status | pvc conditions | df used/avail MiB | pod node | pod ready | cnpg phase
+1796120621 | 10Gi | 10Gi |  |  |  | 4906 5086 | ip-10-43-0-138.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796120642 | 10Gi | 10Gi |  |  |  | ? | ip-10-43-0-138.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796120659 | 10Gi | 10Gi |  |  |  | ? | ip-10-43-0-138.ap-southeast-2.compute.internal | False | Cluster in healthy state
+1796120676 | 10Gi | 10Gi |  |  |  | 4906 5086 | ip-10-43-0-138.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796120695 | 10Gi | 10Gi |  |  |  | 4906 5086 | ip-10-43-0-138.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796120713 | 10Gi | 10Gi |  |  |  | 4906 5086 | ip-10-43-0-138.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796120730 | 10Gi | 10Gi |  |  |  | 4906 5086 | ip-10-43-0-138.ap-southeast-2.compute.internal | True | Cluster in healthy state

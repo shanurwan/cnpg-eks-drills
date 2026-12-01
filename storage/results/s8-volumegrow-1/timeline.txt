@@ -1,0 +1,4 @@
+2026-12-01T05:23:53.308Z start: pg8 on 2Gi, writer8, VolumeGrowPolicy pg8 (grow at 80%, lead time 30m, reserve 1)
+2026-12-01T05:36:48.100Z stopped by hand: the controller over-grew the volume (2Gi -> 8Gi -> 27Gi requested -> 100Gi in 4 min, 3 grows counted where EBS saw 2). Its VolumeGrowPolicy was deleted at 05:32 and this run stopped; the fixes are in operator/ and run 2 tests them. writer8: 754 ok, 0 failed
+2026-12-01T05:37:17.153Z fill: insert 22 refused: Error from server (NotFound): pods "pg8-1" not found 
+2026-12-01T05:37:51.435Z fill: insert 23 refused: Error from server (NotFound): pods "pg8-1" not found 

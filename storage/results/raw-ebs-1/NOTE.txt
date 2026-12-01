@@ -1,0 +1,2 @@
+The attempt labels in timeline.txt ("while previous is modifying", "as soon as previous is optimizing") are the order the script tried them in, not the observed state.
+On an unattached empty volume each grow completed within about 4 s, so every grow here started after the previous one had completed (see the "before grow" lines in run 2). The script now labels attempts by order only.

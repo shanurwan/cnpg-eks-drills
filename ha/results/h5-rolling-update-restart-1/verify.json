@@ -1,0 +1,40 @@
+{
+  "run": "h5-rolling-update-restart-1",
+  "attempts": 187510,
+  "acked": 187458,
+  "failed": 46,
+  "ambiguous": 6,
+  "lost_acked": 0,
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {
+    "canceling the wait for synchronous replication and terminating connection due to administrator command": 6
+  },
+  "ambiguous_present": 6,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "08:26:57.616",
+  "last_event": "08:34:57.581",
+  "outages": [
+    {
+      "from": "08:31:33.473",
+      "to": "08:31:44.803",
+      "seconds": 11.330172,
+      "errors_in_window": 46,
+      "first_error": "57P01 terminating connection due to administrator command"
+    }
+  ],
+  "error_kinds": {
+    "57P01 terminating connection due to administrator command": 2,
+    "connection refused": 9,
+    "failed to connect to `user=app database=app`: 172.20.99.49:5432 (ha-rw): dial error: timeout: context deadline exceeded": 30,
+    "i/o timeout": 5,
+    "unexpected EOF": 6
+  },
+  "ok_latency_ms": {
+    "p100": 2286,
+    "p50": 4,
+    "p95": 5,
+    "p99": 7
+  }
+}

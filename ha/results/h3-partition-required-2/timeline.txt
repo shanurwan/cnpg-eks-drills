@@ -1,0 +1,8 @@
+2026-12-01T05:33:10.584Z replication: ANY 1 ("ha-2","ha-3","ha-1") (SYNC=required)
+2026-12-01T05:33:21.702Z start: primary ha-1 on the node to isolate; local writer on the same node -> ha-1 directly
+2026-12-01T05:33:25.950Z writer started in ackcheck: 8 workers, 50/s total, 11m 
+2026-12-01T05:33:29.918Z local writer started: 4 workers, 20/s
+2026-12-01T05:34:30.000Z fault: node isolated (physical interfaces dropped); time from the start of the kubectl exec that applied the rules (process start 13:34:30 local). That exec never returned: it ran over the network it cut, so the script hung and the rest of this run was done by hand
+2026-12-01T05:39:56.288Z observed before the heal: node NotReady, cluster primary ha-2 (Failing over)
+2026-12-01T05:40:00.837Z healed by rebooting the isolated instance (iptables rules are not persistent); this also restarts the old primary's pod, so the heal is a reboot, not a network repair
+2026-12-01T05:45:26.731Z remote writer: 231109 acked, 0 lost, outage 82.1 s 05:34:35.621 - 05:35:57.714; local writer records lost with the reboot (PARTIAL.txt)

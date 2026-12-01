@@ -1,0 +1,6 @@
+       0        0 DROP       all  --  ens+   *       0.0.0.0/0            0.0.0.0/0           
+     465    27948 KUBE-PROXY-FIREWALL  all  --  *      *       0.0.0.0/0            0.0.0.0/0            ctstate NEW /* kubernetes load balancer firewall */
+       0        0 DROP       all  --  *      ens+    0.0.0.0/0            0.0.0.0/0           
+    3047   194061 KUBE-PROXY-FIREWALL  all  --  *      *       0.0.0.0/0            0.0.0.0/0            ctstate NEW /* kubernetes load balancer firewall */
+       0        0 DROP       all  --  *      ens+    0.0.0.0/0            0.0.0.0/0           
+       0        0 DROP       all  --  ens+   *       0.0.0.0/0            0.0.0.0/0           

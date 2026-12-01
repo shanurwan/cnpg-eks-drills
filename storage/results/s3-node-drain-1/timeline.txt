@@ -1,0 +1,7 @@
+2026-12-01T07:02:30.134Z start: pg-new1-1 on ip-10-43-8-157.ap-southeast-2.compute.internal
+2026-12-01T07:02:30.315Z drain 1: plain kubectl drain, timeout 180s
+2026-12-01T07:05:41.336Z drain 1: did NOT complete:  1 There are pending pods in node "ip-10-43-8-157.ap-southeast-2.compute.internal" when an error occurred: error when evicting pods/"pg-new1-1" -n "drill": global timeout reached: 3m0s; 1 error when evicting pods/"coredns-6b99f66f8d-nlb2l" -n "kube-system" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.; 4 error when evicting pods/"ebs-csi-controller-59bc696fc4-m7zr9" -n "kube-system" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.;
+2026-12-01T07:05:49.535Z maintenance window: inProgress=true reusePVC=true
+2026-12-01T07:06:02.994Z drain 2
+2026-12-01T07:06:09.704Z drain 2: completed (7 s)
+2026-12-01T07:07:30.876Z STOPPED: after drain 2, pg-new1-1 stayed Pending: the heartbeat writer had a required pod anti-affinity against the Postgres pods, and the only other schedulable node ran the writer, so the scheduler refused it there ("didn't satisfy existing pods anti-affinity rules"). A lab artifact. Valid from this run: drain 1 (a plain drain, as a node group upgrade does) was blocked for its whole 180 s by PodDisruptionBudgets: CNPG's primary PDB on the single instance, and the coredns and ebs-csi-controller PDBs. The writer now uses a preferred anti-affinity; the move is measured in run 2.

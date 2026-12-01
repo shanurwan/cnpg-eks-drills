@@ -1,0 +1,33 @@
+# Three instances, one per AZ, on the HA nodes only. Quorum synchronous replication with
+# dataDurability: required: a commit is acknowledged only after at least one standby has it,
+# and writes stop rather than continue unprotected if no standby is available.
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: ha
+  namespace: ha
+spec:
+  instances: 3
+  storage:
+    storageClass: gp3-expand
+    size: 5Gi
+  postgresql:
+    synchronous:
+      method: any
+      number: 1
+      dataDurability: required
+  affinity:
+    enablePodAntiAffinity: true
+    podAntiAffinityType: required
+    topologyKey: topology.kubernetes.io/zone
+    nodeSelector:
+      lab/role: ha
+    tolerations:
+      - key: lab/role
+        operator: Equal
+        value: ha
+        effect: NoSchedule
+  bootstrap:
+    initdb:
+      database: app
+      owner: app

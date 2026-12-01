@@ -1,0 +1,4 @@
+acknowledged before T-1s: 50410, missing from the restore: 0
+rows committed after T+1s present in the restore: 0
+acknowledged within 1 s of T (not judged): 798, of which present: 406
+validation: PASS

@@ -1,0 +1,33 @@
+{
+  "run": "h3-partition-none-1-local",
+  "attempts": 14916,
+  "acked": 5108,
+  "failed": 9804,
+  "ambiguous": 4,
+  "lost_acked": 0,
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {},
+  "ambiguous_present": 0,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "06:51:34.045",
+  "last_event": "06:59:33.996",
+  "outages": null,
+  "error_kinds": {
+    "25006 cannot execute INSERT in a read-only transaction": 5668,
+    "57P03 the database system is not yet accepting connections": 160,
+    "57P03 the database system is shutting down": 112,
+    "57P03 the database system is starting up": 336,
+    "connection refused": 2932,
+    "context deadline exceeded": 421,
+    "i/o timeout": 175,
+    "timeout: context deadline exceeded": 4
+  },
+  "ok_latency_ms": {
+    "p100": 15,
+    "p50": 2,
+    "p95": 2,
+    "p99": 3
+  }
+}

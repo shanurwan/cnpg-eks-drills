@@ -1,0 +1,10 @@
+2026-12-01T07:09:01.268Z start: pg-new1-1 on ip-10-43-8-157.ap-southeast-2.compute.internal
+2026-12-01T07:09:01.431Z drain 1: plain kubectl drain, timeout 180s
+2026-12-01T07:12:11.753Z drain 1: did NOT complete:  1 There are pending pods in node "ip-10-43-8-157.ap-southeast-2.compute.internal" when an error occurred: error when evicting pods/"pg-new1-1" -n "drill": global timeout reached: 3m0s; 35 error when evicting pods/"pg-new1-1" -n "drill" (will retry after 5s): Cannot evict pod as it would violate the pod's disruption budget.; 1 error when evicting pods/"pg-new1-1" -n "drill": global timeout reached: 3m0s;
+2026-12-01T07:12:19.223Z enablePDB: false (the primary's PodDisruptionBudget removed for the drain)
+2026-12-01T07:12:32.785Z drain 2
+2026-12-01T07:12:39.614Z drain 2: completed (7 s)
+2026-12-01T07:13:20.745Z pod Ready on ip-10-43-5-179.ap-southeast-2.compute.internal (41 s after waiting started)
+2026-12-01T07:13:25.026Z writes OK again (4 s after waiting started)
+2026-12-01T07:15:03.925Z collected
+2026-12-01T07:15:04.074Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s3-node-drain-2

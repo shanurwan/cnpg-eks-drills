@@ -1,0 +1,29 @@
+NAMESPACE   LAST SEEN   TYPE      REASON                    OBJECT                                                 MESSAGE
+default     7m14s       Normal    Starting                  node/ip-10-43-0-138.ap-southeast-2.compute.internal    
+default     47s         Normal    Starting                  node/ip-10-43-0-138.ap-southeast-2.compute.internal    
+default     45m         Normal    RegisteredNode            node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal event: Registered Node ip-10-43-13-205.ap-southeast-2.compute.internal in Controller
+default     45m         Normal    RegisteredNode            node/ip-10-43-29-112.ap-southeast-2.compute.internal   Node ip-10-43-29-112.ap-southeast-2.compute.internal event: Registered Node ip-10-43-29-112.ap-southeast-2.compute.internal in Controller
+default     45m         Normal    RegisteredNode            node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal event: Registered Node ip-10-43-32-235.ap-southeast-2.compute.internal in Controller
+default     45m         Normal    RegisteredNode            node/ip-10-43-5-179.ap-southeast-2.compute.internal    Node ip-10-43-5-179.ap-southeast-2.compute.internal event: Registered Node ip-10-43-5-179.ap-southeast-2.compute.internal in Controller
+default     45m         Normal    RegisteredNode            node/ip-10-43-8-157.ap-southeast-2.compute.internal    Node ip-10-43-8-157.ap-southeast-2.compute.internal event: Registered Node ip-10-43-8-157.ap-southeast-2.compute.internal in Controller
+default     9m28s       Normal    NodeNotReady              node/ip-10-43-5-179.ap-southeast-2.compute.internal    Node ip-10-43-5-179.ap-southeast-2.compute.internal status is now: NodeNotReady
+default     9m28s       Normal    Shutdown                  node/ip-10-43-5-179.ap-southeast-2.compute.internal    Shutdown manager detected shutdown event
+default     7m21s       Normal    Starting                  node/ip-10-43-0-138.ap-southeast-2.compute.internal    Starting kubelet.
+default     7m21s       Normal    NodeAllocatableEnforced   node/ip-10-43-0-138.ap-southeast-2.compute.internal    Updated Node Allocatable limit across pods
+default     7m21s       Normal    NodeHasSufficientPID      node/ip-10-43-0-138.ap-southeast-2.compute.internal    Node ip-10-43-0-138.ap-southeast-2.compute.internal status is now: NodeHasSufficientPID
+default     7m21s       Normal    NodeHasNoDiskPressure     node/ip-10-43-0-138.ap-southeast-2.compute.internal    Node ip-10-43-0-138.ap-southeast-2.compute.internal status is now: NodeHasNoDiskPressure
+default     7m21s       Normal    NodeHasSufficientMemory   node/ip-10-43-0-138.ap-southeast-2.compute.internal    Node ip-10-43-0-138.ap-southeast-2.compute.internal status is now: NodeHasSufficientMemory
+default     7m21s       Warning   InvalidDiskCapacity       node/ip-10-43-0-138.ap-southeast-2.compute.internal    invalid capacity 0 on image filesystem
+default     7m18s       Normal    RegisteredNode            node/ip-10-43-0-138.ap-southeast-2.compute.internal    Node ip-10-43-0-138.ap-southeast-2.compute.internal event: Registered Node ip-10-43-0-138.ap-southeast-2.compute.internal in Controller
+default     7m18s       Normal    Synced                    node/ip-10-43-0-138.ap-southeast-2.compute.internal    Node synced successfully
+default     7m10s       Normal    NodeReady                 node/ip-10-43-0-138.ap-southeast-2.compute.internal    Node ip-10-43-0-138.ap-southeast-2.compute.internal status is now: NodeReady
+default     5m32s       Normal    NodeNotSchedulable        node/ip-10-43-8-157.ap-southeast-2.compute.internal    Node ip-10-43-8-157.ap-southeast-2.compute.internal status is now: NodeNotSchedulable
+default     5m19s       Normal    DeletingNode              node/ip-10-43-5-179.ap-southeast-2.compute.internal    Deleting node ip-10-43-5-179.ap-southeast-2.compute.internal because it does not exist in the cloud provider
+default     5m17s       Normal    RemovingNode              node/ip-10-43-5-179.ap-southeast-2.compute.internal    Node ip-10-43-5-179.ap-southeast-2.compute.internal event: Removing Node ip-10-43-5-179.ap-southeast-2.compute.internal from Controller
+default     4m30s       Normal    NodeSchedulable           node/ip-10-43-8-157.ap-southeast-2.compute.internal    Node ip-10-43-8-157.ap-southeast-2.compute.internal status is now: NodeSchedulable
+default     52s         Normal    NodeAllocatableEnforced   node/ip-10-43-0-138.ap-southeast-2.compute.internal    Updated Node Allocatable limit across pods
+default     52s         Normal    NodeHasSufficientPID      node/ip-10-43-0-138.ap-southeast-2.compute.internal    Node ip-10-43-0-138.ap-southeast-2.compute.internal status is now: NodeHasSufficientPID
+default     52s         Normal    NodeHasNoDiskPressure     node/ip-10-43-0-138.ap-southeast-2.compute.internal    Node ip-10-43-0-138.ap-southeast-2.compute.internal status is now: NodeHasNoDiskPressure
+default     52s         Normal    NodeHasSufficientMemory   node/ip-10-43-0-138.ap-southeast-2.compute.internal    Node ip-10-43-0-138.ap-southeast-2.compute.internal status is now: NodeHasSufficientMemory
+default     52s         Normal    Starting                  node/ip-10-43-0-138.ap-southeast-2.compute.internal    Starting kubelet.
+default     51s         Warning   Rebooted                  node/ip-10-43-0-138.ap-southeast-2.compute.internal    Node ip-10-43-0-138.ap-southeast-2.compute.internal has been rebooted, boot id: 3ebe8eed-b5e1-460e-9ff1-8f72266c0207

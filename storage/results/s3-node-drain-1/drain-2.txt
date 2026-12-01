@@ -1,0 +1,5 @@
+node/ip-10-43-8-157.ap-southeast-2.compute.internal already cordoned
+Warning: ignoring DaemonSet-managed Pods: kube-system/aws-node-qlcxv, kube-system/ebs-csi-node-qct99, kube-system/kube-proxy-lpzw5
+evicting pod drill/pg-new1-1
+pod/pg-new1-1 evicted
+node/ip-10-43-8-157.ap-southeast-2.compute.internal drained

@@ -1,0 +1,4 @@
+2026-12-01T09:33:37.077Z start: pg-o1r1 on 2Gi, chart alerts + trend alerts, fill 50 MB every 30 s
+2026-12-01T09:50:07.001Z FULL: first refused write: ERROR:  could not extend file "base/16385/16394.1": No space left on device HINT:  Check free disk space. command terminated with exit code 1 
+2026-12-01T10:05:38.587Z alerts relative to the first refused write: see alerts.txt
+2026-12-01T10:05:49.565Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/observability/results/o1-disk-fill-1

@@ -1,0 +1,82 @@
+LAST SEEN   TYPE      REASON                 OBJECT                          MESSAGE
+60m         Normal    Created                pod/nodeshell-ip-10-43-13-205   Container created
+60m         Normal    Started                pod/nodeshell-ip-10-43-13-205   Container started
+60m         Normal    Pulled                 pod/nodeshell-ip-10-43-13-205   Container image "public.ecr.aws/docker/library/busybox:1.36" already present on machine and can be accessed by the pod
+59m         Normal    Pulled                 pod/ackcheck-local              Container image "<ecr>/pg-storage-lab/ackcheck:v1-20261201045141@sha256:6deefcf96e7dd543b8fb3de0e425f35869b37fd89842f6243b50b705a08ea6b4" already present on machine and can be accessed by the pod
+59m         Normal    Created                pod/ackcheck-local              Container created
+59m         Normal    Started                pod/ackcheck-local              Container started
+57m         Warning   Unhealthy              pod/ha-1                        Liveness probe failed: HTTP probe failed with statuscode: 500
+57m         Normal    Killing                pod/ha-1                        Container postgres failed liveness probe, will be restarted
+57m         Warning   NodeNotReady           pod/ackcheck-local              Node is not ready
+57m         Warning   NodeNotReady           pod/ha-1                        Node is not ready
+57m         Warning   NodeNotReady           pod/nodeshell-ip-10-43-13-205   Node is not ready
+53m         Warning   Unhealthy              pod/ha-1                        Readiness probe failed: HTTP probe failed with statuscode: 500
+52m         Normal    Started                pod/ha-1                        Container started
+52m         Normal    Created                pod/ha-1                        Container created
+52m         Normal    Pulled                 pod/ha-1                        Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+52m         Warning   Unhealthy              pod/ha-1                        Startup probe failed: HTTP probe failed with statuscode: 500
+52m         Normal    Killing                pod/ackcheck-local              Stopping container ackcheck
+52m         Normal    Killing                pod/ha-1                        Stopping container plugin-barman-cloud
+52m         Normal    Killing                pod/ha-1                        Stopping container postgres
+52m         Normal    TaintManagerEviction   pod/ackcheck-local              Marking for deletion Pod ha/ackcheck-local
+52m         Warning   FailedScheduling       pod/ha-1                        0/5 nodes are available: 1 node(s) didn't match Pod's node affinity/selector, 1 node(s) had untolerated taint(s), 1 node(s) were unschedulable, 2 node(s) didn't match PersistentVolume's node affinity. no new claims to deallocate, preemption: 0/5 nodes are available: 5 Preemption is not helpful for scheduling.
+52m         Normal    Scheduled              pod/ha-1                        Successfully assigned ha/ha-1 to ip-10-43-13-205.ap-southeast-2.compute.internal
+52m         Normal    TaintManagerEviction   pod/ha-1                        Cancelling deletion of Pod ha/ha-1
+51m         Normal    Started                pod/ha-1                        Container started
+51m         Normal    Pulled                 pod/ha-1                        Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+51m         Normal    Created                pod/ha-1                        Container created
+51m         Normal    Pulled                 pod/ha-1                        Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+51m         Normal    Created                pod/ha-1                        Container created
+51m         Normal    Started                pod/ha-1                        Container started
+26m         Normal    Killing                pod/nodeshell-ip-10-43-13-205   Stopping container sh
+26m         Normal    Created                pod/nodeshell-ip-10-43-29-112   Container created
+26m         Normal    Started                pod/nodeshell-ip-10-43-29-112   Container started
+26m         Normal    Pulled                 pod/nodeshell-ip-10-43-29-112   Container image "public.ecr.aws/docker/library/busybox:1.36" already present on machine and can be accessed by the pod
+25m         Normal    Started                pod/ackcheck-local              Container started
+25m         Normal    Created                pod/ackcheck-local              Container created
+25m         Normal    Pulled                 pod/ackcheck-local              Container image "<ecr>/pg-storage-lab/ackcheck:v1-20261201045141@sha256:6deefcf96e7dd543b8fb3de0e425f35869b37fd89842f6243b50b705a08ea6b4" already present on machine and can be accessed by the pod
+23m         Normal    Killing                pod/ha-2                        Container postgres failed liveness probe, will be restarted
+23m         Warning   Unhealthy              pod/ha-2                        Liveness probe failed: HTTP probe failed with statuscode: 500
+23m         Warning   NodeNotReady           pod/ha-2                        Node is not ready
+23m         Warning   NodeNotReady           pod/nodeshell-ip-10-43-29-112   Node is not ready
+23m         Warning   NodeNotReady           pod/ackcheck-local              Node is not ready
+23m         Normal    FailoverTarget         cluster/ha                      Failing over from ha-2 to ha-1
+23m         Normal    FailingOver            cluster/ha                      Current primary isn't healthy, initiating a failover from ha-2
+19m         Normal    Started                pod/ha-2                        Container started
+19m         Normal    Created                pod/ha-2                        Container created
+19m         Normal    Pulled                 pod/ha-2                        Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+19m         Warning   Unhealthy              pod/ha-2                        Readiness probe failed: HTTP probe failed with statuscode: 500
+18m         Normal    TaintManagerEviction   pod/ha-2                        Cancelling deletion of Pod ha/ha-2
+13m         Normal    Killing                pod/ackcheck-local              Stopping container ackcheck
+13m         Normal    Killing                pod/nodeshell-ip-10-43-29-112   Stopping container sh
+12m         Normal    Started                pod/nodeshell-ip-10-43-13-205   Container started
+12m         Normal    Created                pod/nodeshell-ip-10-43-13-205   Container created
+12m         Normal    Pulled                 pod/nodeshell-ip-10-43-13-205   Container image "public.ecr.aws/docker/library/busybox:1.36" already present on machine and can be accessed by the pod
+11m         Normal    Started                pod/ackcheck-local              Container started
+11m         Normal    Pulled                 pod/ackcheck-local              Container image "<ecr>/pg-storage-lab/ackcheck:v1-20261201045141@sha256:6deefcf96e7dd543b8fb3de0e425f35869b37fd89842f6243b50b705a08ea6b4" already present on machine and can be accessed by the pod
+11m         Normal    Created                pod/ackcheck-local              Container created
+10m         Warning   Unhealthy              pod/ha-1                        Liveness probe failed: HTTP probe failed with statuscode: 500
+10m         Normal    Killing                pod/ha-1                        Container postgres failed liveness probe, will be restarted
+9m40s       Warning   NodeNotReady           pod/ha-1                        Node is not ready
+9m40s       Warning   NodeNotReady           pod/nodeshell-ip-10-43-13-205   Node is not ready
+9m40s       Warning   NodeNotReady           pod/ackcheck-local              Node is not ready
+9m38s       Normal    FailingOver            cluster/ha                      Current primary isn't healthy, initiating a failover from ha-1
+9m38s       Normal    FailoverTarget         cluster/ha                      Failing over from ha-1 to ha-2
+6m17s       Warning   Unhealthy              pod/ha-1                        Readiness probe failed: HTTP probe failed with statuscode: 500
+5m24s       Normal    Started                pod/ha-1                        Container started
+5m24s       Normal    Created                pod/ha-1                        Container created
+5m24s       Normal    Pulled                 pod/ha-1                        Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+4m40s       Normal    Killing                pod/ha-1                        Stopping container plugin-barman-cloud
+4m40s       Normal    Killing                pod/ha-1                        Stopping container postgres
+4m40s       Normal    TaintManagerEviction   pod/ha-1                        Marking for deletion Pod ha/ha-1
+4m39s       Normal    Scheduled              pod/ha-1                        Successfully assigned ha/ha-1 to ip-10-43-13-205.ap-southeast-2.compute.internal
+4m29s       Normal    Pulled                 pod/ha-1                        Container image "ghcr.io/cloudnative-pg/cloudnative-pg:1.30.2" already present on machine and can be accessed by the pod
+4m29s       Normal    Created                pod/ha-1                        Container created
+4m29s       Normal    Started                pod/ha-1                        Container started
+4m28s       Normal    Pulled                 pod/ha-1                        Container image "ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar:v0.16.0" already present on machine and can be accessed by the pod
+4m28s       Normal    Created                pod/ha-1                        Container created
+4m28s       Normal    Started                pod/ha-1                        Container started
+4m26s       Normal    Pulled                 pod/ha-1                        Container image "ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie" already present on machine and can be accessed by the pod
+4m26s       Normal    Created                pod/ha-1                        Container created
+4m26s       Normal    Started                pod/ha-1                        Container started
+4m19s       Warning   Unhealthy              pod/ha-1                        Readiness probe failed: HTTP probe failed with statuscode: 500

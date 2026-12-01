@@ -1,0 +1,13 @@
+NAMESPACE   LAST SEEN   TYPE     REASON                    OBJECT                                                 MESSAGE
+default     20m         Normal   NodeNotReady              node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeNotReady
+default     16m         Normal   NodeHasSufficientMemory   node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeHasSufficientMemory
+default     16m         Normal   NodeHasNoDiskPressure     node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeHasNoDiskPressure
+default     16m         Normal   NodeHasSufficientPID      node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeHasSufficientPID
+default     16m         Normal   NodeReady                 node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal status is now: NodeReady
+default     6m29s       Normal   NodeNotReady              node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeNotReady
+default     5m4s        Normal   NodeNotSchedulable        node/ip-10-43-8-157.ap-southeast-2.compute.internal    Node ip-10-43-8-157.ap-southeast-2.compute.internal status is now: NodeNotSchedulable
+default     82s         Normal   NodeHasSufficientMemory   node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeHasSufficientMemory
+default     82s         Normal   NodeHasNoDiskPressure     node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeHasNoDiskPressure
+default     82s         Normal   NodeHasSufficientPID      node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeHasSufficientPID
+default     82s         Normal   NodeReady                 node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeReady
+default     39s         Normal   NodeSchedulable           node/ip-10-43-8-157.ap-southeast-2.compute.internal    Node ip-10-43-8-157.ap-southeast-2.compute.internal status is now: NodeSchedulable

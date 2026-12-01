@@ -1,0 +1,22 @@
+# The ackcheck writer, idle until a drill runs it with kubectl exec. It runs on the storage
+# nodes, never on an HA node, so taking an HA node away never takes the writer with it.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: ackcheck
+  namespace: ha
+spec:
+  restartPolicy: Never
+  nodeSelector:
+    eks.amazonaws.com/nodegroup: NODEGROUP
+  containers:
+    - name: ackcheck
+      image: IMAGE
+      command: [sleep, "86400"]
+      env:
+        - name: PGUSER
+          valueFrom: {secretKeyRef: {name: ha-app, key: username}}
+        - name: PGPASSWORD
+          valueFrom: {secretKeyRef: {name: ha-app, key: password}}
+        - name: DATABASE_URL
+          value: postgres://ha-rw:5432/app?sslmode=require&connect_timeout=3

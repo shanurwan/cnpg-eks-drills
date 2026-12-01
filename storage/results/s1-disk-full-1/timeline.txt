@@ -1,0 +1,12 @@
+2026-12-01T04:00:16.772Z start: volume 2Gi, filling
+2026-12-01T04:00:46.911Z fill: 5 inserts done
+2026-12-01T04:01:13.380Z fill: 10 inserts done
+2026-12-01T04:01:30.268Z fill: insert 13 refused: ERROR:  could not extend file "base/16385/16400.1": No space left on device HINT:  Check free disk space. command terminated with exit code 1 
+2026-12-01T04:01:30.388Z full: holding 120s
+2026-12-01T04:03:33.883Z grow: Cluster storage.size set to 3Gi
+2026-12-01T04:18:37.854Z PVC capacity NOT 3Gi after 900 s
+2026-12-01T04:18:50.228Z intervention: Cluster storage.size had no effect for 917 s (CNPG phase "Not enough disk space", PVC still 2Gi); PVC pg-1 patched to 3Gi by hand, the documented workaround
+2026-12-01T04:23:24.450Z writes OK again (287 s after waiting started)
+2026-12-01T04:23:24.696Z writes OK 1191 s after the grow
+2026-12-01T04:25:18.816Z collected
+2026-12-01T04:25:18.958Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/postgres-k8s-storage-drills/results/s1-disk-full-1

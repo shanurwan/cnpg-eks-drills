@@ -1,0 +1,50 @@
+{
+  "run": "h7-plugin-sidecar-change-1",
+  "attempts": 352262,
+  "acked": 351875,
+  "failed": 371,
+  "ambiguous": 16,
+  "lost_acked": 0,
+  "acked_with_syncrep_warning": 0,
+  "lost_with_syncrep_warning": 0,
+  "notices": {
+    "canceling the wait for synchronous replication and terminating connection due to administrator command": 6
+  },
+  "ambiguous_present": 16,
+  "failed_present": 0,
+  "unexpected_rows": 0,
+  "first_event": "06:18:30.338",
+  "last_event": "06:33:47.633",
+  "outages": [
+    {
+      "from": "06:23:40.082",
+      "to": "06:24:06.360",
+      "seconds": 26.278337,
+      "errors_in_window": 121,
+      "first_error": "57P01 terminating connection due to administrator command"
+    },
+    {
+      "from": "06:32:34.000",
+      "to": "06:32:45.295",
+      "seconds": 11.295168,
+      "errors_in_window": 258,
+      "first_error": "57P01 terminating connection due to administrator command"
+    }
+  ],
+  "error_kinds": {
+    "57P01 terminating connection due to administrator command": 10,
+    "57P03 the database system is shutting down": 206,
+    "connection refused": 40,
+    "context canceled": 2,
+    "failed to connect to `user=app database=app`: 172.20.99.49:5432 (ha-rw): dial error: timeout: context deadline exceeded": 91,
+    "i/o timeout": 24,
+    "timeout: context deadline exceeded": 8,
+    "unexpected EOF": 6
+  },
+  "ok_latency_ms": {
+    "p100": 2164,
+    "p50": 4,
+    "p95": 5,
+    "p99": 5
+  }
+}

@@ -1,0 +1,49 @@
+# Heartbeat writer: one insert per second through the pg-rw service, one line per attempt:
+# <epoch ms> ok|err <latency ms> <error>. This is what an application would see.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: writer
+  namespace: drill
+spec:
+  restartPolicy: Never
+  # Preferably off the Postgres node, so draining or stopping that node does not take the
+  # writer too. Preferred, not required: a required rule also stops Postgres from moving onto
+  # the writer's node (S3 run 1). The drills check where both run before they start.
+  affinity:
+    podAntiAffinity:
+      preferredDuringSchedulingIgnoredDuringExecution:
+        - weight: 100
+          podAffinityTerm:
+            labelSelector:
+              matchLabels:
+                cnpg.io/cluster: pg
+            topologyKey: kubernetes.io/hostname
+  containers:
+    - name: writer
+      image: ghcr.io/cloudnative-pg/postgresql:17
+      env:
+        - name: PGHOST
+          value: pg-rw
+        - name: PGDATABASE
+          value: app
+        - name: PGUSER
+          valueFrom: {secretKeyRef: {name: pg-app, key: username}}
+        - name: PGPASSWORD
+          valueFrom: {secretKeyRef: {name: pg-app, key: password}}
+        - name: PGCONNECT_TIMEOUT
+          value: "3"
+      command:
+        - bash
+        - -c
+        - |
+          until psql -Atqc "create table if not exists beat(t timestamptz default clock_timestamp(), pad text)"; do sleep 1; done
+          while :; do
+            s=$(date +%s%3N)
+            if e=$(timeout 5 psql -Atqc "insert into beat(pad) values (repeat('x', 100))" 2>&1); then
+              echo "$s ok $(( $(date +%s%3N) - s ))"
+            else
+              echo "$s err $(( $(date +%s%3N) - s )) $(echo "$e" | tr '\n' ' ' | cut -c1-200)"
+            fi
+            sleep 1
+          done

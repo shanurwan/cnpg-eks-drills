@@ -1,0 +1,8 @@
+NAMESPACE   LAST SEEN   TYPE     REASON           OBJECT                                                 MESSAGE
+default     38m         Normal   RegisteredNode   node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal event: Registered Node ip-10-43-13-205.ap-southeast-2.compute.internal in Controller
+default     38m         Normal   RegisteredNode   node/ip-10-43-29-112.ap-southeast-2.compute.internal   Node ip-10-43-29-112.ap-southeast-2.compute.internal event: Registered Node ip-10-43-29-112.ap-southeast-2.compute.internal in Controller
+default     38m         Normal   RegisteredNode   node/ip-10-43-32-235.ap-southeast-2.compute.internal   Node ip-10-43-32-235.ap-southeast-2.compute.internal event: Registered Node ip-10-43-32-235.ap-southeast-2.compute.internal in Controller
+default     38m         Normal   RegisteredNode   node/ip-10-43-5-179.ap-southeast-2.compute.internal    Node ip-10-43-5-179.ap-southeast-2.compute.internal event: Registered Node ip-10-43-5-179.ap-southeast-2.compute.internal in Controller
+default     38m         Normal   RegisteredNode   node/ip-10-43-8-157.ap-southeast-2.compute.internal    Node ip-10-43-8-157.ap-southeast-2.compute.internal event: Registered Node ip-10-43-8-157.ap-southeast-2.compute.internal in Controller
+default     101s        Normal   Shutdown         node/ip-10-43-5-179.ap-southeast-2.compute.internal    Shutdown manager detected shutdown event
+default     101s        Normal   NodeNotReady     node/ip-10-43-5-179.ap-southeast-2.compute.internal    Node ip-10-43-5-179.ap-southeast-2.compute.internal status is now: NodeNotReady

@@ -1,0 +1,16 @@
+NAMESPACE   LAST SEEN   TYPE      REASON                    OBJECT                                                 MESSAGE
+default     39m         Normal    Starting                  node/ip-10-43-13-205.ap-southeast-2.compute.internal   
+default     46m         Normal    NodeNotReady              node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeNotReady
+default     39m         Normal    NodeAllocatableEnforced   node/ip-10-43-13-205.ap-southeast-2.compute.internal   Updated Node Allocatable limit across pods
+default     39m         Normal    Starting                  node/ip-10-43-13-205.ap-southeast-2.compute.internal   Starting kubelet.
+default     39m         Normal    NodeHasNoDiskPressure     node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeHasNoDiskPressure
+default     39m         Normal    NodeHasSufficientPID      node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeHasSufficientPID
+default     39m         Warning   Rebooted                  node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal has been rebooted, boot id: b49ace67-811e-4c8e-8b3c-6d4699cdd6f3
+default     39m         Normal    NodeNotReady              node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeNotReady
+default     39m         Normal    NodeReady                 node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeReady
+default     39m         Normal    NodeHasSufficientMemory   node/ip-10-43-13-205.ap-southeast-2.compute.internal   Node ip-10-43-13-205.ap-southeast-2.compute.internal status is now: NodeHasSufficientMemory
+default     33m         Normal    NodeNotReady              node/ip-10-43-29-112.ap-southeast-2.compute.internal   Node ip-10-43-29-112.ap-southeast-2.compute.internal status is now: NodeNotReady
+default     28m         Normal    NodeHasSufficientMemory   node/ip-10-43-29-112.ap-southeast-2.compute.internal   Node ip-10-43-29-112.ap-southeast-2.compute.internal status is now: NodeHasSufficientMemory
+default     28m         Normal    NodeHasNoDiskPressure     node/ip-10-43-29-112.ap-southeast-2.compute.internal   Node ip-10-43-29-112.ap-southeast-2.compute.internal status is now: NodeHasNoDiskPressure
+default     28m         Normal    NodeHasSufficientPID      node/ip-10-43-29-112.ap-southeast-2.compute.internal   Node ip-10-43-29-112.ap-southeast-2.compute.internal status is now: NodeHasSufficientPID
+default     28m         Normal    NodeReady                 node/ip-10-43-29-112.ap-southeast-2.compute.internal   Node ip-10-43-29-112.ap-southeast-2.compute.internal status is now: NodeReady

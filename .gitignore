@@ -1,0 +1,10 @@
+.terraform/
+.terraform.lock.hcl.bak
+*.tfstate*
+*.tfvars
+!*.tfvars.example
+tfplan
+kubeconfig*
+.env
+# local logs of drill runs (the results folders hold the record)
+*.log

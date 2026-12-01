@@ -1,0 +1,49 @@
+# epoch | pvc spec | pvc status | allocated | resize status | pvc conditions | df used/avail MiB | pod node | pod ready | cnpg phase
+1796102647 | 2Gi | 2Gi |  |  |  |  64 1867 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102664 | 2Gi | 2Gi |  |  |  |  64 1867 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102682 | 2Gi | 2Gi |  |  |  |  64 1867 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102701 | 2Gi | 2Gi |  |  |  |  64 1867 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102718 | 2Gi | 2Gi |  |  |  |  161 1770 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102737 | 8Gi | 2Gi | 8Gi | ControllerResizeInProgress | Resizing=True  |  161 1770 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102755 | 8Gi | 2Gi | 8Gi | NodeResizePending | Resizing=True FileSystemResizePending=True  |  258 1673 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102772 | 8Gi | 8Gi | 8Gi |  |  |  258 7718 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102789 | 8Gi | 8Gi | 8Gi |  |  |  355 7621 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102807 | 8Gi | 8Gi | 8Gi |  |  |  355 7621 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102827 | 8Gi | 8Gi | 8Gi |  |  |  484 7492 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102845 | 8Gi | 8Gi | 8Gi |  |  |  484 7492 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102863 | 8Gi | 8Gi | 8Gi |  |  |  581 7395 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102880 | 8Gi | 8Gi | 8Gi |  |  |  581 7395 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102897 | 8Gi | 8Gi | 8Gi |  |  |  709 7266 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102914 | 8Gi | 8Gi | 8Gi |  |  |  709 7266 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102931 | 27Gi | 8Gi | 27Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  |  806 7169 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102949 | 27Gi | 8Gi | 27Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  |  886 7089 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102965 | 27Gi | 8Gi | 27Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  |  967 7008 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796102982 | 100Gi | 8Gi | 100Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  |  967 7008 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103000 | 100Gi | 8Gi | 100Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  | 1064 6912 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103018 | 100Gi | 8Gi | 100Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  | 1096 6880 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103036 | 100Gi | 8Gi | 100Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  | 1161 6815 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103054 | 100Gi | 8Gi | 100Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  | 1161 6815 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103072 | 100Gi | 8Gi | 100Gi | ControllerResizeInProgress | Resizing=True ControllerResizeError=True  | 1210 6766 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103090 | 100Gi | 8Gi | 100Gi | NodeResizePending | Resizing=True ControllerResizeError=True FileSystemResizePending=True  | 1210 6766 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103108 | 100Gi | 100Gi | 100Gi |  |  | 1258 99441 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103125 | 100Gi | 100Gi | 100Gi |  |  | 1258 99441 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103143 | 100Gi | 100Gi | 100Gi |  |  | 1307 99392 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103161 | 100Gi | 100Gi | 100Gi |  |  | 1307 99392 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103179 | 100Gi | 100Gi | 100Gi |  |  | 1356 99344 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103197 | 100Gi | 100Gi | 100Gi |  |  | 1372 99328 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103214 | 100Gi | 100Gi | 100Gi |  |  | 1421 99279 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103232 | 100Gi | 100Gi | 100Gi |  |  | 1421 99279 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103250 | 100Gi | 100Gi | 100Gi |  |  | 1470 99230 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103267 | 100Gi | 100Gi | 100Gi |  |  | 1470 99230 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103287 | 100Gi | 100Gi | 100Gi |  |  | 1519 99181 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103307 | 100Gi | 100Gi | 100Gi |  |  | 1552 99148 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103325 | 100Gi | 100Gi | 100Gi |  |  | 1552 99148 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103344 | 100Gi | 100Gi | 100Gi |  |  | 1600 99099 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103364 | 100Gi | 100Gi | 100Gi |  |  | 1600 99099 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103382 | 100Gi | 100Gi | 100Gi |  |  | 1649 99050 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103399 | 100Gi | 100Gi | 100Gi |  |  | 1649 99050 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | Cluster in healthy state
+1796103417 | 100Gi | 100Gi | 100Gi |  |  | 1698 99002 | ip-10-43-8-157.ap-southeast-2.compute.internal | True | ?
+1796103434 |  | ? | ? | ? | ?
+1796103451 |  | ? | ? | ? | ?
+1796103469 |  | ? | ? | ? | ?
+1796103486 |  | ? | ? | ? | ?

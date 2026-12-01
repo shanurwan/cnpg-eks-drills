@@ -1,0 +1,58 @@
+apiVersion: storage.cnpg-eks-drills.io/v1alpha1
+kind: VolumeGrowPolicy
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"storage.cnpg-eks-drills.io/v1alpha1","kind":"VolumeGrowPolicy","metadata":{"annotations":{},"name":"pg8r2","namespace":"drill"},"spec":{"emergencyPercent":95,"growAtPercent":80,"leadTime":"30m","maxSize":"100Gi","minGrowPercent":20,"minLastAfterGrow":"1h","modificationsPer24h":4,"reserve":1,"selector":{"matchLabels":{"cnpg.io/cluster":"pg8r2"}},"targetPercent":60}}
+  creationTimestamp: "2026-12-01T05:39:21Z"
+  generation: 1
+  name: pg8r2
+  namespace: drill
+  resourceVersion: "59235"
+  uid: 35fddaa3-01f9-428e-b9ca-6d63f842f0b8
+spec:
+  emergencyPercent: 95
+  growAtPercent: 80
+  leadTime: 30m
+  maxSize: 100Gi
+  minGrowPercent: 20
+  minLastAfterGrow: 1h
+  modificationsPer24h: 4
+  reserve: 1
+  selector:
+    matchLabels:
+      cnpg.io/cluster: pg8r2
+  targetPercent: 60
+status:
+  conditions:
+  - lastTransitionTime: "2026-12-01T05:39:42Z"
+    message: 1 volumes
+    observedGeneration: 1
+    reason: Reconciled
+    status: "True"
+    type: Ready
+  - lastTransitionTime: "2026-12-01T05:39:42Z"
+    message: ""
+    observedGeneration: 1
+    reason: None
+    status: "False"
+    type: GrowBlocked
+  observedGeneration: 1
+  volumes:
+  - appliedSize: 11Gi
+    budgetLeft: 2
+    capacity: 11531476992
+    decision: None
+    growthPerHour: 5314162624
+    lastGrow: "2026-12-01T05:49:43Z"
+    modifications:
+    - "2026-12-01T05:46:43Z"
+    - "2026-12-01T05:51:43Z"
+    name: pg8r2-1
+    rateFrom: "2026-12-01T06:19:46Z"
+    rateFromUsed: 4204216320
+    reason: 37.2% used, full in 1h22m0s
+    requestSize: 11Gi
+    sampledAt: "2026-12-01T06:21:46Z"
+    used: 4289900544
+    usedPercent: 37
