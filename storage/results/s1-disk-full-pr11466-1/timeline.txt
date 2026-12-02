@@ -8,4 +8,4 @@
 2026-12-01T09:15:43.780Z writes OK again (11 s after waiting started)
 2026-12-01T09:15:43.972Z writes OK 80 s after the grow
 2026-12-01T09:17:40.199Z collected
-2026-12-01T09:17:40.320Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s1-disk-full-pr11466-1
+2026-12-01T09:17:40.320Z done: storage/results/s1-disk-full-pr11466-1

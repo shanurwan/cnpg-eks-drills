@@ -19,7 +19,7 @@ meet: lost pods and nodes, network partitions, full disks, volume growth, node d
 snapshots and from object storage, a disabled encryption key, plugin upgrades. Every run had a
 writer recording each acknowledged write, and afterwards every acknowledged write was looked up
 again. Three results stand out. <b>A partitioned primary with asynchronous replication, CNPG's
-default, acknowledged 16,892 writes that were then lost</b>; synchronous replication with
+default, acknowledged 211 s of writes (16,892) that were then lost</b> to a client that could still reach it; synchronous replication with
 <code>dataDurability: required</code> lost none. <b>EBS allows four modifications per volume per 24 h</b>,
 and growing a volume that is already full can be refused for the rest of the day. <b>On a full disk,
 raising <code>storage.size</code> had no effect</b> until the PVC was patched by hand; an open pull
@@ -30,22 +30,22 @@ request fixes this, and with it the database was writable 80 s after the change.
 <table>
 <tr><th>Failure</th><th>Outcome</th><th></th></tr>
 <tr><td>Primary partitioned 300 s, client on its node keeps writing</td>
-    <td class="n">async: 16,892 lost · async + <code>smartShutdownTimeout: 0</code>: 2,488 · sync: 0 · async on 1.31.0-rc1: 744</td>
+    <td class="n">async: 16,892 lost (211 s) · async + <code>smartShutdownTimeout: 0</code>: 2,488 · sync: 0 · async on 1.31.0-rc1: 744–992 (9–12 s); the writer through the <code>-rw</code> Service: 0 in every run</td>
     <td><a href="replay.html?d=h3-async">replay</a> · <a href="replay.html?d=h3-async-131">1.31</a></td></tr>
 <tr><td>Primary pod force-deleted</td><td class="n">23.7 s outage, 0 of 134,540 lost</td><td><a href="replay.html?d=h1-pod-delete">replay</a></td></tr>
-<tr><td>Primary node force-stopped</td><td class="n">25.1 s outage, 0 of 229,925 lost</td><td><a href="replay.html?d=h2-node-stop">replay</a></td></tr>
+<tr><td>Primary's instance stopped (EC2 force stop, then terminated by the health check)</td><td class="n">25.1 s outage, 0 of 229,925 lost</td><td><a href="replay.html?d=h2-node-stop">replay</a></td></tr>
 <tr><td>Planned switchover</td><td class="n">8.8 s, 0 lost</td><td><a href="replay.html?d=h4-switchover">replay</a></td></tr>
 <tr><td>Primary lost while the operator is down</td><td class="n">no failover until it returns: 337.7 s</td><td><a href="replay.html?d=h6-operator-down">replay</a></td></tr>
 <tr><td>Rolling restart for a configuration change</td><td class="n">11.3 s in place, 6.5 s with switchover</td><td><a href="replay.html?d=h5-switchover">replay</a></td></tr>
 <tr><td>Major upgrade 17 → 18</td><td class="n">101.8 s offline, data identical</td><td><a href="replay.html?d=u1-major-upgrade">replay</a></td></tr>
 <tr><td>Disk full, <code>storage.size</code> raised (1.30.2)</td><td class="n">21.8 min of failed writes; no effect until the PVC was patched</td><td><a href="replay.html?d=s1-disk-full">replay</a></td></tr>
 <tr><td>Same, with PR #11466</td><td class="n">writable 80 s after the change</td><td><a href="replay.html?d=s1-disk-full-pr11466">replay</a></td></tr>
-<tr><td>Fifth EBS modification in 24 h (the grow a full disk needed)</td><td class="n">refused for 23.5 h; recovered via snapshot to a new volume in 354 s</td><td><a href="#fig2">figure</a> · <a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/storage/results/s2b-locked-out-recovery-1">data</a></td></tr>
+<tr><td>Fifth EBS modification in 24 h (the grow a full disk needed)</td><td class="n">refused until 23.5 h after the first change (AWS's "wait until"); recovered via snapshot to a new volume in 354 s</td><td><a href="#fig2">figure</a> · <a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/storage/results/s2b-locked-out-recovery-1">data</a></td></tr>
 <tr><td>Same fill as the disk-full drill, with a budget-aware grow controller</td><td class="n">0 failed writes of 2,474</td><td><a href="replay.html?d=s8-volumegrow">replay</a></td></tr>
 <tr><td>Read of a volume restored from a snapshot</td><td class="n">814 s first read; 154 s with provisioned initialization</td><td><a href="#fig5">figure</a> · <a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/storage/results/s5-snapshot-restore-1">data</a></td></tr>
 <tr><td>Single-instance node drained / stopped / kernel panic</td><td class="n">38 s / 80 s / 50 s</td><td><a href="replay.html?d=s3-drain">drain</a> · <a href="replay.html?d=s4-panic">panic</a></td></tr>
-<tr><td>Point-in-time recovery to before a <code>DELETE</code></td><td class="n">exact: every earlier write present, nothing later</td><td><a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/backup-restore/results/b2-pitr-1/pitr-check.txt">check</a> · <a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/backup-restore/results/b2-pitr-1">data</a></td></tr>
-<tr><td>Full disk, CNPG chart alerts</td><td class="n">critical alert never fired; "cluster offline" after 6 min</td><td><a href="#fig7">figure</a> · <a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/observability/results/o1-disk-fill-1">data</a></td></tr>
+<tr><td>Point-in-time recovery to before a <code>DELETE</code></td><td class="n">every write acknowledged more than 1 s before T present, none committed after T + 1 s</td><td><a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/backup-restore/results/b2-pitr-1/pitr-check.txt">check</a> · <a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/backup-restore/results/b2-pitr-1">data</a></td></tr>
+<tr><td>Full disk, CNPG chart alerts</td><td class="n">disk alerts resolved while the disk was still full; "cluster offline" after 6 min</td><td><a href="#fig7">figure</a> · <a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/observability/results/o1-disk-fill-1">data</a></td></tr>
 <tr><td>24 one-instance clusters, one of two nodes drained</td><td class="n">19 of 24 down until capacity returned</td><td><a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/fleet/results/f1-density-drain-1/FINDINGS.txt">findings</a> · <a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/fleet/results/f1-density-drain-1">data</a></td></tr>
 <tr><td>Whole cluster lost, restored from S3</td><td class="n">87 s to writable; the last ~73 s of acknowledged writes (not yet archived) lost</td><td><a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/backup-restore/results/b1-restore-now-2/timeline.txt">timeline</a> · <a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/backup-restore/results/b1-restore-now-2">data</a></td></tr>
 <tr><td>KMS key disabled</td><td class="n">running database unaffected; a moved pod and new volumes stuck until the key returned, then ~4.5 min to recover</td><td><a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/storage/results/s6-encryption-2/timeline.txt">timeline</a> · <a href="https://github.com/shanurwan/cnpg-eks-drills/tree/main/storage/results/s6-encryption-2">data</a></td></tr>
@@ -55,8 +55,9 @@ request fixes this, and with it the database was writable 80 s after the change.
 <h2>1. Split brain under asynchronous replication</h2>
 <p>The primary's node lost all traffic on its physical network interfaces for 300 s: no route to
 the other availability zones, the API server or S3. Pods on the same node could still talk to each
-other, so a client in the same zone kept writing to the old primary while a standby was promoted on
-the other side.</p>
+other, so a client on that node, connected straight to the pod, kept writing to the old primary while a
+standby was promoted on the other side. The main writer, going through the <code>-rw</code> Service from
+another node, lost nothing in any run.</p>
 <figure id="fig1">
   <img src="figures/split-brain.png" alt="Acknowledged writes lost under partition, by replication setting">
   <figcaption><b>Figure 1.</b> Acknowledged writes lost by a client next to the isolated primary. Asynchronous
@@ -117,7 +118,7 @@ to expire (<a href="replay.html?d=h3-async-131">replay</a>,
 <p>Losing the primary while the CloudNativePG operator is down is a different failure: failover is the
 operator's job, so the two healthy standbys were never promoted. With the default single operator replica,
 the outage lasted as long as the operator was gone (<a href="replay.html?d=h6-operator-down">replay</a>).
-For changes that restart every instance, a switchover to an already-restarted standby halved the outage
+For changes that restart every instance, a switchover to an already-restarted standby cut the outage from 11.3 s to 6.5 s
 (<a href="replay.html?d=h5-restart">in place</a>, <a href="replay.html?d=h5-switchover">switchover</a>).</p>
 
 <h2>4. What the alerts say</h2>
@@ -125,7 +126,7 @@ For changes that restart every instance, a switchover to an already-restarted st
   <img src="figures/o1-disk-alerts.png" alt="Alert timing on a filling disk">
   <figcaption><b>Figure 7.</b> A 2 GiB volume filling at about 6 GB/h, alerts from the CloudNativePG Helm
   chart and two trend rules. The trend rules fired 7 and 5 minutes before the disk was full; the chart's
-  warning 1 minute before; its critical alert never fired. Once Postgres crash-looped, the kubelet stopped
+  warning 1 minute before; its critical alert never fired (the volume was above 90% for less than the rule's 5 min <code>for</code>). Once Postgres crash-looped, the kubelet stopped
   reporting the volume's metrics, so every disk alert resolved while the disk was still full, and the page
   that remained was "cluster offline", six minutes in.</figcaption>
 </figure>

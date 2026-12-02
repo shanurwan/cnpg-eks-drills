@@ -4,4 +4,4 @@
 2026-12-01T08:31:41.956Z rollout done 217 s after the change, primary ha-2
 2026-12-01T08:35:14.261Z verify (ackcheck): {  "run": "h5-rolling-update-restart-1",  "attempts": 187510,  "acked": 187458,  "failed": 46,  "ambiguous": 6,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {    "canceling the wait for synchronous replication and terminating connection due to administrator command": 6  },  "ambiguous_present": 6,  "failed_present": 0,  "unexpected_rows": 0,  "fi
 2026-12-01T08:35:39.946Z collected
-2026-12-01T08:35:40.083Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/ha/results/h5-rolling-update-restart-1
+2026-12-01T08:35:40.083Z done: ha/results/h5-rolling-update-restart-1

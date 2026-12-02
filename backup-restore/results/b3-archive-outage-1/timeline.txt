@@ -5,4 +5,4 @@
 2026-12-01T10:09:09.955Z backlog archived 77 s after the fix
 2026-12-01T10:14:12.025Z verify (ackcheck): {  "run": "b3-archive-outage-1",  "attempts": 1712560,  "acked": 1712560,  "failed": 0,  "ambiguous": 0,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 0,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "09:55:45.124",  "last_event": "10:13:45.114",  "outages": null,  "error_kinds": {},  "ok_latency_ms": {    
 2026-12-01T10:14:45.106Z collected
-2026-12-01T10:14:45.263Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/backup-restore/results/b3-archive-outage-1
+2026-12-01T10:14:45.263Z done: backup-restore/results/b3-archive-outage-1

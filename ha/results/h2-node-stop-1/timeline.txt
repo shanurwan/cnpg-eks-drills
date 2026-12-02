@@ -5,7 +5,7 @@
 2026-12-01T05:17:05.761Z verify (ackcheck): {  "run": "h2-node-stop-1",  "attempts": 230141,  "acked": 229925,  "failed": 200,  "ambiguous": 16,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 8,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "05:06:48.538",  "last_event": "05:16:48.497",  "outages": [    {      "from": "05:10:23.225",      "to": "05:10
 2026-12-01T05:18:25.749Z 3 instances ready 76 s after the instance was started again
 2026-12-01T05:18:50.610Z collected
-2026-12-01T05:18:50.721Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/ha/results/h2-node-stop-1
+2026-12-01T05:18:50.721Z done: ha/results/h2-node-stop-1
 2026-12-01T05:46:00.000Z correction (from the Auto Scaling activity log and ackcheck, added after the run):
   - 05:08:22 the forced stop was requested, but writes through the primary kept being acknowledged until 05:10:23: the instance had not halted
   - 05:10:04 the node group's EC2 health check took the stopping instance out of service and terminated it; 05:10:05 a replacement was launched

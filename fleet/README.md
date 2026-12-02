@@ -21,8 +21,8 @@ no outage duration is claimed.
 tenants offline. Surge capacity first (EKS managed node group upgrades add nodes before draining;
 manual drains and node failures do not), size pools with headroom for the largest node, and expect
 every single-instance cluster's PDB, inside or outside the fleet, to hold a drain. With VPC CNI
-prefix delegation (more pods per node) the EBS attachment limit (31 here, shared with network
-interfaces on Nitro instances) becomes the next ceiling.
+prefix delegation (more pods per node) the EBS attachment limit (31 here, as the EBS CSI driver reports
+it for this instance type) becomes the next ceiling.
 
 **A related drift seen in the same cluster.** The EKS add-ons (EBS CSI controller, snapshot controller,
 CoreDNS) ask for their two replicas on different nodes only as a preference. After the drills' drains

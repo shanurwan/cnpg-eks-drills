@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Removes identifiers of the AWS account the drills ran in from everything that would be
 # committed: account ID, ECR registry host, KMS key ARNs, EC2 instance/volume/snapshot IDs,
-# public IPs of the operator's workstation. Then fails if any of them is still found.
+# public IPs of the operator's workstation, local paths of the checkout. Then fails if any of them is still found.
 #
 #   scripts/scrub.sh            # rewrite in place, then check
 #   scripts/scrub.sh --check    # check only
@@ -25,6 +25,7 @@ if [ "${1:-}" != --check ]; then
       -e 's#\bi-[0-9a-f]{17}\b#<instance>#g' \
       -e 's#\bvol-[0-9a-f]{17}\b#<ebs-volume>#g' \
       -e 's#\bsnap-[0-9a-f]{17}\b#<ebs-snapshot>#g' \
+      -e 's#(/[a-z]|[A-Za-z]:)/Users/[^"]*/project/[a-z0-9-]+/##g' \
       "$f"
     for ip in $ips; do sed -i "s#${ip//./\\.}#<admin-ip>#g" "$f"; done
   done
@@ -37,6 +38,7 @@ check '\bi-[0-9a-f]{17}\b' "instance ID"
 check '\bvol-[0-9a-f]{17}\b' "volume ID"
 check 'arn:aws:kms:[a-z0-9-]+:[0-9]{12}:' "KMS ARN"
 check '@gmail\.com|@yahoo\.' "email address"
+check '[A-Za-z]:/Users/|/c/Users/' "local path"
 for ip in $ips; do check "${ip//./\\.}" "admin IP"; done
 [ "$bad" = 0 ] && echo "scrub check: clean" || { echo "scrub check: FAILED" >&2; exit 1; }
 for f in $(git ls-files -co --exclude-standard | grep '\.gz$'); do

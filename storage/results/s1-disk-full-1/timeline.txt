@@ -9,4 +9,4 @@
 2026-12-01T04:23:24.450Z writes OK again (287 s after waiting started)
 2026-12-01T04:23:24.696Z writes OK 1191 s after the grow
 2026-12-01T04:25:18.816Z collected
-2026-12-01T04:25:18.958Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/postgres-k8s-storage-drills/results/s1-disk-full-1
+2026-12-01T04:25:18.958Z done: results/s1-disk-full-1

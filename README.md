@@ -1,8 +1,9 @@
 # cnpg-eks-drills
 
 What happens to PostgreSQL on Amazon EKS when the usual things go wrong, measured with
-CloudNativePG. Every drill runs a writer that records each acknowledged write, and afterwards every
-acknowledged write is looked up again.
+CloudNativePG. The HA and backup drills run a writer that records each acknowledged write,
+and afterwards every acknowledged write is looked up again; the storage drills use a 1/s heartbeat
+writer instead (see each folder's README for what was verified).
 
 **Site with interactive replays: <https://shanurwan.github.io/cnpg-eks-drills/site/>**
 
@@ -10,17 +11,17 @@ acknowledged write is looked up again.
 
 | | Finding | Numbers |
 |---|---|---|
-| HA | A partitioned primary with asynchronous replication (CNPG's default) keeps acknowledging writes from clients that can still reach it | **16,892** acknowledged writes lost; 2,488 with `smartShutdownTimeout: 0`; **0** with `dataDurability: required` |
+| HA | A partitioned primary with asynchronous replication (CNPG's default) keeps acknowledging writes from clients that can still reach it directly (here a client on the same node; the writer through the `-rw` Service lost 0 in every run) | **211 s** of acknowledged writes lost (16,892); 2,488 with `smartShutdownTimeout: 0`; **0** with `dataDurability: required` |
 | HA | Losing the primary while the CNPG operator is down: no failover until the operator returns | 337.7 s outage (vs 23.7 s with the operator up) |
 | HA | Failover, switchover, rolling changes, major upgrade | 23.7 s pod loss, 25.1 s node loss, 8.8 s switchover, 6.5–11.3 s rolling change, 101.8 s major upgrade; 0 acknowledged writes lost |
-| Storage | EBS allows 4 modifications per volume per 24 h, size and IOPS changes together; the grow a full disk needed was refused | locked out 23.5 h; recovered via snapshot to a new volume in 354 s |
+| Storage | EBS allows 4 modifications per volume per 24 h, size and IOPS changes together; the grow a full disk needed was refused | refused until 23.5 h after the first change (AWS's own "wait until" time); recovered via snapshot to a new volume in 354 s |
 | Storage | On a full disk, raising `storage.size` does nothing in CNPG 1.30.2 | 21.8 min of failed writes; **80 s** with [PR #11466](https://github.com/cloudnative-pg/cloudnative-pg/pull/11466) |
 | Storage | A grow controller that respects the EBS budget, in Go ([operator/](operator)) | same fill: 0 failed writes of 2,474 |
 | Storage | First read of a volume restored from a snapshot | 814 s; 154 s with `volumeInitializationRate` |
 | Storage | KMS key disabled | running database unaffected; moved pods and new volumes stuck, errors do not mention KMS |
 | Backup | Whole cluster lost, restored from S3 | writable in 87 s; acknowledged writes from the last ~73 s (not yet archived) lost |
-| Backup | Point-in-time recovery to before a `DELETE` | exact: 50,410 earlier writes present, nothing later |
-| Alerts | Full disk: the CNPG chart's critical disk alert never fired, the disk alerts resolved while the disk was full, the page was "cluster offline" after 6 min | trend alerts fired 5–7 min before the disk filled |
+| Backup | Point-in-time recovery to before a `DELETE` | all 50,410 writes acknowledged more than 1 s before T present, none committed more than 1 s after T |
+| Alerts | Full disk: the disk alerts resolved while the disk was still full (the kubelet stopped reporting the volume), the page was "cluster offline" after 6 min; the chart's critical alert never fired (on this small, fast-filling volume it was above 90% for less than its 5 min `for`) | trend alerts fired 5–7 min before the disk filled |
 | Alerts | WAL archiving broken for 10 min: no CNPG chart alert | only the docs-sample rule fired (105 s); 864 MiB of WAL piled up |
 | Fleet | 24 single-instance clusters on two nodes, one node drained | 19 of 24 clusters down: the other node hit its 29-pod limit before the 31-volume limit |
 

@@ -14,4 +14,4 @@ validation: FAILED, copies differ
 2026-12-01T07:00:15.173Z correction: the FAILED line above is a bug in the check (its awk field separator split on spaces); all 5 reads have 4300000 rows and checksum f54c54a05920a72d43ff0dd580d8b3f3 (reads.txt). validation: PASS, every copy matches the source
 2026-12-01T07:01:04.258Z collected
 2026-12-01T07:02:02.552Z collected
-2026-12-01T07:02:02.711Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s5-snapshot-restore-1
+2026-12-01T07:02:02.711Z done: storage/results/s5-snapshot-restore-1

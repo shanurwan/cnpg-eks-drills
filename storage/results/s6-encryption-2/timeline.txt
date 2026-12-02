@@ -19,4 +19,4 @@
 2026-12-01T08:48:47.070Z C: new volume probe Ready 278 s after the key was enabled
 2026-12-01T08:51:34.476Z C: validation: rows and checksum still match after the outage
 2026-12-01T08:52:46.042Z collected
-2026-12-01T08:52:46.267Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s6-encryption-2
+2026-12-01T08:52:46.267Z done: storage/results/s6-encryption-2

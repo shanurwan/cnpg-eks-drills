@@ -44,7 +44,7 @@ start_observer() {
 # $1 pod, $2 duration (e.g. 10m), $3 extra flags. Runs in the background inside the pod.
 ack_start() {
   k exec "$1" -- sh -c "rm -rf /tmp/$run; mkdir -p /tmp/$run; nohup /ko-app/ackcheck run -run $run -workers ${WORKERS:-8} -rate ${RATE:-50} -timeout 2s -duration $2 -out /tmp/$run ${3:-} > /tmp/$run/run.log 2>&1 &"
-  log "writer started in $1: ${WORKERS:-8} workers, ${RATE:-50}/s total, $2 ${3:-}"
+  log "writer started in $1: ${WORKERS:-8} workers, ${RATE:-50}/s per worker, $2 ${3:-}"
 }
 ack_stop() { # $1 pod; SIGINT makes ackcheck flush its record and exit. pidof matches the process
   # name, so it cannot match the shell running it (pkill -f did, and killed that shell).

@@ -6,4 +6,4 @@
 2026-12-01T09:47:40.455Z restored cluster accepts writes
 2026-12-01T09:47:57.596Z verify (ackcheck): {  "run": "b1-restore-switched-1",  "attempts": 95984,  "acked": 95984,  "failed": 0,  "ambiguous": 0,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 0,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "09:41:21.659",  "last_event": "09:45:21.571",  "outages": null,  "error_kinds": {},  "ok_latency_ms": {    "p
 2026-12-01T09:48:18.057Z collected
-2026-12-01T09:48:18.205Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/backup-restore/results/b1-restore-switched-1
+2026-12-01T09:48:18.205Z done: backup-restore/results/b1-restore-switched-1

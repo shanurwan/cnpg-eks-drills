@@ -17,4 +17,4 @@
 2026-12-01T05:04:55.353Z PVC capacity NOT 8Gi after 1200 s
 2026-12-01T05:05:27.006Z writes NOT OK after 30 s
 2026-12-01T05:06:26.994Z collected
-2026-12-01T05:06:27.104Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s2-grow-budget-1
+2026-12-01T05:06:27.104Z done: storage/results/s2-grow-budget-1

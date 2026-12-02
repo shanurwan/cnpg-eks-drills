@@ -12,4 +12,4 @@
 2026-12-01T12:41:43.319Z verify failed in ackcheck-local
 2026-12-01T12:41:52.568Z verify (ackcheck-local): {  "run": "h3-partition-none-1.31.0-rc1-1-local",  "attempts": 38400,  "acked": 5980,  "failed": 32420,  "ambiguous": 0,  "lost_acked": 864,  "lost_acked_sample": [    "0/1280",    "2/1280",    "3/1280",    "1/1280",    "2/1281",    "1/1281",    "0/1281",    "3/1281",    "3/1282",    "1/1282",    "0/1282",    "2/1282",    "2/1283",    "1/1283",    "3/1283",    "0/1283",    "2/1284",    "0/1284",  
 2026-12-01T12:42:18.470Z collected
-2026-12-01T12:42:18.647Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/ha/results/h3-partition-none-1.31.0-rc1-1
+2026-12-01T12:42:18.647Z done: ha/results/h3-partition-none-1.31.0-rc1-1

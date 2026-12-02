@@ -10,4 +10,4 @@
 2026-12-01T13:23:48.680Z verify (ackcheck): {  "run": "h3-partition-required-1.31.0-rc1-1",  "attempts": 235015,  "acked": 234710,  "failed": 297,  "ambiguous": 8,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 1,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "13:12:32.178",  "last_event": "13:23:32.150",  "outages": [    {      "from": "13:13:39.986"
 2026-12-01T13:24:05.284Z verify (ackcheck-local): {  "run": "h3-partition-required-1.31.0-rc1-1-local",  "attempts": 37428,  "acked": 5136,  "failed": 32264,  "ambiguous": 28,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {    "canceling the wait for synchronous replication and terminating connection due to administrator command": 4  },  "ambiguous_present": 0,  "failed_present": 0,  "unexpected_
 2026-12-01T13:24:31.417Z collected
-2026-12-01T13:24:31.560Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/ha/results/h3-partition-required-1.31.0-rc1-1
+2026-12-01T13:24:31.560Z done: ha/results/h3-partition-required-1.31.0-rc1-1

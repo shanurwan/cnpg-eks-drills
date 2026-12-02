@@ -115,7 +115,7 @@ for rid, title, d, extra in [
     ("h3-sync", "Partition of the primary, synchronous replication (dataDurability: required)", "h3-partition-required-4", {}),
     ("h3-async-smart0", "Partition of the primary, asynchronous, smartShutdownTimeout: 0", "h3-partition-none-smart0-1", {}),
     ("h1-pod-delete", "Primary pod force-deleted", "h1-primary-loss-delete-1", {}),
-    ("h2-node-stop", "Primary node force-stopped", "h2-node-stop-1", {}),
+    ("h2-node-stop", "Primary's instance stopped (EC2 force stop)", "h2-node-stop-1", {}),
     ("h4-switchover", "Planned switchover", "h4-switchover-1", {}),
     ("h5-restart", "Rolling restart for a configuration change, primary restarted in place", "h5-rolling-update-restart-1", {}),
     ("h5-switchover", "Rolling restart for a configuration change, switchover", "h5-rolling-update-switchover-2", {}),

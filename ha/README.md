@@ -14,7 +14,9 @@ there.
 **A primary that is cut off from the cluster but not from its clients keeps acknowledging writes,
 and with asynchronous replication those writes are thrown away.** H3 isolates the primary's node
 from the other AZs and the API server for 300 s, while a client on the same node keeps writing to
-it directly (the application in the same AZ).
+it directly, by pod IP. That stands for any client that can still reach the old primary: one on the
+same node or behind the same partition, or one holding a connection opened before the switch. The
+main writer, going through the `-rw` Service from another node, lost **0** in every run.
 
 | Replication | `smartShutdownTimeout` | Acknowledged by the isolated primary | Lost |
 |---|---|---|---|
@@ -27,8 +29,12 @@ neither the API server nor the other instances (about 31 s here). The kubelet th
 *smart* shutdown, which refuses new connections but lets open sessions keep committing until
 `smartShutdownTimeout` (180 s by default; [CNPG docs](https://cloudnative-pg.io/documentation/current/instance_manager/#primary-isolation)).
 31 + 180 = 211. With `smartShutdownTimeout: 0` only the detection time is left. With synchronous
-replication the isolated primary cannot complete a commit at all: its clients get timeouts, not
-false acknowledgements.
+replication the isolated primary cannot acknowledge a commit normally: the commit is written
+locally and waits for a standby. A client that gives up waiting (timeout, cancel) can still be told
+the commit succeeded, with the warning "the transaction has already committed locally, but might not
+have been replicated", and other sessions on that primary can read those rows until it is rewound.
+The 0 lost below holds because ackcheck counts a timed-out write as ambiguous, never as
+acknowledged; an application that treats that warning as success can still lose writes.
 
 What to do: synchronous replication with `dataDurability: required` for data that must not be
 lost. If a cluster has to stay asynchronous, `smartShutdownTimeout: 0` cuts the window by about
@@ -57,7 +63,7 @@ to expire. Clients must treat a commit error as "unknown", not "failed": in H5, 
 | # | Fault | Write outage | Lost |
 |---|---|---|---|
 | H1 | primary pod force-deleted | 23.7 s | 0 of 134,540 |
-| H2 | primary's node force-stopped (EC2) | 25.1 s | 0 of 229,925 |
+| H2 | primary's instance stopped (`ec2 stop-instances --force`), then terminated by the node group's health check | 25.1 s | 0 of 229,925 |
 | H3 | primary's node isolated 300 s, sync | 78.4 s | 0 of 232,672 (+ local writer 0 of 5,108) |
 | H4 | planned switchover | 8.8 s | 0 of 116,504 |
 | H5 | restart-requiring change (`max_connections` up), `primaryUpdateMethod: restart` / `switchover` | 11.3 s / 6.5 s | 0 of 187,458 / 0 of 189,407 |
@@ -119,8 +125,15 @@ restart annotation, an outdated projected volume or missing PVCs still roll pods
 
 ## Limits
 
-- One run per configuration. The split-brain numbers scale with the write rate of the client
-  next to the isolated primary (here 4 connections, about 80 commits/s).
+- One run per configuration (two for asynchronous on 1.31.0-rc1). The split-brain numbers scale
+  with the write rate of the client next to the isolated primary (here 4 connections, about 80
+  commits/s), which is why the table also gives the window in seconds.
+- The writer's `-rate` is per connection. The timelines log it as "N/s total"; the real totals are
+  8 × 50 = 400/s for the main writer and 4 × 20 = 80/s for the local one.
+- H2's `stop-instances --force` did not halt the instance at once: writes were acknowledged for
+  another 2 minutes, until the node group's EC2 health check terminated it (correction in
+  [its timeline](results/h2-node-stop-1/timeline.txt)). A node that dies without any shutdown
+  was not tested; the H3 partition is the closer case.
 - The partition drops all traffic on the node's physical interfaces: other AZs, the API server,
   S3. A partial partition (API server reachable, peers not) was not tested.
 - Three instances, quorum of one synchronous standby. Other quorum sizes not tested.

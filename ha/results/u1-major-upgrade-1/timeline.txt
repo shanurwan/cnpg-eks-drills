@@ -7,4 +7,4 @@
 2026-12-01T10:33:02.376Z verify (ackcheck): {  "run": "u1-major-upgrade-1",  "attempts": 105102,  "acked": 94113,  "failed": 10845,  "ambiguous": 144,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 144,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "10:27:03.678",  "last_event": "10:32:45.421",  "outages": [    {      "from": "10:28:35.561",      "to"
 2026-12-01T10:33:21.339Z validation: bulk table identical after the upgrade (1000000 d5353f2662ce7cd3d98f868aad38ee86)
 2026-12-01T10:34:00.107Z collected
-2026-12-01T10:34:00.238Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/ha/results/u1-major-upgrade-1
+2026-12-01T10:34:00.238Z done: ha/results/u1-major-upgrade-1

@@ -6,4 +6,4 @@
 2026-12-01T04:40:51.284Z grow 2: probe-b EC2 ModifyVolume while optimizing: REJECTED:  An error occurred (IncorrectModificationState) when calling the ModifyVolume operation: Volume <ebs-volume> cannot be modified in modification state OPTIMIZING 
 2026-12-01T04:58:54.962Z grow 2: probe-a PVC capacity 22Gi 1099 s after it was asked for
 2026-12-01T04:59:00.170Z probe-b: last change completed 1105 s after grow 2
-2026-12-01T04:59:10.208Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s7-optimizing-1
+2026-12-01T04:59:10.208Z done: storage/results/s7-optimizing-1

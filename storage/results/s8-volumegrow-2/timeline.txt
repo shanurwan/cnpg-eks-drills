@@ -3,4 +3,4 @@
 2026-12-01T06:21:57.798Z writer: 2474 ok, 0 failed
 2026-12-01T06:22:08.233Z validation: PASS, no failed write while the volume grew from 2Gi to 11Gi
 2026-12-01T06:23:05.829Z collected
-2026-12-01T06:23:06.004Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s8-volumegrow-2
+2026-12-01T06:23:06.004Z done: storage/results/s8-volumegrow-2

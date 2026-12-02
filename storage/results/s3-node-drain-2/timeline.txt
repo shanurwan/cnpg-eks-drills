@@ -7,4 +7,4 @@
 2026-12-01T07:13:20.745Z pod Ready on ip-10-43-5-179.ap-southeast-2.compute.internal (41 s after waiting started)
 2026-12-01T07:13:25.026Z writes OK again (4 s after waiting started)
 2026-12-01T07:15:03.925Z collected
-2026-12-01T07:15:04.074Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s3-node-drain-2
+2026-12-01T07:15:04.074Z done: storage/results/s3-node-drain-2

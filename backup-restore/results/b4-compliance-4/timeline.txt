@@ -1,2 +1,2 @@
 2026-12-01T11:01:37.746Z checks: 6 passed, 1 failed (checks.txt)
-2026-12-01T11:01:37.918Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/backup-restore/results/b4-compliance-4
+2026-12-01T11:01:37.918Z done: backup-restore/results/b4-compliance-4

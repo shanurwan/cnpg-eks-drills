@@ -30,14 +30,15 @@ primary's volume: 864 MiB in 10 min here, a disk-full outage if the archive stay
 | Failure mode | Drill | Detected by | Recovery measured |
 |---|---|---|---|
 | Loss of the whole cluster | B1 | n/a (the cluster is gone) | 87–90 s to writable; RPO = archive lag |
-| Bad change, needs point-in-time recovery | B2 | n/a | 85 s, exact to the second |
+| Bad change, needs point-in-time recovery | B2 | n/a | 85 s; every write acknowledged more than 1 s before T present, none committed more than 1 s after |
 | Archive storage unreachable | B3 | `ContinuousArchiving` condition (21 s), docs-sample alert (105 s); not by the chart's alerts | backlog 77 s after the fix |
 | Restore cluster's service account not trusted by the backup role | B1 run 1 | restore job logs (`Refreshing temporary credentials failed`) | fixed by naming; see [ABORTED.txt](results/b1-restore-now-1/ABORTED.txt) |
 
 ## Validation
 
 - Every acknowledged write of each run is looked up in the restored cluster (ackcheck `verify`);
-  B2 also checks that nothing committed after T came back, from the rows' own commit timestamps.
+  B2 also checks that nothing committed after T came back, from the time each row records (`now()`, the transaction's start); 798 writes within 1 s of T are
+  not judged, 406 of them present.
 - The B3 fault is an explicit IAM policy, read back after it was applied; the plugin's own error
   lines are in [plugin-errors.txt](results/b3-archive-outage-1/plugin-errors.txt).
 

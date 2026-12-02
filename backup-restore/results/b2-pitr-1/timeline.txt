@@ -6,4 +6,4 @@
 2026-12-01T09:55:07.392Z acknowledged within 1 s of T (not judged): 798, of which present: 406
 2026-12-01T09:55:07.538Z validation: PASS
 2026-12-01T09:55:25.527Z collected
-2026-12-01T09:55:25.637Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/backup-restore/results/b2-pitr-1
+2026-12-01T09:55:25.637Z done: backup-restore/results/b2-pitr-1

@@ -7,4 +7,4 @@
 2026-12-01T10:48:04.833Z drain 2: did NOT complete in 900 s
 2026-12-01T10:48:40.965Z intervention: after the 900 s drain timeout, 19 of 24 tenant clusters were Pending ("Too many pods": the remaining node has maxPods 29) and the drain was still blocked by drill/pg-new1-1 (a cluster outside the fleet with its own PDB). Node uncordoned to stand in for capacity coming back (a replacement node).
 2026-12-01T10:49:40.370Z 24 of 24 clusters Ready 986 s after the drain started; pending pods: 0; ip-10-43-0-138.ap-southeast-2.compute.internal allocatable=31 attached=20;ip-10-43-8-157.ap-southeast-2.compute.internal allocatable=31 attached=7;
-2026-12-01T10:49:47.984Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/fleet/results/f1-density-drain-1 (cleanup: kubectl delete namespace fleet)
+2026-12-01T10:49:47.984Z done: fleet/results/f1-density-drain-1 (cleanup: kubectl delete namespace fleet)

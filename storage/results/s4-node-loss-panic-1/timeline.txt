@@ -3,4 +3,4 @@
 2026-12-01T10:24:38.638Z writes OK again (57 s after waiting started)
 2026-12-01T10:24:38.853Z recovered with no intervention, 58 s after the stop
 2026-12-01T10:25:43.131Z collected
-2026-12-01T10:25:43.259Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/storage/results/s4-node-loss-panic-1
+2026-12-01T10:25:43.259Z done: storage/results/s4-node-loss-panic-1

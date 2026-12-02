@@ -4,4 +4,4 @@
 2026-12-01T08:22:42.083Z primary is ha-2, healthy 30 s after the request
 2026-12-01T08:26:00.443Z verify (ackcheck): {  "run": "h4-switchover-1",  "attempts": 116548,  "acked": 116504,  "failed": 44,  "ambiguous": 0,  "lost_acked": 0,  "acked_with_syncrep_warning": 0,  "lost_with_syncrep_warning": 0,  "notices": {},  "ambiguous_present": 0,  "failed_present": 0,  "unexpected_rows": 0,  "first_event": "08:20:38.354",  "last_event": "08:25:38.325",  "outages": [    {      "from": "08:22:12.280",      "to": "08:22:
 2026-12-01T08:26:26.579Z collected
-2026-12-01T08:26:26.768Z done: C:/Users/user/Documents/Shafiqah/job hunting/project/cnpg-eks-drills/ha/results/h4-switchover-1
+2026-12-01T08:26:26.768Z done: ha/results/h4-switchover-1
